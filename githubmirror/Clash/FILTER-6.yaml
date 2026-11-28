@@ -1,22 +1,7 @@
 # clash/mihomo subscription
-# 2026-11-28 18:45:34 UTC
+# 2026-11-28 19:00:58 UTC
 proxies:
-  - name: "🇩🇪 Germany | [*CIDR]"
-    type: "vless"
-    server: "188.225.74.36"
-    port: 443
-    uuid: "59053de5-a704-4cd5-b595-4298745f1fe4"
-    udp: true
-    tls: true
-    servername: "kk-22542220.testkknegr.online"
-    alpn:
-      - "h2"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vlgrpc"
-  - name: "🇺🇸 United States | [*CIDR]"
+  - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "185.178.208.140"
     port: 443
@@ -26,14 +11,14 @@ proxies:
     servername: "help.cs-on.ru"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/useraction/collect/33de51ecdc75/"
       headers:
         Host: "locationfree.icu"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+  - name: "🇺🇸 United States [*CIDR] #2"
     type: "vless"
     server: "pyskyzoc.edgecdn.pro"
     port: 443
@@ -54,8 +39,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
+      - "🇺🇸 United States [*CIDR] #2"
 rules:
   - MATCH,PROXY
