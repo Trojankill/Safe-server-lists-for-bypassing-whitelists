@@ -1,6 +1,20 @@
 # clash/mihomo subscription
-# 2026-11-28 19:45:42 UTC
+# 2026-11-28 20:00:56 UTC
 proxies:
+  - name: "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "82.202.183.11"
+    port: 443
+    uuid: "59c583be-e58b-4ca7-8fd3-23312c3ddf21"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "smart-api02.burevestnik.io"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
+    network: "tcp"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "185.178.208.140"
@@ -11,24 +25,7 @@ proxies:
     servername: "help.cs-on.ru"
     alpn:
       - "http/1.1"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/useraction/collect/33de51ecdc75/"
-      headers:
-        Host: "locationfree.icu"
-  - name: "🇺🇸 United States [*CIDR] #2"
-    type: "vless"
-    server: "pyskyzoc.edgecdn.pro"
-    port: 443
-    uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
-    udp: true
-    tls: true
-    servername: "help.cs-on.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -39,7 +36,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
-      - "🇺🇸 United States [*CIDR] #2"
 rules:
   - MATCH,PROXY
