@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-11-28 22:15:33 UTC
+# 2026-11-28 22:30:50 UTC
 proxies:
-  - name: "🇪🇪 Estonia [*CIDR]"
+  - name: "🇪🇪 Estonia | [*CIDR]"
     type: "vless"
     server: "82.202.182.12"
     port: 5269
@@ -9,13 +9,43 @@ proxies:
     udp: true
     tls: true
     servername: "max.ru"
-    client-fingerprint: "qq"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ"
       short-id: "9473acb8aaf08627"
     network: "tcp"
-  - name: "🇪🇪 Estonia [*CIDR] #2"
+  - name: "🇩🇪 Germany | [*CIDR]"
+    type: "vless"
+    server: "201.34.129.176"
+    port: 28038
+    uuid: "5bbd37be-01ad-43ed-b8b7-37375e4bbedc"
+    udp: true
+    tls: true
+    servername: "v2.hiphopgen.globalinetforallalwaysandneverbanyoubelieveme.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "v2-hiphopgen-globalinetforallalwaysandneverbanyoubelieveme-com"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "109.71.247.196"
+    port: 8443
+    uuid: "afb4f426-3c4e-4165-b2b0-115e6ee0f4e7"
+    udp: true
+    tls: true
+    servername: "v18.timentry.globalinetforallalwaysandneverbanyoubelieveme.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "v18-timentry-globalinetforallalwaysandneverbanyoubelieveme-com"
+  - name: "🇪🇪 Estonia [*CIDR]"
     type: "vless"
     server: "168.113.141.142"
     port: 443
@@ -24,29 +54,12 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "frames.larchstatic.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM"
       short-id: "8c5d1aac44870976"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
-    type: "vless"
-    server: "185.86.145.183"
-    port: 443
-    uuid: "dcc57d8d-acc8-4198-976f-f88ea9045d90"
-    udp: true
-    tls: true
-    servername: "apiws.wytys.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/nl7ws"
-      headers:
-        Host: "apiws.wytys.ru"
   - name: "🇷🇺 Russia | 🌐 | [*CIDR]"
     type: "vless"
     server: "201.34.129.176"
@@ -72,7 +85,7 @@ proxies:
     servername: "v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com"
     alpn:
       - "h2"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
@@ -88,7 +101,7 @@ proxies:
     servername: "api-v1-6b09ce88.vmagnum.win"
     alpn:
       - "h2"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "tcp"
   - name: "🇺🇸 United States [*CIDR]"
@@ -101,7 +114,7 @@ proxies:
     servername: "help.cs-on.ru"
     alpn:
       - "http/1.1"
-    client-fingerprint: "edge"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -125,17 +138,36 @@ proxies:
       path: "/useraction/collect/33de51ecdc75/"
       headers:
         Host: "locationfree.icu"
+  - name: "🇫🇮 Finland | 🌐 [*CIDR]"
+    type: "hysteria2"
+    server: "185.41.161.215"
+    port: 777
+    password: "8d2c3bee-d3eb-499e-9db3-287d01571d86"
+    udp: true
+    sni: "fin1.zazadayy.online"
+    skip-cert-verify: false
+  - name: "🇫🇮 Finland | 🌐 [*CIDR] #2"
+    type: "hysteria2"
+    server: "185.41.161.215"
+    port: 888
+    password: "8d2c3bee-d3eb-499e-9db3-287d01571d86"
+    udp: true
+    sni: "fin4.zazadayy.online"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇪🇪 Estonia | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR]"
       - "🇪🇪 Estonia [*CIDR]"
-      - "🇪🇪 Estonia [*CIDR] #2"
-      - "🇳🇱 The Netherlands | [*CIDR] VK"
       - "🇷🇺 Russia | 🌐 | [*CIDR]"
       - "🇷🇺 Russia | 🌐 | [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
       - "🇺🇸 United States [*CIDR] #2"
+      - "🇫🇮 Finland | 🌐 [*CIDR]"
+      - "🇫🇮 Finland | 🌐 [*CIDR] #2"
 rules:
   - MATCH,PROXY
