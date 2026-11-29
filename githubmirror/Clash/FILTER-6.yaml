@@ -1,21 +1,6 @@
 # clash/mihomo subscription
-# 2026-11-29 11:45:34 UTC
+# 2026-11-29 12:00:58 UTC
 proxies:
-  - name: "🇵🇱 Poland | [*CIDR]"
-    type: "vless"
-    server: "189.74.116.11"
-    port: 443
-    uuid: "1497941f-cc36-4ac4-af12-dbedefa81738"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api.mediatropa.cc"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "185.178.208.140"
@@ -43,19 +28,38 @@ proxies:
     servername: "help.cs-on.ru"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/useraction/collect/33de51ecdc75/"
       headers:
         Host: "locationfree.icu"
+  - name: "🇺🇸 United States [*CIDR] #3"
+    type: "hysteria2"
+    server: "84.54.44.219"
+    port: 9447
+    password: "6260affa-b5c5-4bf5-9968-a172032ffd5d"
+    udp: true
+    sni: "hy-chi.velo-vpn.org"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇺🇸 United States [*CIDR] #4"
+    type: "hysteria2"
+    server: "84.54.44.219"
+    port: 9447
+    password: "6260affa-b5c5-4bf5-9968-a172032ffd5d"
+    udp: true
+    sni: "hy-chi.velo-vpn.org"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇵🇱 Poland | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
       - "🇺🇸 United States [*CIDR] #2"
+      - "🇺🇸 United States [*CIDR] #3"
+      - "🇺🇸 United States [*CIDR] #4"
 rules:
   - MATCH,PROXY
