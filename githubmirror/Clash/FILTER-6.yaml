@@ -1,6 +1,54 @@
 # clash/mihomo subscription
-# 2026-11-29 05:30:45 UTC
+# 2026-11-29 05:45:31 UTC
 proxies:
+  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
+    type: "vless"
+    server: "185.86.145.183"
+    port: 443
+    uuid: "2d58f741-eaa2-40ee-9eac-c10461f6155a"
+    udp: true
+    tls: true
+    servername: "apiws.wytys.ru"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/nl7ws"
+      headers:
+        Host: "apiws.wytys.ru"
+  - name: "🇱🇻 Latvia | [*CIDR]"
+    type: "vless"
+    server: "194.156.117.6"
+    port: 443
+    uuid: "5c22376c-beb2-441d-a5b6-cc91e996af49"
+    udp: true
+    tls: true
+    servername: "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com"
+  - name: "🇱🇻 Latvia | [*CIDR] #2"
+    type: "vless"
+    server: "178.72.141.108"
+    port: 9443
+    uuid: "68d73aae-ed88-4546-becf-32c2104ca77f"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "rumost.overload.ovh"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs"
+      short-id: "a20d3ed244c76426"
+    network: "tcp"
   - name: "🌐 Anycast-IP | 🇬🇧 🇷🇺 | [*CIDR] CDN"
     type: "vless"
     server: "37.18.14.156"
@@ -17,6 +65,43 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
+  - name: "🇷🇺 Russia | [*CIDR]"
+    type: "vless"
+    server: "159.194.229.179"
+    port: 443
+    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "static.rutube.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
+      short-id: "00000000"
+    network: "tcp"
+  - name: "🇺🇸 United States | [*CIDR]"
+    type: "trojan"
+    server: "185.229.9.95"
+    port: 443
+    password: "2aM7VpLzg1_e4LuHA2atxutqpvnWL7rR"
+    udp: true
+    sni: "node251.overgroup.cloud"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+  - name: "🇺🇸 United States [*CIDR]"
+    type: "hysteria2"
+    server: "84.54.44.219"
+    port: 9447
+    password: "6260affa-b5c5-4bf5-9968-a172032ffd5d"
+    udp: true
+    sni: "hy-chi.velo-vpn.org"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
   - name: "🇫🇮 Finland | 🌐 [*CIDR]"
     type: "hysteria2"
     server: "185.41.161.215"
@@ -28,14 +113,6 @@ proxies:
   - name: "🇫🇮 Finland | 🌐 [*CIDR] #2"
     type: "hysteria2"
     server: "185.41.161.215"
-    port: 777
-    password: "8d2c3bee-d3eb-499e-9db3-287d01571d86"
-    udp: true
-    sni: "fin1.zazadayy.online"
-    skip-cert-verify: false
-  - name: "🇫🇮 Finland | 🌐 [*CIDR] #3"
-    type: "hysteria2"
-    server: "185.41.161.215"
     port: 888
     password: "8d2c3bee-d3eb-499e-9db3-287d01571d86"
     udp: true
@@ -45,9 +122,14 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇳🇱 The Netherlands | [*CIDR] VK"
+      - "🇱🇻 Latvia | [*CIDR]"
+      - "🇱🇻 Latvia | [*CIDR] #2"
       - "🌐 Anycast-IP | 🇬🇧 🇷🇺 | [*CIDR] CDN"
+      - "🇷🇺 Russia | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
       - "🇫🇮 Finland | 🌐 [*CIDR]"
       - "🇫🇮 Finland | 🌐 [*CIDR] #2"
-      - "🇫🇮 Finland | 🌐 [*CIDR] #3"
 rules:
   - MATCH,PROXY
