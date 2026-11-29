@@ -1,77 +1,50 @@
 # clash/mihomo subscription
-# 2026-11-29 16:45:40 UTC
+# 2026-11-29 17:00:58 UTC
 proxies:
-  - name: "🇳🇱 The Netherlands [*CIDR]"
+  - name: "🇵🇱 Poland | [*CIDR]"
     type: "vless"
-    server: "45.80.69.225"
+    server: "api.mediatropa.cc"
     port: 443
-    uuid: "3710fcb0-c186-48dc-a75f-08b39a50579a"
+    uuid: "25a567dd-a86b-4411-af3b-829e2b26956a"
     udp: true
     tls: true
-    servername: "v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com"
-    alpn:
-      - "h2"
-    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+    servername: "api.mediatropa.cc"
+    client-fingerprint: "android"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com"
-  - name: "🌐 Anycast-IP | 🇧🇪 🇳🇱 | [*CIDR] VK"
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇧🇪 🇳🇱 | [*CIDR]"
     type: "vless"
-    server: "185.86.147.172"
-    port: 31652
+    server: "185.229.9.157"
+    port: 12319
     uuid: "9c4c44fc-e7d6-4d76-a90e-2142b8cf8485"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
     servername: "mob.trust.rumost.top"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "8MkfzciBLCNthnZCV2kGxZqXwbWx3xL95XWnHF3fKRs"
       short-id: "893c7d482c2d1ac0"
     network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "185.178.208.140"
-    port: 443
-    uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "hysteria2"
+    server: "outh.yandex-cloud.org"
+    port: 54183
+    password: "25a567dd-a86b-4411-af3b-829e2b26956a"
     udp: true
-    tls: true
-    servername: "help.cs-on.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "chrome"
+    sni: "outh.yandex-cloud.org"
     skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/useraction/collect/33de51ecdc75/"
-      headers:
-        Host: "locationfree.icu"
-  - name: "🇺🇸 United States [*CIDR]"
-    type: "vless"
-    server: "pyskyzoc.edgecdn.pro"
-    port: 443
-    uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
-    udp: true
-    tls: true
-    servername: "help.cs-on.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/useraction/collect/33de51ecdc75/"
-      headers:
-        Host: "locationfree.icu"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇵🇱 Poland | [*CIDR]"
+      - "🌐 Anycast-IP | 🇧🇪 🇳🇱 | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🌐 Anycast-IP | 🇧🇪 🇳🇱 | [*CIDR] VK"
-      - "🇺🇸 United States | [*CIDR]"
-      - "🇺🇸 United States [*CIDR]"
 rules:
   - MATCH,PROXY
