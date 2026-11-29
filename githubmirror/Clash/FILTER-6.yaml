@@ -1,7 +1,69 @@
 # clash/mihomo subscription
-# 2026-11-29 00:30:52 UTC
+# 2026-11-29 00:45:32 UTC
 proxies:
-  - name: "🇷🇺 Russia | [*CIDR]"
+  - name: "🇨🇿 Czechia | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "168.113.252.189"
+    port: 443
+    uuid: "e2b2b2bb-1f26-0003-9a7d-ca6bbcdcd4d2"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "stream.comp-mir.party"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
+      short-id: "0d44312db16a14db"
+    network: "tcp"
+  - name: "🇫🇮 Finland [*CIDR]"
+    type: "vless"
+    server: "168.113.255.225"
+    port: 2443
+    uuid: "e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2"
+    udp: true
+    tls: true
+    servername: "ru-cdn.cdn-ozon.icu"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
+      short-id: "ab90218fde328913"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-service"
+  - name: "🇫🇮 Finland [*CIDR] #2"
+    type: "vless"
+    server: "168.113.255.225"
+    port: 2443
+    uuid: "e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2"
+    udp: true
+    tls: true
+    servername: "ru-cdn.cdn-ozon.icu"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
+      short-id: "ab90218fde328913"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-service"
+  - name: "🇩🇪 Germany [*CIDR]"
+    type: "vless"
+    server: "176.108.242.8"
+    port: 443
+    uuid: "e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "stream.comp-mir.party"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
+      short-id: "0d44312db16a14db"
+    network: "tcp"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "5.42.105.223"
     port: 443
@@ -42,7 +104,7 @@ proxies:
     servername: "help.cs-on.ru"
     alpn:
       - "http/1.1"
-    client-fingerprint: "edge"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -77,7 +139,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇷🇺 Russia | [*CIDR]"
+      - "🇨🇿 Czechia | 🌐 | [*CIDR]"
+      - "🇫🇮 Finland [*CIDR]"
+      - "🇫🇮 Finland [*CIDR] #2"
+      - "🇩🇪 Germany [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
       - "🇺🇸 United States [*CIDR] #2"
       - "🇫🇮 Finland | 🌐 [*CIDR]"
