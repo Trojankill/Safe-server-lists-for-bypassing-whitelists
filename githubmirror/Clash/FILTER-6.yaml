@@ -1,25 +1,36 @@
 # clash/mihomo subscription
-# 2026-11-29 09:15:33 UTC
+# 2026-11-29 09:30:49 UTC
 proxies:
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
     type: "vless"
-    server: "159.194.229.179"
-    port: 443
-    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
+    server: "185.86.147.184"
+    port: 10490
+    uuid: "127d5b50-9705-416c-9cef-9149710a45e8"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "static.rutube.ru"
-    client-fingerprint: "edge"
+    servername: "ads.x5.ru"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-      short-id: "00000000"
+      public-key: "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI"
+      short-id: "4326"
     network: "tcp"
+  - name: "🇺🇸 United States [*CIDR]"
+    type: "hysteria2"
+    server: "84.54.44.219"
+    port: 9447
+    password: "6260affa-b5c5-4bf5-9968-a172032ffd5d"
+    udp: true
+    sni: "hy-chi.velo-vpn.org"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR] VK"
+      - "🇺🇸 United States [*CIDR]"
 rules:
   - MATCH,PROXY
