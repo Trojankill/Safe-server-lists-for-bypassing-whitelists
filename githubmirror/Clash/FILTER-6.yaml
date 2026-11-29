@@ -1,71 +1,22 @@
 # clash/mihomo subscription
-# 2026-11-29 06:45:39 UTC
+# 2026-11-29 07:00:56 UTC
 proxies:
   - name: "🇳🇱 The Netherlands | [*CIDR] VK"
     type: "vless"
-    server: "185.86.145.183"
-    port: 443
-    uuid: "2d58f741-eaa2-40ee-9eac-c10461f6155a"
-    udp: true
-    tls: true
-    servername: "apiws.wytys.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/nl7ws"
-      headers:
-        Host: "apiws.wytys.ru"
-  - name: "🇱🇻 Latvia | [*CIDR]"
-    type: "vless"
-    server: "194.156.117.6"
-    port: 443
-    uuid: "5c22376c-beb2-441d-a5b6-cc91e996af49"
-    udp: true
-    tls: true
-    servername: "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com"
-  - name: "🇱🇻 Latvia | [*CIDR] #2"
-    type: "vless"
-    server: "178.72.141.108"
-    port: 9443
-    uuid: "68d73aae-ed88-4546-becf-32c2104ca77f"
+    server: "185.86.147.184"
+    port: 10490
+    uuid: "8328e61d-a855-46da-8b04-0a34e7d9558c"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "rumost.overload.ovh"
+    servername: "ads.x5.ru"
     client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs"
-      short-id: "a20d3ed244c76426"
+      public-key: "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI"
+      short-id: "4326"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇬🇧 🇷🇺 | [*CIDR] CDN"
-    type: "vless"
-    server: "37.18.14.156"
-    port: 1505
-    uuid: "cdb0d0b3-9a61-4bdc-b2be-0119e4471f54"
-    udp: true
-    tls: true
-    servername: "iv.kommersant.ru"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw"
-      short-id: "a5bd715862513387"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇷🇺 Russia | [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "159.194.229.179"
     port: 443
@@ -80,18 +31,20 @@ proxies:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
       short-id: "00000000"
     network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "trojan"
-    server: "185.229.9.95"
-    port: 443
-    password: "2aM7VpLzg1_e4LuHA2atxutqpvnWL7rR"
+  - name: "🇪🇪 Estonia | [*CIDR]"
+    type: "vless"
+    server: "one.alpheratzz.org"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
     udp: true
-    sni: "node251.overgroup.cloud"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
     alpn:
       - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
+    network: "tcp"
   - name: "🇺🇸 United States [*CIDR]"
     type: "hysteria2"
     server: "84.54.44.219"
@@ -110,6 +63,14 @@ proxies:
     udp: true
     sni: "fin5.zazadayy.online"
     skip-cert-verify: false
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
+    type: "hysteria2"
+    server: "185.41.161.215"
+    port: 777
+    password: "8d2c3bee-d3eb-499e-9db3-287d01571d86"
+    udp: true
+    sni: "fin1.zazadayy.online"
+    skip-cert-verify: false
   - name: "🇫🇮 Finland | 🌐 [*CIDR] #2"
     type: "hysteria2"
     server: "185.41.161.215"
@@ -123,13 +84,11 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇱 The Netherlands | [*CIDR] VK"
-      - "🇱🇻 Latvia | [*CIDR]"
-      - "🇱🇻 Latvia | [*CIDR] #2"
-      - "🌐 Anycast-IP | 🇬🇧 🇷🇺 | [*CIDR] CDN"
-      - "🇷🇺 Russia | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇪🇪 Estonia | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
       - "🇫🇮 Finland | 🌐 [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
       - "🇫🇮 Finland | 🌐 [*CIDR] #2"
 rules:
   - MATCH,PROXY
