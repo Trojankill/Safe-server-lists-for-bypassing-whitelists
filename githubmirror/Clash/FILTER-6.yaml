@@ -1,75 +1,57 @@
 # clash/mihomo subscription
-# 2026-11-29 19:15:37 UTC
+# 2026-11-29 19:30:49 UTC
 proxies:
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
-    server: "45.80.69.225"
-    port: 443
-    uuid: "3710fcb0-c186-48dc-a75f-08b39a50579a"
+    server: "136.234.10.229"
+    port: 52006
+    uuid: "c95e5004-5e09-1f40-8f97-1175e96edb3c"
     udp: true
     tls: true
-    servername: "v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com"
+    flow: "xtls-rprx-vision"
+    servername: "uo.budbest.beer"
     alpn:
       - "h2"
-    client-fingerprint: "edge"
+      - "http/1.1"
+    client-fingerprint: "qq"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com"
-  - name: "🇷🇸 Serbia [*CIDR]"
+    network: "tcp"
+  - name: "🇵🇱 Poland | 🌐 [*CIDR]"
     type: "vless"
-    server: "193.32.200.61"
-    port: 9889
-    uuid: "e460e7b2-a146-4468-87ed-52510b2caae6"
+    server: "136.234.10.229"
+    port: 52006
+    uuid: "c95e5004-5e09-2710-8f97-1175e96edb3c"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇷🇸 Serbia [*CIDR] #2"
-    type: "vless"
-    server: "37.235.152.164"
-    port: 9889
-    uuid: "e460e7b2-a146-4468-87ed-52510b2caae6"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
+    flow: "xtls-rprx-vision"
+    servername: "uo.budbest.beer"
+    alpn:
+      - "h2"
+      - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇩🇪 Germany [*CIDR]"
+    network: "tcp"
+  - name: "🇸🇪 Sweden | 🌐 [*CIDR]"
     type: "vless"
-    server: "37.235.152.235"
-    port: 9871
-    uuid: "e460e7b2-a146-4468-87ed-52510b2caae6"
+    server: "136.234.10.229"
+    port: 52006
+    uuid: "c95e5004-5e09-32c8-8f97-1175e96edb3c"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    servername: "uo.budbest.beer"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇷🇸 Serbia [*CIDR]"
-      - "🇷🇸 Serbia [*CIDR] #2"
-      - "🇩🇪 Germany [*CIDR]"
+      - "🇵🇱 Poland | 🌐 [*CIDR]"
+      - "🇸🇪 Sweden | 🌐 [*CIDR]"
 rules:
   - MATCH,PROXY
