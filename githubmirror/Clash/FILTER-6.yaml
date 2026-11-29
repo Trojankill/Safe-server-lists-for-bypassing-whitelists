@@ -1,81 +1,20 @@
 # clash/mihomo subscription
-# 2026-11-29 01:45:33 UTC
+# 2026-11-29 02:00:56 UTC
 proxies:
-  - name: "🇨🇿 Czechia | 🌐 | [*CIDR]"
+  - name: "🇵🇱 Poland | [*CIDR]"
     type: "vless"
-    server: "168.113.252.189"
+    server: "189.74.116.8"
     port: 443
-    uuid: "e2b2b2bb-1f26-0003-9a7d-ca6bbcdcd4d2"
+    uuid: "a954308b-372b-4c3e-96e3-da11e449d508"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "stream.comp-mir.party"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
-      short-id: "0d44312db16a14db"
-    network: "tcp"
-  - name: "🇫🇮 Finland [*CIDR]"
-    type: "vless"
-    server: "168.113.255.225"
-    port: 2443
-    uuid: "e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2"
-    udp: true
-    tls: true
-    servername: "ru-cdn.cdn-ozon.icu"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
-      short-id: "ab90218fde328913"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-service"
-  - name: "🇫🇮 Finland [*CIDR] #2"
-    type: "vless"
-    server: "168.113.255.225"
-    port: 2443
-    uuid: "e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2"
-    udp: true
-    tls: true
-    servername: "ru-cdn.cdn-ozon.icu"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
-      short-id: "ab90218fde328913"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-service"
-  - name: "🇩🇪 Germany [*CIDR]"
-    type: "vless"
-    server: "176.108.242.8"
-    port: 443
-    uuid: "e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "stream.comp-mir.party"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
-      short-id: "0d44312db16a14db"
-    network: "tcp"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "5.42.105.223"
-    port: 443
-    uuid: "ee77291e-68c9-4eb8-8da0-53fe8350077d"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ruyt.dataroute.biz"
+    servername: "api.mediatropa.cc"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "NV0U3k2c-y_5KsAQUrtoFk2F1f-D1DoO42PFzNUIwng"
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
     network: "tcp"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
@@ -114,20 +53,12 @@ proxies:
   - name: "🇫🇮 Finland | 🌐 [*CIDR]"
     type: "hysteria2"
     server: "185.41.161.215"
-    port: 23
-    password: "8d2c3bee-d3eb-499e-9db3-287d01571d86"
-    udp: true
-    sni: "fin5.zazadayy.online"
-    skip-cert-verify: false
-  - name: "🇫🇮 Finland | 🌐 [*CIDR] #2"
-    type: "hysteria2"
-    server: "185.41.161.215"
     port: 777
     password: "8d2c3bee-d3eb-499e-9db3-287d01571d86"
     udp: true
     sni: "fin1.zazadayy.online"
     skip-cert-verify: false
-  - name: "🇫🇮 Finland | 🌐 [*CIDR] #3"
+  - name: "🇫🇮 Finland | 🌐 [*CIDR] #2"
     type: "hysteria2"
     server: "185.41.161.215"
     port: 888
@@ -139,15 +70,10 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇨🇿 Czechia | 🌐 | [*CIDR]"
-      - "🇫🇮 Finland [*CIDR]"
-      - "🇫🇮 Finland [*CIDR] #2"
-      - "🇩🇪 Germany [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇵🇱 Poland | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
       - "🇺🇸 United States [*CIDR] #2"
       - "🇫🇮 Finland | 🌐 [*CIDR]"
       - "🇫🇮 Finland | 🌐 [*CIDR] #2"
-      - "🇫🇮 Finland | 🌐 [*CIDR] #3"
 rules:
   - MATCH,PROXY
