@@ -1,56 +1,31 @@
 # clash/mihomo subscription
-# 2026-11-29 03:00:58 UTC
+# 2026-11-29 03:15:36 UTC
 proxies:
-  - name: "🇵🇱 Poland | [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇬🇧 🇷🇺 | [*CIDR] CDN"
     type: "vless"
-    server: "189.74.116.8"
-    port: 443
-    uuid: "a954308b-372b-4c3e-96e3-da11e449d508"
+    server: "37.18.14.156"
+    port: 1505
+    uuid: "cdb0d0b3-9a61-4bdc-b2be-0119e4471f54"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api.mediatropa.cc"
+    servername: "iv.kommersant.ru"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
-  - name: "🇺🇸 United States [*CIDR]"
-    type: "vless"
-    server: "185.178.208.140"
-    port: 443
-    uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
-    udp: true
-    tls: true
-    servername: "help.cs-on.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/useraction/collect/33de51ecdc75/"
-      headers:
-        Host: "locationfree.icu"
-  - name: "🇺🇸 United States [*CIDR] #2"
-    type: "vless"
-    server: "pyskyzoc.edgecdn.pro"
-    port: 443
-    uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
-    udp: true
-    tls: true
-    servername: "help.cs-on.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/useraction/collect/33de51ecdc75/"
-      headers:
-        Host: "locationfree.icu"
+      public-key: "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw"
+      short-id: "a5bd715862513387"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇫🇮 Finland | 🌐 [*CIDR]"
+    type: "hysteria2"
+    server: "185.41.161.215"
+    port: 23
+    password: "8d2c3bee-d3eb-499e-9db3-287d01571d86"
+    udp: true
+    sni: "fin5.zazadayy.online"
+    skip-cert-verify: false
+  - name: "🇫🇮 Finland | 🌐 [*CIDR] #2"
     type: "hysteria2"
     server: "185.41.161.215"
     port: 777
@@ -58,7 +33,7 @@ proxies:
     udp: true
     sni: "fin1.zazadayy.online"
     skip-cert-verify: false
-  - name: "🇫🇮 Finland | 🌐 [*CIDR] #2"
+  - name: "🇫🇮 Finland | 🌐 [*CIDR] #3"
     type: "hysteria2"
     server: "185.41.161.215"
     port: 888
@@ -70,10 +45,9 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇵🇱 Poland | [*CIDR]"
-      - "🇺🇸 United States [*CIDR]"
-      - "🇺🇸 United States [*CIDR] #2"
+      - "🌐 Anycast-IP | 🇬🇧 🇷🇺 | [*CIDR] CDN"
       - "🇫🇮 Finland | 🌐 [*CIDR]"
       - "🇫🇮 Finland | 🌐 [*CIDR] #2"
+      - "🇫🇮 Finland | 🌐 [*CIDR] #3"
 rules:
   - MATCH,PROXY
