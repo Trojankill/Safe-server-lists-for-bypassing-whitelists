@@ -1,6 +1,23 @@
 # clash/mihomo subscription
-# 2026-11-30 04:45:37 UTC
+# 2026-11-30 05:00:58 UTC
 proxies:
+  - name: "🇫🇮 Finland | 🌐 [*CIDR]"
+    type: "vless"
+    server: "185.147.26.52"
+    port: 443
+    uuid: "42e7accd-8b78-4265-8ad9-79e6f60e9916"
+    udp: true
+    tls: true
+    servername: "fi1.cdnconnect.org"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fi1.cdnconnect.org"
   - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
     server: "91.243.82.215"
@@ -26,23 +43,6 @@ proxies:
     servername: "sw-api.telemetryapi.org"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/client/session/connect"
-      headers:
-        Host: "sw-api.telemetryapi.org"
-  - name: "🇩🇪 Germany [*CIDR] #3"
-    type: "vless"
-    server: "185.178.208.167"
-    port: 443
-    uuid: "6bd1d88f-0a26-4d21-b325-15d85120b883"
-    udp: true
-    tls: true
-    servername: "sw-api.telemetryapi.org"
-    alpn:
-      - "http/1.1"
     client-fingerprint: "qq"
     skip-cert-verify: false
     network: "ws"
@@ -59,7 +59,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "game2.stich.my"
-    client-fingerprint: "qq"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw"
@@ -80,6 +80,53 @@ proxies:
       public-key: "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw"
       short-id: "eab3935b74dd7756"
     network: "tcp"
+  - name: "🇮🇪 Ireland [*CIDR]"
+    type: "vless"
+    server: "168.113.254.32"
+    port: 443
+    uuid: "81d0613c-8ffe-4771-bc1a-0a04224e8fc0"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "sopelka.yandex-api.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ"
+      short-id: "a9dc98a7dc87a7dc"
+    network: "tcp"
+  - name: "🇩🇪 Germany [*CIDR] VK"
+    type: "vless"
+    server: "87.239.111.51"
+    port: 443
+    uuid: "81d0613c-8ffe-4771-bc1a-0a04224e8fc0"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "jijka.belka.tv"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ"
+      short-id: "a9dc98a7dc87a7dc"
+    network: "tcp"
+  - name: "🇩🇪 Germany [*CIDR] #3"
+    type: "vless"
+    server: "46.243.205.192"
+    port: 443
+    uuid: "9ac23358-0782-47a1-b1f6-2e30e31077e1"
+    udp: true
+    tls: true
+    servername: "clipdock.pro"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/cart/sync/f2k8IznDHuJ0"
+      headers:
+        Host: "clipdock.pro"
   - name: "🇷🇺 Russia [*CIDR]"
     type: "vless"
     server: "185.244.163.140"
@@ -137,6 +184,21 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇧🇪 Belgium [*CIDR] #2"
+    type: "vless"
+    server: "82.148.14.107"
+    port: 52006
+    uuid: "c95e5004-5e09-0320-8f97-1175e96edb3c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "oao.sdohnite.org"
+    alpn:
+      - "h2"
+      - "http/1.1"
     client-fingerprint: "qq"
     skip-cert-verify: false
     network: "tcp"
@@ -152,25 +214,10 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "tcp"
   - name: "🇩🇪 Germany | 🌐 [*CIDR]"
-    type: "vless"
-    server: "72.56.243.30"
-    port: 25566
-    uuid: "d0b49e09-bcc1-4536-8940-25ed01d9e8de"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "kookas.fi"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
-      short-id: "43dcff53849b81e6"
-    network: "tcp"
-  - name: "🇩🇪 Germany | 🌐 [*CIDR] #2"
     type: "vless"
     server: "193.32.200.67"
     port: 9871
@@ -185,50 +232,19 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🌐 Anycast-IP | 🇪🇪 [*CIDR] CDN"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
-    server: "46.243.235.172"
-    port: 443
-    uuid: "f2c9ded5-bbca-42e7-97dd-815390436b20"
+    server: "nl.alpheratzz.org"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "46.243.235.172"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho"
-      short-id: "4a8bb8586111eb8d"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 [*CIDR] CDN"
-    type: "vless"
-    server: "46.243.235.172"
-    port: 443
-    uuid: "f2c9ded5-bbca-42e7-97dd-815390436b20"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "46.243.235.172"
+    servername: "api-v1-6b09ce88.vmagnum.win"
+    alpn:
+      - "h2"
     client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho"
-      short-id: "4a8bb8586111eb8d"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 [*CIDR] CDN #2"
-    type: "vless"
-    server: "46.243.235.172"
-    port: 443
-    uuid: "f2c9ded5-bbca-42e7-97dd-815390436b20"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "46.243.235.172"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho"
-      short-id: "4a8bb8586111eb8d"
     network: "tcp"
   - name: "🇳🇱 The Netherlands | 🌐 [*CIDR]"
     type: "vless"
@@ -239,37 +255,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "slowkd.sadiepinki.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo"
       short-id: "9c2378562188c3cb"
     network: "tcp"
-  - name: "🇱🇹 Lithuania [*CIDR]"
-    type: "trojan"
-    server: "185.147.27.132"
-    port: 443
-    password: "G7YD13HhpbAdrL89PMAMXJK50u_314s-"
-    udp: true
-    sni: "w95.way-net.ru"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/trws"
-  - name: "🇱🇹 Lithuania [*CIDR] #2"
-    type: "trojan"
-    server: "w95.way-net.ru"
-    port: 443
-    password: "G7YD13HhpbAdrL89PMAMXJK50u_314s-"
-    udp: true
-    sni: "w95.way-net.ru"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/trws"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
+  - name: "🇳🇱 The Netherlands [*CIDR] #2"
     type: "hysteria2"
     server: "189.74.114.49"
     port: 54183
@@ -281,24 +273,23 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇫🇮 Finland | 🌐 [*CIDR]"
       - "🇩🇪 Germany [*CIDR]"
       - "🇩🇪 Germany [*CIDR] #2"
-      - "🇩🇪 Germany [*CIDR] #3"
       - "🇸🇪 Sweden [*CIDR] VK"
       - "🇸🇪 Sweden [*CIDR] VK #2"
+      - "🇮🇪 Ireland [*CIDR]"
+      - "🇩🇪 Germany [*CIDR] VK"
+      - "🇩🇪 Germany [*CIDR] #3"
       - "🇷🇺 Russia [*CIDR]"
       - "🇷🇺 Russia [*CIDR] #2"
       - "🇪🇸 Spain [*CIDR]"
       - "🇧🇪 Belgium [*CIDR]"
+      - "🇧🇪 Belgium [*CIDR] #2"
       - "🇭🇺 Hungary [*CIDR]"
       - "🇩🇪 Germany | 🌐 [*CIDR]"
-      - "🇩🇪 Germany | 🌐 [*CIDR] #2"
-      - "🌐 Anycast-IP | 🇪🇪 [*CIDR] CDN"
-      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 [*CIDR] CDN"
-      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 [*CIDR] CDN #2"
-      - "🇳🇱 The Netherlands | 🌐 [*CIDR]"
-      - "🇱🇹 Lithuania [*CIDR]"
-      - "🇱🇹 Lithuania [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇳🇱 The Netherlands | 🌐 [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR] #2"
 rules:
   - MATCH,PROXY
