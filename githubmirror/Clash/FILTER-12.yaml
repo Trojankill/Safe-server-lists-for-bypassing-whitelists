@@ -1,9 +1,9 @@
 # clash/mihomo subscription
-# 2026-12-02 02:01:00 UTC
+# 2026-12-02 02:15:42 UTC
 proxies:
-  - name: "@LexaVercelbot C-1 #2 🇫🇮 🝰"
+  - name: "🇫🇮 @LexaVercelbot C-1 #2"
     type: "hysteria2"
-    server: "188.225.79.91"
+    server: "194.55.239.220"
     port: 443
     password: "48780800-5c9c-44cc-9654-fe2f81ff2bcb"
     udp: true
@@ -11,9 +11,9 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "@LexaVercelbot C-1 #8 🇸🇪 🧭"
+  - name: "🇸🇪 @LexaVercelbot C-1 #5"
     type: "hysteria2"
-    server: "188.225.79.91"
+    server: "194.55.239.220"
     port: 444
     password: "48780800-5c9c-44cc-9654-fe2f81ff2bcb"
     udp: true
@@ -21,22 +21,11 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "@LexaVercelbot C-1 #5 🇳🇱 🫧"
-    type: "hysteria2"
-    server: "188.225.79.91"
-    port: 445
-    password: "48780800-5c9c-44cc-9654-fe2f81ff2bcb"
-    udp: true
-    sni: "r-nl-1.dokomon.com"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "@LexaVercelbot C-1 #2 🇫🇮 🝰"
-      - "@LexaVercelbot C-1 #8 🇸🇪 🧭"
-      - "@LexaVercelbot C-1 #5 🇳🇱 🫧"
+      - "🇫🇮 @LexaVercelbot C-1 #2"
+      - "🇸🇪 @LexaVercelbot C-1 #5"
 rules:
   - MATCH,PROXY
