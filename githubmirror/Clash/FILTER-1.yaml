@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-03 16:15:46 UTC
+# 2026-12-03 16:30:53 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -541,6 +541,20 @@ proxies:
       public-key: "CjNYaxiH3plHLoDqY7rfvLfXNRhc506W5LlqLFuZNFA"
       short-id: "96d310036f52be0a"
     network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #17"
+    type: "vless"
+    server: "129.101.97.219"
+    port: 8443
+    uuid: "fc5fa590-b01c-486c-b4f9-c5e539d0c308"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "penis.team"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "nbdXiTK9J1HjwgK2PtQyC6_FA2rgeiDHRh7qJ_KIFkk"
+    network: "tcp"
   - name: "🇷🇺 Россия [#РКП] #2"
     type: "trojan"
     server: "185.86.147.19"
@@ -592,6 +606,14 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
+  - name: "🇩🇪 Германия [#РКП]"
+    type: "hysteria2"
+    server: "89.169.54.227"
+    port: 443
+    password: "b7923bd2-1fdb-4b4e-8746-783367ca9791:0Kr47ROlLOYlfeX2fE5noceo"
+    udp: true
+    sni: "de8.justext.space"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -632,10 +654,12 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #15"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #16"
       - "🇰🇿 Казахстан [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #17"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #12"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #13"
       - "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия [#РКП]"
 rules:
   - MATCH,PROXY
