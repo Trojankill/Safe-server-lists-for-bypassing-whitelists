@@ -1,6 +1,20 @@
 # clash/mihomo subscription
-# 2026-12-03 13:30:51 UTC
+# 2026-12-03 13:45:36 UTC
 proxies:
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "vless"
+    server: "176.108.248.203"
+    port: 9443
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.io.ozone.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "188.225.78.144"
@@ -93,7 +107,7 @@ proxies:
       public-key: "NBiCX_Tj3BeMAyG-GbLLKpGjW_qacm3A2Mz5mN8v3Xk"
       short-id: "ab532d3308daa67b"
     network: "tcp"
-  - name: "🇷🇺 Россия [#РКП]"
+  - name: "🇷🇺 Россия [#РКП] #2"
     type: "vless"
     server: "83.166.239.30"
     port: 443
@@ -107,7 +121,7 @@ proxies:
       public-key: "B953WHAZNprj4SsZ4pFbD-inwet9uMVv3oOe420oYjo"
       short-id: "fd8ab74160501169"
     network: "tcp"
-  - name: "🇷🇺 Россия [#РКП] #2"
+  - name: "🇷🇺 Россия [#РКП] #3"
     type: "vless"
     server: "89.208.228.135"
     port: 443
@@ -215,14 +229,15 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇷🇺 Россия [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
-      - "🇷🇺 Россия [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
+      - "🇷🇺 Россия [#РКП] #3"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
       - "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
