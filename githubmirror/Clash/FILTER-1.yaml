@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-03 15:01:06 UTC
+# 2026-12-03 15:15:39 UTC
 proxies:
   - name: "🇷🇺 Россия [#РКП]"
     type: "vless"
@@ -214,6 +214,22 @@ proxies:
     network: "tcp"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
     type: "vless"
+    server: "188.225.83.254"
+    port: 443
+    uuid: "8bf560be-dcee-4da5-a9ec-e27f42115561"
+    udp: true
+    tls: true
+    servername: "vds.atlassecure-tech.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "fhCsSUi0lAyENy2OQ2BufbdQUDhCetmZRsdLbLVrdHU"
+      short-id: "5e0eefdfca5be4e1"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "tw1grpc"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
+    type: "vless"
     server: "84.23.52.120"
     port: 34443
     uuid: "910cc7cb-4255-432b-80c3-873e610ac73c"
@@ -355,7 +371,7 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8"
     type: "hysteria2"
     server: "46.243.233.254"
     port: 20443
@@ -365,13 +381,23 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #9"
     type: "hysteria2"
     server: "5.129.222.159"
     port: 443
     password: "4cd1091c-efa7-44ef-a24d-be4c0ec63f64"
     udp: true
     sni: "hysteria-gjrao4f1.concept7.ru"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 14231
+    password: "77998cc6-8a4d-4251-b974-ebff48a84c4d"
+    udp: true
+    sni: "work.sywl2live.us"
     alpn:
       - "h3"
     skip-cert-verify: false
@@ -394,6 +420,7 @@ proxy-groups:
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇷🇺 Россия [#РКП] #3"
       - "🇷🇺 Россия [#РКП] #4"
@@ -403,7 +430,8 @@ proxy-groups:
       - "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #3"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #9"
+      - "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
