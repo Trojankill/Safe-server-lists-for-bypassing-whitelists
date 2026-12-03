@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-03 12:01:13 UTC
+# 2026-12-03 12:15:41 UTC
 proxies:
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -32,6 +32,23 @@ proxies:
       public-key: "eJnZMDJRfGXG5xaGLWyH9kWU4C8St25o31wgxkGcWQo"
       short-id: "365d2a1d"
     network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "95.129.236.239"
+    port: 443
+    uuid: "128386f0-0279-4c47-b881-ec1ce0576f31"
+    udp: true
+    tls: true
+    servername: "media.login.opendns.stream"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/stream/119857546/chat"
+      headers:
+        Host: "media.login.opendns.stream"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "45.80.229.27"
@@ -139,7 +156,7 @@ proxies:
       public-key: "bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY"
       short-id: "4098a82e9c343413"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "188.225.78.86"
     port: 443
@@ -248,6 +265,7 @@ proxy-groups:
     proxies:
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🏴 Неизвестный [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
@@ -255,7 +273,7 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
