@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-03 18:30:50 UTC
+# 2026-12-03 18:45:35 UTC
 proxies:
   - name: "🇸🇪 Швеция [#РКП]"
     type: "vless"
@@ -263,6 +263,14 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
+  - name: "🇷🇺 Россия [#РКП] #2"
+    type: "hysteria2"
+    server: "136.234.9.16"
+    port: 25449
+    password: "vslq0PH4HO9DYnpI"
+    udp: true
+    sni: "9e72bbg.msk1.safetunn.shop"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -285,5 +293,6 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
+      - "🇷🇺 Россия [#РКП] #2"
 rules:
   - MATCH,PROXY
