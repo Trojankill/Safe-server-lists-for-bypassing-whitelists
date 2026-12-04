@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-04 12:45:36 UTC
+# 2026-12-04 13:01:05 UTC
 proxies:
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -135,6 +135,21 @@ proxies:
       public-key: "MviR51bIrtPRyzCJ3DGQCpKBXBFJN7RHQF2UxhTBV1A"
       short-id: "cb324d1ae051ec2a"
     network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "188.130.139.13"
+    port: 8506
+    uuid: "878df5a3-3743-433b-b8cf-8120fc62000b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "figuno.karzino-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "185.86.145.183"
@@ -231,6 +246,18 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "fbc9077ac9ef"
+  - name: "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
+    type: "trojan"
+    server: "185.86.145.134"
+    port: 2222
+    password: "7GQ1You5cQ6AYeBtpccRLBtaRunz7WtK"
+    udp: true
+    sni: "vkc.secured-by-tenzo.sbs"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
     type: "hysteria2"
     server: "37.153.71.79"
@@ -254,12 +281,14 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇷🇺 Россия [#РКП]"
       - "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
       - "🇨🇭 Швейцария | 🔗 Каскад [#РКП] #2"
+      - "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
 rules:
   - MATCH,PROXY
