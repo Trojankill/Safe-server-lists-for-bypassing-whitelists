@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-04 12:01:06 UTC
+# 2026-12-04 12:15:39 UTC
 proxies:
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -15,6 +15,22 @@ proxies:
     reality-opts:
       public-key: "N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ"
     network: "tcp"
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "82.202.178.137"
+    port: 443
+    uuid: "008b075f-7e6a-4671-ba93-37a6659d4be3"
+    udp: true
+    tls: true
+    servername: "h6.smart-life.agency"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
+      short-id: "316d0a3751f3122d"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "141.133.200.78"
@@ -201,6 +217,7 @@ proxy-groups:
     type: select
     proxies:
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
