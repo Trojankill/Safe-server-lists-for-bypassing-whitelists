@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-04 01:01:37 UTC
+# 2026-12-04 01:15:35 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -59,6 +59,22 @@ proxies:
       public-key: "D0UNiZXtNh5GpnNRWl8595qyfqNr8v9KENMnVJ3vsCM"
       short-id: "b615d8736170f5be"
     network: "tcp"
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "82.202.182.49"
+    port: 443
+    uuid: "4068c8a6-e0c2-4788-b2f2-5f1d3eb65b15"
+    udp: true
+    tls: true
+    servername: "h9.smart-life.agency"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw"
+      short-id: "70c20a2f5a7d542e"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "45.80.229.27"
@@ -113,6 +129,21 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "loravu.karzino-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.130.233.101"
+    port: 8508
+    uuid: "88f1bef9-2cef-496b-afa3-65a34b378e77"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "hosufa.karzino-connected.com"
     alpn:
       - "h2"
       - "http/1.1"
@@ -421,10 +452,12 @@ proxy-groups:
       - "🇷🇺 Россия [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
