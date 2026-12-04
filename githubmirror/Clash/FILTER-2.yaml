@@ -1,21 +1,35 @@
 # clash/mihomo subscription
-# 2026-12-04 20:01:11 UTC
+# 2026-12-04 20:15:44 UTC
 proxies:
-  - name: "🇳🇱 The Netherlands [*CIDR]"
+  - name: "🇫🇷 France | 🌐 [*CIDR]"
     type: "vless"
-    server: "104.171.135.229"
+    server: "82.202.177.107"
     port: 443
-    uuid: "06ec3898-f952-52a5-8547-51ae1e6f0a62"
+    uuid: "008b075f-7e6a-4671-ba93-37a6659d4be3"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "absolute-disaster.org"
+    servername: "smart-api01.burevestnik.io"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ"
+    network: "tcp"
+  - name: "🇫🇷 France | 🌐 [*CIDR] #2"
+    type: "vless"
+    server: "smart-api01.burevestnik.io"
+    port: 443
+    uuid: "008b075f-7e6a-4671-ba93-37a6659d4be3"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "smart-api01.burevestnik.io"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0"
+      public-key: "N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇱🇻 [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇱🇻 🇷🇺 [*CIDR]"
     type: "vless"
     server: "api.troyinc.tech"
     port: 443
@@ -29,21 +43,6 @@ proxies:
     reality-opts:
       public-key: "HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg"
       short-id: "abaa"
-    network: "tcp"
-  - name: "🇺🇦 Ukraine [*CIDR]"
-    type: "vless"
-    server: "45.81.33.91"
-    port: 443
-    uuid: "152e34a7-25d7-4294-9c00-83e049cf0778"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fi-1.cdn.fast1984.io"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "dFgE13r1tqFYqISzNiBcAlb72SBdyVX4dD1arhuIeAg"
-      short-id: "acbcd627784ae33c"
     network: "tcp"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -61,35 +60,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇷🇺 Russia [*CIDR]"
-    type: "vless"
-    server: "176.108.248.203"
-    port: 9443
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.io.ozone.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4"
-    network: "tcp"
-  - name: "🇷🇺 Russia [*CIDR] #2"
-    type: "vless"
-    server: "176.108.248.203"
-    port: 9443
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.io.ozone.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4"
-    network: "tcp"
   - name: "🇬🇧 United Kingdom | 🌐 [*CIDR]"
+    type: "vless"
+    server: "82.202.177.182"
+    port: 443
+    uuid: "330d23e4-cdc4-426d-be7a-1e7e307337ad"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "smart-api02.burevestnik.io"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
+    network: "tcp"
+  - name: "🇬🇧 United Kingdom | 🌐 [*CIDR] #2"
     type: "vless"
     server: "82.202.177.182"
     port: 443
@@ -120,140 +105,98 @@ proxies:
       path: "/client/metrics/3c7fcbd243ee/"
       headers:
         Host: "fz65tek1j0.newwl.pro"
-  - name: "🇱🇹 Lithuania [*CIDR] #2"
+  - name: "🇧🇬 Bulgaria | 🌐 [*CIDR] CDN"
     type: "vless"
-    server: "6vlsigl3.edgecdn.pro"
-    port: 443
-    uuid: "34eb1b96-a2ab-4d48-9752-39ee5a245dd6"
+    server: "46.243.232.222"
+    port: 8443
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
     udp: true
     tls: true
-    servername: "fz65tek1j0.newwl.pro"
+    servername: "scarletlagoon.com"
     alpn:
       - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
-      path: "/client/metrics/3c7fcbd243ee/"
+      path: "/api/v1/updates"
       headers:
-        Host: "fz65tek1j0.newwl.pro"
-  - name: "🇱🇻 Latvia [*CIDR]"
+        Host: "scarletlagoon.com"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
-    server: "153.51.181.39"
-    port: 8550
-    uuid: "45e72885-29f1-4c0c-9438-25bf94be843f"
+    server: "89.169.1.183"
+    port: 8443
+    uuid: "4035253a-9374-4eea-9da1-acd304dc7c9d"
     udp: true
     tls: true
-    servername: "www.canon.com"
+    flow: "xtls-rprx-vision"
+    servername: "reed.pocketfern.top"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0bp35JYK2eOTo5YtjUOxGUHlhBhhy0E7ZVhhnB4qL0M"
+      short-id: "79b7e05f18eac8b7"
+    network: "tcp"
+  - name: "🇺🇸 United States [*CIDR]"
+    type: "vless"
+    server: "176.108.243.168"
+    port: 443
+    uuid: "42382799-7f97-45c6-9836-1caf92d7cfa1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "web.belka.tv"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "SbNcYqt9YZq-FFVh0IytuCu8xGr60p649qf4VR9ju1o"
-      short-id: "70ccef1c"
+      public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
+      short-id: "26e2b503fada0e3a"
     network: "tcp"
-  - name: "🇱🇻 Latvia [*CIDR] #2"
+  - name: "🇺🇸 United States [*CIDR] #2"
     type: "vless"
-    server: "153.51.181.39"
-    port: 8550
-    uuid: "45e72885-29f1-4c0c-9438-25bf94be843f"
-    udp: true
-    tls: true
-    servername: "www.canon.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SbNcYqt9YZq-FFVh0IytuCu8xGr60p649qf4VR9ju1o"
-      short-id: "70ccef1c"
-    network: "tcp"
-  - name: "🇯🇵 Japan [*CIDR]"
-    type: "vless"
-    server: "153.51.181.39"
-    port: 8564
-    uuid: "45e72885-29f1-4c0c-9438-25bf94be843f"
-    udp: true
-    tls: true
-    servername: "www.kernel.org"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Gpdne8YtXBkJPh6lUnFJrJWTr6TKV5M4jPu6PmtMcD0"
-      short-id: "a5e3f092"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] CDN"
-    type: "vless"
-    server: "46.243.234.75"
-    port: 41443
-    uuid: "4cd1091c-efa7-44ef-a24d-be4c0ec63f64"
+    server: "176.108.243.168"
+    port: 443
+    uuid: "48501006-7ada-49ce-8721-11b5bd31bdd6"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "reality-local-1.concept7.ru"
-    client-fingerprint: "random"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg"
-      short-id: "d4735e3a265e"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] CDN #2"
-    type: "vless"
-    server: "46.243.234.75"
-    port: 41443
-    uuid: "4cd1091c-efa7-44ef-a24d-be4c0ec63f64"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "reality-local-1.concept7.ru"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg"
-      short-id: "d4735e3a265e"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇱 🇷🇺 [*CIDR]"
-    type: "vless"
-    server: "timeweb-2hmq5ehr3ievlnabv8l2.concept7.ru"
-    port: 41443
-    uuid: "4cd1091c-efa7-44ef-a24d-be4c0ec63f64"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "reality-local-1.concept7.ru"
+    servername: "web.belka.tv"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg"
-      short-id: "4e07408562be"
+      public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
+      short-id: "26e2b503fada0e3a"
     network: "tcp"
-  - name: "🇫🇮 Finland | 🌐 [*CIDR]"
+  - name: "🇺🇸 United States [*CIDR] #3"
     type: "vless"
-    server: "46.149.68.20"
-    port: 2101
-    uuid: "4e2534df-7edd-40a7-9da9-9e8eb80cd4e9"
+    server: "176.108.243.168"
+    port: 443
+    uuid: "51b59830-2f47-4f07-9dad-4bab221a6fba"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "ads.x5.ru"
-    client-fingerprint: "random"
+    servername: "web.belka.tv"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U"
-      short-id: "af6bd9c40ec3b19b"
+      public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
+      short-id: "26e2b503fada0e3a"
     network: "tcp"
-  - name: "🇩🇪 Germany [*CIDR]"
+  - name: "🇸🇪 Sweden [*CIDR]"
     type: "vless"
-    server: "46.149.68.20"
-    port: 2098
-    uuid: "5c807473-3e3e-4165-9fa9-be401351be1a"
+    server: "87.242.117.59"
+    port: 443
+    uuid: "5fd92346-0d8f-4dd9-9425-2409a1a2d517"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ads.x5.ru"
-    client-fingerprint: "ios"
+    servername: "se1.my-cdn.org"
+    alpn:
+      - "h2"
+    client-fingerprint: "edge"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA"
-      short-id: "802d309a6102f126"
-    network: "tcp"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "hls-vod.iJxGWWENB3HP4nTjN8IcrA.1790085537.2512.0x5000039ce83a2b8d.2ac8ad72028049619c2fb844a825a.ca.mp4.segment-20-v1-a1.ts"
   - name: "🇳🇱 The Netherlands [*CIDR] #2"
     type: "vless"
     server: "5.23.53.44"
@@ -288,51 +231,84 @@ proxies:
       path: "/"
       headers:
         Host: "baza221.wba-pn.ru"
-  - name: "🇺🇸 United States [*CIDR] VK"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]"
     type: "vless"
-    server: "web.belka.tv"
+    server: "185.178.208.167"
     port: 443
-    uuid: "721a4f21-c72f-4bf4-b2db-c2b35756a98b"
+    uuid: "6bd1d88f-0a26-4d21-b325-15d85120b883"
+    udp: true
+    tls: true
+    servername: "sw-api.telemetryapi.org"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/client/session/connect"
+      headers:
+        Host: "sw-api.telemetryapi.org"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] #2"
+    type: "vless"
+    server: "185.178.208.167"
+    port: 443
+    uuid: "6bd1d88f-0a26-4d21-b325-15d85120b883"
+    udp: true
+    tls: true
+    servername: "sw-api.telemetryapi.org"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/client/session/connect"
+      headers:
+        Host: "sw-api.telemetryapi.org"
+  - name: "🇬🇧 United Kingdom [*CIDR]"
+    type: "vless"
+    server: "201.24.52.205"
+    port: 443
+    uuid: "6dd7e05d-7af4-45f2-8d15-14c88ca8482f"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "web.belka.tv"
+    servername: "folio245.illustrates.help"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
-      short-id: "26e2b503fada0e3a"
+      public-key: "uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y"
+      short-id: "db45c4b584b4c3d8"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands | 🌐 [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR] VK"
     type: "vless"
-    server: "188.225.38.82"
-    port: 443
-    uuid: "774c9b17-929d-464a-bff6-08fa22cc5742"
+    server: "85.192.35.203"
+    port: 49000
+    uuid: "81692eae-4dca-4704-85fa-a1362f618a65"
     udp: true
     tls: true
-    servername: "origin.dgmasterai.org"
+    flow: "xtls-rprx-vision"
+    servername: "dedgff.falsemirrov.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "kP2imr_kPOSY3uCJSlHpUGGexgDZbqaj-b41wF2NYhs"
+      short-id: "afa29523ab14cbd9"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]"
+    type: "vless"
+    server: "195.10.205.225"
+    port: 8503
+    uuid: "9360ee71-271c-40f2-9252-579aa5b5ccc5"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "tuzema.karzino-connected.com"
     alpn:
       - "h2"
       - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "rpc.v2.ObjectService"
-  - name: "🇳🇱 The Netherlands [*CIDR] #4"
-    type: "vless"
-    server: "109.73.196.159"
-    port: 443
-    uuid: "8bfeff88-5afa-4e3d-b9f5-4bb7757b90f1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ashikaga.edgepool.net"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "6X3vcZB_OFywuzUwEZSldU5wN__KQ-4V-smg2wtZpTI"
-      short-id: "c782bda8e94bbebc"
     network: "tcp"
   - name: "🇷🇺 Russia [*CIDR] VK"
     type: "vless"
@@ -361,7 +337,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "birch-ledger.justext.space"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ"
@@ -382,112 +358,111 @@ proxies:
       public-key: "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ"
       short-id: "2c6df23e"
     network: "tcp"
-  - name: "🇸🇪 Sweden [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
-    server: "45.133.149.215"
+    server: "83.171.241.173"
     port: 443
-    uuid: "a3b65e6f-da5e-408b-ad9a-e3f648e6ccec"
-    udp: true
-    tls: true
-    servername: "6c9358g.se2.nodegate.club"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Yk7cqJJ6MvVX-nEWB7CXHjwy1fPNLkwrRMGOwdcFYjg"
-      short-id: "a89b240f9f64c743"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "4e5715a284a0"
-  - name: "🇸🇪 Sweden [*CIDR] #2"
-    type: "vless"
-    server: "45.133.149.215"
-    port: 443
-    uuid: "a3b65e6f-da5e-408b-ad9a-e3f648e6ccec"
+    uuid: "ba7389a9-aa6e-4f38-b7d4-291136366461"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "172808t.se2.nodegate.club"
+    servername: "ed2ef3t.nl19.hopnode.icu"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "lcRodK8vPxPqi7RU4DhHR8b9L_d9BNAr71RHgYL61TI"
-      short-id: "2844c738feca59ad"
+      public-key: "Nh5jzClQxvKC36h5Enb9mUwyiezlRIzilBdHo90ISnw"
+      short-id: "958b4acf8303dccc"
     network: "tcp"
-  - name: "🇷🇺 Russia [*CIDR] #3"
+  - name: "🇱🇹 Lithuania [*CIDR] #2"
     type: "vless"
-    server: "159.194.229.179"
-    port: 443
-    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
+    server: "185.192.247.74"
+    port: 2096
+    uuid: "ccf2ef24-e32b-5835-8dc1-8aa5497d374b"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "static.rutube.ru"
+    servername: "timeweb.com"
     client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-      short-id: "00000000"
+      public-key: "VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss"
+      short-id: "3350508d"
     network: "tcp"
-  - name: "🇷🇺 Russia [*CIDR] #4"
+  - name: "🇱🇹 Lithuania [*CIDR] #3"
     type: "vless"
-    server: "159.194.229.179"
-    port: 443
-    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
+    server: "185.192.247.74"
+    port: 2096
+    uuid: "ccf2ef24-e32b-5835-8dc1-8aa5497d374b"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "static.rutube.ru"
+    servername: "timeweb.com"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss"
+      short-id: "3350508d"
+    network: "tcp"
+  - name: "🇩🇪 Germany [*CIDR] #2"
+    type: "vless"
+    server: "213.139.208.247"
+    port: 443
+    uuid: "ccfeb51c-4d82-498c-a35a-d5681e2e17ef"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "lesnoy-cherdak.duckdns.org"
+    alpn:
+      - "h2"
+      - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
     network: "tcp"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR] #3"
     type: "vless"
-    server: "159.194.229.179"
-    port: 443
-    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
+    server: "213.139.208.247"
+    port: 8443
+    uuid: "ccfeb51c-4d82-498c-a35a-d5681e2e17ef"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "static.rutube.ru"
-    client-fingerprint: "chrome"
+    servername: "lesnoy-cherdak.duckdns.org"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-      short-id: "00000000"
-    network: "tcp"
-  - name: "🇷🇺 Russia | 🌐 [*CIDR]"
-    type: "vless"
-    server: "176.57.215.54"
-    port: 37508
-    uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
-    udp: true
-    tls: true
-    servername: "www.oracle.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
-      short-id: "d3"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: ""
-  - name: "🇸🇪 Sweden [*CIDR] #3"
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR]"
     type: "vless"
-    server: "188.225.32.93"
+    server: "46.254.19.39"
     port: 443
-    uuid: "f2ede306-e940-406c-b2c5-d0be35cb0d01"
+    uuid: "ee338c94-e6dd-4a56-ab4f-cdfd882735d8"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "tb2.whitesweet.online"
+    servername: "smartcaptcha.yandexcloud.net"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "yT2_q9WZn8gUlshPfTF5s9JXBkDMPCaR8Uj2-2Du2h0"
+      public-key: "maEcFG2CQupwOGLZQfCreUqukBqbcvog67-zVx9exB0"
     network: "tcp"
-  - name: "🇮🇱 Israel [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR] #2"
+    type: "vless"
+    server: "91.218.231.130"
+    port: 443
+    uuid: "ee338c94-e6dd-4a56-ab4f-cdfd882735d8"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "smartcaptcha.yandexcloud.net"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "maEcFG2CQupwOGLZQfCreUqukBqbcvog67-zVx9exB0"
+    network: "tcp"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
     server: "83.171.241.144"
     port: 443
@@ -501,7 +476,7 @@ proxies:
       public-key: "PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU"
       short-id: "e28362d4f89cc20d"
     network: "tcp"
-  - name: "🇩🇪 Germany [*CIDR] #2"
+  - name: "🇩🇪 Germany | 🌐 [*CIDR]"
     type: "vless"
     server: "46.149.68.20"
     port: 8457
@@ -510,41 +485,51 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "ads.x5.ru"
-    client-fingerprint: "safari"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA"
       short-id: "802d309a6102f126"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands [*CIDR] #5"
+  - name: "🇱🇻 Latvia [*CIDR] CDN"
+    type: "trojan"
+    server: "37.18.15.108"
+    port: 443
+    password: "GvF7kY-kjTs9hYp_LboYGPeGR0pxLJsC"
+    udp: true
+    sni: "node228.overgroup.cloud"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+  - name: "🇩🇪 Germany [*CIDR] #4"
     type: "hysteria2"
-    server: "136.234.8.42"
+    server: "189.74.106.188"
+    port: 54183
+    password: "0d7745e2-9d67-4040-9a42-bace0f2354ef"
+    udp: true
+    sni: "outh.yandex-cloud.org"
+    skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "outh.yandex-cloud.org"
+    port: 54183
+    password: "0d7745e2-9d67-4040-9a42-bace0f2354ef"
+    udp: true
+    sni: "outh.yandex-cloud.org"
+    skip-cert-verify: false
+  - name: "🇵🇱 Poland [*CIDR]"
+    type: "hysteria2"
+    server: "ru-1.fantoff.online"
     port: 4443
     password: "5db78e15-0491-4c6f-a51e-1428bd7fcfcd"
     udp: true
-    sni: "nl-salad.fantoff.online"
+    sni: "kraw-pl.fantoff.online"
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇳🇱 The Netherlands [*CIDR] #6"
-    type: "hysteria2"
-    server: "136.234.8.42"
-    port: 4443
-    password: "5db78e15-0491-4c6f-a51e-1428bd7fcfcd"
-    udp: true
-    sni: "nl-salad.fantoff.online"
-    skip-cert-verify: false
-  - name: "🇭🇰 Hong Kong [*CIDR]"
-    type: "hysteria2"
-    server: "37.153.71.79"
-    port: 4443
-    password: "5db78e15-0491-4c6f-a51e-1428bd7fcfcd"
-    udp: true
-    sni: "ge-beer.fantoff.online"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "🇩🇪 Germany [*CIDR] #3"
+  - name: "🇩🇪 Germany [*CIDR] #5"
     type: "hysteria2"
     server: "13.143.137.21"
     port: 17181
@@ -554,7 +539,7 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇩🇪 Germany [*CIDR] #4"
+  - name: "🇩🇪 Germany [*CIDR] #6"
     type: "hysteria2"
     server: "13.143.137.21"
     port: 17181
@@ -566,44 +551,43 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "🌐 Anycast-IP | 🇱🇻 [*CIDR]"
-      - "🇺🇦 Ukraine [*CIDR]"
+      - "🇫🇷 France | 🌐 [*CIDR]"
+      - "🇫🇷 France | 🌐 [*CIDR] #2"
+      - "🌐 Anycast-IP | 🇱🇻 🇷🇺 [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇷🇺 Russia [*CIDR]"
-      - "🇷🇺 Russia [*CIDR] #2"
       - "🇬🇧 United Kingdom | 🌐 [*CIDR]"
+      - "🇬🇧 United Kingdom | 🌐 [*CIDR] #2"
       - "🇱🇹 Lithuania [*CIDR]"
-      - "🇱🇹 Lithuania [*CIDR] #2"
-      - "🇱🇻 Latvia [*CIDR]"
-      - "🇱🇻 Latvia [*CIDR] #2"
-      - "🇯🇵 Japan [*CIDR]"
-      - "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] CDN"
-      - "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] CDN #2"
-      - "🌐 Anycast-IP | 🇩🇪 🇳🇱 🇷🇺 [*CIDR]"
-      - "🇫🇮 Finland | 🌐 [*CIDR]"
-      - "🇩🇪 Germany [*CIDR]"
+      - "🇧🇬 Bulgaria | 🌐 [*CIDR] CDN"
+      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
+      - "🇺🇸 United States [*CIDR] #2"
+      - "🇺🇸 United States [*CIDR] #3"
+      - "🇸🇪 Sweden [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR] #3"
-      - "🇺🇸 United States [*CIDR] VK"
-      - "🇳🇱 The Netherlands | 🌐 [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #4"
+      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] #2"
+      - "🇬🇧 United Kingdom [*CIDR]"
+      - "🇩🇪 Germany [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]"
       - "🇷🇺 Russia [*CIDR] VK"
       - "🇷🇺 Russia [*CIDR] VK #2"
       - "🇷🇺 Russia [*CIDR] VK #3"
-      - "🇸🇪 Sweden [*CIDR]"
-      - "🇸🇪 Sweden [*CIDR] #2"
-      - "🇷🇺 Russia [*CIDR] #3"
-      - "🇷🇺 Russia [*CIDR] #4"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🇷🇺 Russia | 🌐 [*CIDR]"
-      - "🇸🇪 Sweden [*CIDR] #3"
-      - "🇮🇱 Israel [*CIDR]"
+      - "🇩🇪 Germany [*CIDR]"
+      - "🇱🇹 Lithuania [*CIDR] #2"
+      - "🇱🇹 Lithuania [*CIDR] #3"
       - "🇩🇪 Germany [*CIDR] #2"
-      - "🇳🇱 The Netherlands [*CIDR] #5"
-      - "🇳🇱 The Netherlands [*CIDR] #6"
-      - "🇭🇰 Hong Kong [*CIDR]"
       - "🇩🇪 Germany [*CIDR] #3"
+      - "🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR]"
+      - "🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR] #2"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇩🇪 Germany | 🌐 [*CIDR]"
+      - "🇱🇻 Latvia [*CIDR] CDN"
       - "🇩🇪 Germany [*CIDR] #4"
+      - "🇧🇬 Bulgaria [*CIDR]"
+      - "🇵🇱 Poland [*CIDR]"
+      - "🇩🇪 Germany [*CIDR] #5"
+      - "🇩🇪 Germany [*CIDR] #6"
 rules:
   - MATCH,PROXY
