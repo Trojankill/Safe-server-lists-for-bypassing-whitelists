@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-04 01:45:36 UTC
+# 2026-12-04 02:01:00 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -486,6 +486,46 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+    type: "hysteria2"
+    server: "136.234.8.42"
+    port: 4443
+    password: "5db78e15-0491-4c6f-a51e-1428bd7fcfcd"
+    udp: true
+    sni: "nl-salad.fantoff.online"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇷🇺 Россия [#РКП] #10"
+    type: "hysteria2"
+    server: "195.133.73.61"
+    port: 443
+    password: "5db78e15-0491-4c6f-a51e-1428bd7fcfcd"
+    udp: true
+    sni: "ru-forever-7.fantoff.online"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #13"
+    type: "hysteria2"
+    server: "37.153.71.79"
+    port: 4443
+    password: "5db78e15-0491-4c6f-a51e-1428bd7fcfcd"
+    udp: true
+    sni: "ge-beer.fantoff.online"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+    type: "hysteria2"
+    server: "62.113.105.235"
+    port: 4443
+    password: "5db78e15-0491-4c6f-a51e-1428bd7fcfcd"
+    udp: true
+    sni: "kraw-pl.fantoff.online"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -523,5 +563,9 @@ proxy-groups:
       - "🇱🇹 Литва | 🔗 Каскад [#РКП] #2"
       - "🇨🇭 Швейцария | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+      - "🇷🇺 Россия [#РКП] #10"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #13"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
