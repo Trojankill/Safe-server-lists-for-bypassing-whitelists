@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-04 05:30:49 UTC
+# 2026-12-04 05:45:34 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -438,6 +438,20 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "7b9452553f64"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "83.171.241.144"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    servername: "e60764t.pl7.nodegate.club"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU"
+      short-id: "e28362d4f89cc20d"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #11"
     type: "trojan"
     server: "78.159.250.172"
@@ -490,7 +504,7 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "hysteria2"
     server: "62.113.105.235"
     port: 4443
@@ -533,11 +547,12 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #11"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #12"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #13"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
