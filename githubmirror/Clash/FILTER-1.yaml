@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-04 09:45:43 UTC
+# 2026-12-04 10:01:01 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -139,6 +139,22 @@ proxies:
       public-key: "UPNP-HfohtZYQ35VRxembJlIvHs4JAbzHjqQiYlzExE"
       short-id: "ddbb19627e2b8271"
     network: "tcp"
+  - name: "🇷🇺 Россия [#РКП] #3"
+    type: "vless"
+    server: "46.243.234.230"
+    port: 2053
+    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
+    udp: true
+    tls: true
+    servername: "burstwe.net"
+    alpn:
+      - "http/1.1"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/events"
+      headers:
+        Host: "burstwe.net"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "83.171.241.144"
@@ -197,6 +213,7 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
+      - "🇷🇺 Россия [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
