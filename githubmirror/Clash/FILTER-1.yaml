@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-04 11:01:07 UTC
+# 2026-12-04 11:15:35 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -16,6 +16,22 @@ proxies:
       public-key: "eWZTT3b4Xa0dYUdW52WtF1n8w3-AS4EHcaettRRa_0Q"
       short-id: "5f96c103e5734528"
     network: "tcp"
+  - name: "🇩🇪 Германия [#РКП]"
+    type: "vless"
+    server: "85.192.63.155"
+    port: 443
+    uuid: "4a2dc751-4ca3-4f2e-be1c-4dbbb6b9e139"
+    udp: true
+    tls: true
+    servername: "1fa2cdg.de34.nodegate.club"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "N6oeoTenJjGs_MUWpA1TUu5wJo0KFvzUkpLm8_PDiw0"
+      short-id: "91e925663d47f85d"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "482c4ffd2704"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "37.153.71.79"
@@ -205,6 +221,7 @@ proxy-groups:
     type: select
     proxies:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
