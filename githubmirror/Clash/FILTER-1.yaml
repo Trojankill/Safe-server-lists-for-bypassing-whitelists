@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-04 23:30:48 UTC
+# 2026-12-04 23:45:47 UTC
 proxies:
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -561,6 +561,18 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "fbc9077ac9ef"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
+    type: "trojan"
+    server: "46.182.24.216"
+    port: 35251
+    password: "5U7REMJj-c9nDNYgsn7raMt3hPL4YKPm"
+    udp: true
+    sni: "edge-k7n4p9w2.secured-by-tenzo.sbs"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "trojan"
     server: "45.8.228.122"
@@ -592,6 +604,18 @@ proxies:
     password: "vSzJ7FoK-PNFkCdUE2BwA778v7zgGdHx"
     udp: true
     sni: "vkc.secured-by-tenzo.sbs"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8"
+    type: "trojan"
+    server: "46.182.24.216"
+    port: 35251
+    password: "xEhbE00HNW5VWp9eVygofNKR4s0avxok"
+    udp: true
+    sni: "edge-k7n4p9w2.secured-by-tenzo.sbs"
     alpn:
       - "h2"
       - "http/1.1"
@@ -638,8 +662,10 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
       - "🇨🇭 Швейцария | 🔗 Каскад [#РКП] #2"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
       - "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8"
 rules:
   - MATCH,PROXY
