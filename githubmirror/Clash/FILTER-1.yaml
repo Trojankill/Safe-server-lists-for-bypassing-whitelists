@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-04 22:00:58 UTC
+# 2026-12-04 22:15:38 UTC
 proxies:
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -498,6 +498,21 @@ proxies:
       public-key: "deCspykj4r2RmRmD9oAnKldiKAdKnQHpNeqIwQ1jwy0"
       short-id: "1df763f372f9486a"
     network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+    type: "vless"
+    server: "5.42.103.28"
+    port: 9473
+    uuid: "ec057926-f137-441e-ac6f-a97d27058173"
+    udp: true
+    tls: true
+    servername: "de.dotameridian.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "trojan"
     server: "45.8.228.229"
@@ -510,7 +525,7 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/trojan"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
     type: "trojan"
     server: "78.159.250.172"
     port: 443
@@ -559,7 +574,8 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #4"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
 rules:
   - MATCH,PROXY
