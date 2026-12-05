@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-05 15:01:07 UTC
+# 2026-12-05 15:15:35 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -271,6 +271,18 @@ proxies:
       - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
+  - name: "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
+    type: "trojan"
+    server: "185.86.145.134"
+    port: 2222
+    password: "mXC8krJ7Hdowkgj7pqNbjdGfrAtNnvAQ"
+    udp: true
+    sni: "vkc.secured-by-tenzo.sbs"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "hysteria2"
     server: "135.106.169.36"
@@ -301,6 +313,7 @@ proxy-groups:
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+      - "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
