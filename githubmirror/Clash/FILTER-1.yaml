@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-05 11:30:47 UTC
+# 2026-12-05 11:45:33 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -34,6 +34,21 @@ proxies:
       path: "/ws-c063de66312461064994bdff"
       headers:
         Host: "gamerfriends.net"
+  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "85.198.96.25"
+    port: 443
+    uuid: "1c5bd7a5-319e-1af4-9454-e60e6acb8f39"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "85.198.96.25"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "5VmXHSwstujNTK2w79J7lDqsHmTMkVQvoY9oUFq7Gwg"
+      short-id: "1ed136481e0ede74"
+    network: "tcp"
   - name: "🇮🇹 Италия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "84.23.52.91"
@@ -108,6 +123,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "89.208.210.17"
+    port: 2104
+    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "419ec9.relay-edge.net"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
+      short-id: "11f303a9ff001d7c"
+    network: "tcp"
   - name: "🇧🇷 Бразилия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "89.208.210.17"
@@ -274,7 +304,7 @@ proxies:
       public-key: "5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo"
       short-id: "026cb5f83f28c41b"
     network: "tcp"
-  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "89.223.6.106"
     port: 8443
@@ -319,7 +349,7 @@ proxies:
       public-key: "R29slRLgBIlchz3wsFdzIckiOP_SVEemfdTwBtkY4jY"
       short-id: "4577da7532785d7a"
     network: "tcp"
-  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "185.72.146.31"
     port: 443
@@ -440,6 +470,23 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
+  - name: "🇷🇺 Россия [#РКП] #3"
+    type: "vless"
+    server: "194.55.239.82"
+    port: 8443
+    uuid: "f006746d-1e04-4f84-9936-304bbc4afcfc"
+    udp: true
+    tls: true
+    servername: "ru.rushtaxi.ru"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "ru.rushtaxi.ru"
   - name: "🇨🇭 Швейцария | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "136.234.20.131"
@@ -536,11 +583,13 @@ proxy-groups:
     proxies:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇮🇹 Италия | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇧🇷 Бразилия | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
@@ -552,10 +601,10 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
-      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
-      - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
@@ -563,6 +612,7 @@ proxy-groups:
       - "🇺🇸 США | 🔗 Каскад [#РКП] #3"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+      - "🇷🇺 Россия [#РКП] #3"
       - "🇨🇭 Швейцария | 🔗 Каскад [#РКП] #2"
       - "🇨🇭 Швейцария | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8"
