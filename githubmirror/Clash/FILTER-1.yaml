@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-05 08:15:34 UTC
+# 2026-12-05 08:30:48 UTC
 proxies:
   - name: "🇸🇪 Швеция [#РКП]"
     type: "vless"
@@ -49,6 +49,21 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "185.86.147.184"
+    port: 10473
+    uuid: "2a1766d2-5d24-4f88-b62c-833b719a7f51"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "wn-nl17.static-s3.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "qlBbzyG7giSEazWT_Ipl6MPpImJ0UiolvDMmzvDGJgs"
+      short-id: "74eebe83323d24ce"
+    network: "tcp"
   - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "138.124.26.116"
@@ -78,7 +93,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "188.130.231.27"
     port: 8503
@@ -139,7 +154,7 @@ proxies:
       public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
       short-id: "ce4cd8d433634055"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "78.137.109.19"
     port: 443
@@ -184,7 +199,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "185.86.147.184"
     port: 10473
@@ -291,7 +306,7 @@ proxies:
       public-key: "tJ43ggifa3AgFwcwwuBJQCU7A7bfb95v6eyxUAKyOBc"
       short-id: "8131bdec386de92c"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "185.137.233.194"
     port: 443
@@ -407,6 +422,17 @@ proxies:
       - "http/1.1"
     client-fingerprint: "edge"
     skip-cert-verify: false
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
+    type: "trojan"
+    server: "185.86.147.19"
+    port: 9444
+    password: "ZzuFxM5K7KTFfx3sScTrgzAn7wu45GtF"
+    udp: true
+    sni: "vkc9.secured-by-tenzo.sbs"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #8"
     type: "trojan"
     server: "185.86.147.171"
@@ -418,6 +444,26 @@ proxies:
       - "http/1.1"
     client-fingerprint: "edge"
     skip-cert-verify: false
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
+    type: "hysteria2"
+    server: "109.68.212.88"
+    port: 443
+    password: "3c51b9a2-2380-417c-85fc-518007dd0c8c"
+    udp: true
+    sni: "fireedge.eaglors.com"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #3"
+    type: "hysteria2"
+    server: "92.53.120.251"
+    port: 443
+    password: "3c51b9a2-2380-417c-85fc-518007dd0c8c"
+    udp: true
+    sni: "fireedge.eaglors.com"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -425,23 +471,24 @@ proxy-groups:
       - "🇸🇪 Швеция [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП] #2"
       - "🏴 Неизвестный [#РКП]"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇸🇪 Швеция [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
       - "🇮🇹 Италия | 🔗 Каскад [#РКП]"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #4"
@@ -449,6 +496,9 @@ proxy-groups:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #6"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #7"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #8"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #3"
 rules:
   - MATCH,PROXY
