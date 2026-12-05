@@ -1,25 +1,26 @@
 # clash/mihomo subscription
-# 2026-12-05 13:45:34 UTC
+# 2026-12-05 14:00:56 UTC
 proxies:
-  - name: "[KrolekVPNReborn] Finland 🇫🇮 | Игровой 🎮"
+  - name: "[KrolekVPNReborn] Switzerland 🇨🇭"
     type: "vless"
-    server: "food-from-finlda-here-we-go.keno.su"
+    server: "179.43.138.146"
     port: 443
-    uuid: "5a9af404-4b34-4f21-a6b3-5cf506579722"
+    uuid: "f364e387-38fb-45fc-aac7-1ed32658ede3"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "food-from-finlda-here-we-go.keno.su"
+    servername: "chat.deepseek.com"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Au1rmQdDRjlEJk17IfLQv5PBUEEosMWNhAlrWZj6mnY"
-      short-id: "12345678"
-    network: "tcp"
+      public-key: "NHkASezjpfX7xOQ1hBJzrziILeW8Tbi7Y49072LPunw"
+      short-id: "d897d06cd65ef494"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "s6c67504ac5acd8919e0c"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "[KrolekVPNReborn] Finland 🇫🇮 | Игровой 🎮"
+      - "[KrolekVPNReborn] Switzerland 🇨🇭"
 rules:
   - MATCH,PROXY
