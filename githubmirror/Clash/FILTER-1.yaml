@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-05 05:45:35 UTC
+# 2026-12-05 06:00:58 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -48,6 +48,52 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.130.231.27"
+    port: 8503
+    uuid: "3a503713-f9e8-4046-a95b-37866ef14f11"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "rakoja.karzino-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "72.56.241.106"
+    port: 8443
+    uuid: "4293306f-a91e-4495-9ffd-f8bc96475b5f"
+    udp: true
+    tls: true
+    servername: "static.dotameridian.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "32d105ea89c0"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "158.160.198.6"
+    port: 17079
+    uuid: "47426b59-67bd-456f-9622-cfb2399c02f8"
+    udp: true
+    tls: true
+    servername: "api.vk.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "vdhUmgmWyPWr-W0vuerGZ6UJk0_o6x6HZRnUFjvQyTU"
+      short-id: "2f5f3ce89b900d99"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "api-v3-feed"
   - name: "🇷🇺 Россия [#РКП] #2"
     type: "vless"
     server: "176.108.249.56"
@@ -93,7 +139,7 @@ proxies:
       public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
       short-id: "ce4cd8d433634055"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "78.137.109.19"
     port: 443
@@ -108,7 +154,7 @@ proxies:
       public-key: "c8IEc_c_QBmI5YAwILoVH0xw2xC4AJgJDKEYKcmKogo"
       short-id: "7f2e9c4b1a8d6e55"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "185.86.147.184"
     port: 10473
@@ -123,7 +169,7 @@ proxies:
       public-key: "qlBbzyG7giSEazWT_Ipl6MPpImJ0UiolvDMmzvDGJgs"
       short-id: "74eebe83323d24ce"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "81.163.23.123"
     port: 8463
@@ -138,7 +184,7 @@ proxies:
       public-key: "7GpKlTm_s0v0ekg80qVuB4w366CYKZgmoQT33vn72Vw"
       short-id: "f26ca9ca"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "185.86.147.184"
     port: 10473
@@ -170,6 +216,21 @@ proxies:
     grpc-opts:
       grpc-service-name: "UpdateService"
   - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "185.72.146.31"
+    port: 443
+    uuid: "b883936e-4bf5-4e11-ada5-06e55f5bb8b6"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "static.rutube.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "r2LKeGcAmCcOoY4EwBNHF6dnl3Jh-HJNfTnRD8EtiF0"
+      short-id: "0316923a5b5a3f5b"
+    network: "tcp"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "188.225.18.199"
     port: 38363
@@ -230,7 +291,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "7b9452553f64"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "136.234.36.36"
     port: 2053
@@ -261,6 +322,17 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "fbc9077ac9ef"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+    type: "trojan"
+    server: "185.86.147.171"
+    port: 2223
+    password: "fGaQTqndPrqDahASTnWN4T-2xS2zKCgB"
+    udp: true
+    sni: "vkc9.secured-by-tenzo.sbs"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -268,19 +340,24 @@ proxy-groups:
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇰🇿 Казахстан [#РКП]"
       - "🇷🇺 Россия [#РКП] #3"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия [#РКП]"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
 rules:
   - MATCH,PROXY
