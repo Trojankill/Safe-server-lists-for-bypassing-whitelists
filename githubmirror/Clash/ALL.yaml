@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-06 18:30:50 UTC
+# 2026-12-06 18:45:36 UTC
 proxies:
   - name: "🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd"
     type: "vless"
@@ -245,6 +245,23 @@ proxies:
       headers:
         Host:
           - "technolife.com"
+  - name: "🇱🇻 Latvia [*CIDR]"
+    type: "vless"
+    server: "95.181.226.64"
+    port: 19447
+    uuid: "0d74de92-1032-4ef3-a6ea-6b48dadc0154"
+    udp: true
+    tls: true
+    servername: "ruassets.staticdeliverycdn.com"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/bs-pilot-ws"
+      headers:
+        Host: "ruassets.staticdeliverycdn.com"
   - name: "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇸🇪 Швеция"
     type: "vless"
     server: "188.225.62.97"
@@ -629,20 +646,6 @@ proxies:
       public-key: "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38"
       short-id: "8f3c6e2a1b5d4f09"
     network: "tcp"
-  - name: "NO GEO [*CIDR]"
-    type: "vless"
-    server: "201.51.11.65"
-    port: 443
-    uuid: "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "absolute-disaster.org"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8"
-    network: "tcp"
   - name: "🇩🇪 [BL] Сервер 120"
     type: "vless"
     server: "151.241.173.112"
@@ -858,7 +861,7 @@ proxies:
       public-key: "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg"
       short-id: "4fc82b26aecb"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇷🇺 [*CIDR]"
     type: "vless"
     server: "72.56.234.209"
     port: 443
@@ -1167,7 +1170,21 @@ proxies:
     servername: "vps3.nemnogogo.com"
     alpn:
       - "h2"
-    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "mobile.api.Event"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+    type: "vless"
+    server: "201.51.12.98"
+    port: 443
+    uuid: "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
+    udp: true
+    tls: true
+    servername: "vps3.nemnogogo.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
@@ -1216,20 +1233,6 @@ proxies:
     reality-opts:
       public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
       short-id: "19253fae84102271"
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "vless"
-    server: "188.225.58.244"
-    port: 443
-    uuid: "3b66647d-5d84-4707-83fc-d0a8d2caf64e"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "judicial.onlinevsega.com"
-    alpn:
-      - "h2"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
     network: "tcp"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -2075,7 +2078,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: ""
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "5.23.53.44"
     port: 443
@@ -2092,7 +2095,7 @@ proxies:
       path: "/"
       headers:
         Host: "baza221.wba-pn.ru"
-  - name: "🇳🇱 The Netherlands [*CIDR] #3"
+  - name: "🇳🇱 The Netherlands [*CIDR] #2"
     type: "vless"
     server: "5.23.53.44"
     port: 443
@@ -2136,48 +2139,6 @@ proxies:
     reality-opts:
       public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
       short-id: "e8295d03424ff37a"
-    network: "tcp"
-  - name: "🇱🇻 Latvia [*CIDR]"
-    type: "vless"
-    server: "37.235.220.1"
-    port: 443
-    uuid: "6415b812-e509-4f77-9a9b-97eabedcf141"
-    udp: true
-    tls: true
-    servername: "lv-rzlrgvv4.sova.toys"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇫🇮 Finland [*CIDR] #3"
-    type: "vless"
-    server: "37.235.243.133"
-    port: 443
-    uuid: "6415b812-e509-4f77-9a9b-97eabedcf141"
-    udp: true
-    tls: true
-    servername: "fi-pjdhsoyr.sova.toys"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇫🇮 Finland [*CIDR] #4"
-    type: "vless"
-    server: "37.235.243.193"
-    port: 443
-    uuid: "6415b812-e509-4f77-9a9b-97eabedcf141"
-    udp: true
-    tls: true
-    servername: "fi-pjdhsoyr.sova.toys"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
     network: "tcp"
   - name: "🇬🇧 [BL] Сервер 372"
     type: "vless"
@@ -3437,7 +3398,7 @@ proxies:
       public-key: "JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4"
       short-id: "3019a6f3ed332ef1"
     network: "tcp"
-  - name: "AetrisVPN White list ┃ 1️⃣ IP: 109.120.188.1 (CIDR) ┃ 🇦🇹 Австрия"
+  - name: "🇦🇹 Austria [*CIDR] VK"
     type: "vless"
     server: "109.120.188.1"
     port: 443
@@ -3587,6 +3548,22 @@ proxies:
       public-key: "yfpQBJH_aRKHa--3DCWjUMi3l1KFagKP0MYRxyXCumI"
       short-id: "19262bbf0eade73f"
     network: "tcp"
+  - name: "🇯🇵 Japan [*CIDR]"
+    type: "vless"
+    server: "45.91.54.166"
+    port: 35812
+    uuid: "abf51bb0-d189-457f-b081-efc15a10a45d"
+    udp: true
+    tls: true
+    servername: "jp.jetstoreapp.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "cSal9XsBbuRdzgFIfn75nnoFZJTWmzEj3mYb1E8msEk"
+      short-id: "9323df4cb9e0842a"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "5eb5c18502f0"
   - name: "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇧🇾 Беларусь"
     type: "vless"
     server: "147.45.237.40"
@@ -3946,22 +3923,6 @@ proxies:
       public-key: "zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY"
       short-id: "fcfff30694e4a94b"
     network: "tcp"
-  - name: "🇮🇪 Ireland | 🌐 [*CIDR]"
-    type: "vless"
-    server: "200.165.237.210"
-    port: 443
-    uuid: "cd04d7d5-8787-4f4c-b991-6b284bfad168"
-    udp: true
-    tls: true
-    servername: "a48ce.lumariqis.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "JDUHaCWFryv7gFDYFcjcbdZiMJ7ympfTJGB8JXDwEnU"
-      short-id: "798467fa"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
   - name: "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇬🇧 Великобритания"
     type: "vless"
     server: "83.168.122.72"
@@ -4303,7 +4264,7 @@ proxies:
     reality-opts:
       public-key: "vZ22ThhkpXUd5-tY-v5TTrouLHjgYYmeQgqeLt7HRz0"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #2"
+  - name: "🇳🇱 The Netherlands [*CIDR] #3"
     type: "vless"
     server: "94.228.126.212"
     port: 443
@@ -4437,6 +4398,20 @@ proxies:
       public-key: "Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg"
       short-id: "d52d3ecf49447c2a"
     network: "tcp"
+  - name: "🇩🇪 Germany [*CIDR]"
+    type: "vless"
+    server: "95e489t.pl17.hopnode.icu"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    udp: true
+    tls: true
+    servername: "95e489t.pl17.hopnode.icu"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4"
+      short-id: "1463e3da6fb051f8"
+    network: "tcp"
   - name: "🇸🇬 [BL] Сервер 345"
     type: "vless"
     server: "206.206.78.36"
@@ -4547,7 +4522,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: ""
-  - name: "🇷🇺 [WL] Сервер 23"
+  - name: "🇷🇺 Russia | 🌐 [*CIDR] #2"
     type: "vless"
     server: "176.57.215.54"
     port: 37508
@@ -4555,7 +4530,7 @@ proxies:
     udp: true
     tls: true
     servername: "www.oracle.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
@@ -5979,7 +5954,7 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇩🇪 Germany [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR] #2"
     type: "hysteria2"
     server: "189.74.106.172"
     port: 54183
@@ -6056,6 +6031,7 @@ proxy-groups:
       - "🇺🇸 [BL] Сервер 277"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇳🇱 [BL] Сервер 278"
+      - "🇱🇻 Latvia [*CIDR]"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇸🇪 Швеция"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇳🇱 Нидерланды"
       - "🇸🇬 [BL] Сервер 280"
@@ -6082,7 +6058,6 @@ proxy-groups:
       - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #2"
       - "Germany | tradingview.com | TCP | [#LSO - #LinSpisokObhod]"
       - "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd"
-      - "NO GEO [*CIDR]"
       - "🇩🇪 [BL] Сервер 120"
       - "🇺🇸 [WL] Сервер 17"
       - "🇺🇸 [VL] США #424 | РосТуннель t.me/rjsxrd"
@@ -6097,7 +6072,7 @@ proxy-groups:
       - "🇳🇴 Norway [*CIDR]"
       - "AetrisVPN White list ┃ ✅ SNI: dl.google.com ┃ 🇳🇴 Норвегия t.me/rjsxrd"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-      - "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 🇷🇺 [*CIDR]"
       - "🇵🇱 [WL] Сервер 10"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇬🇧 Великобритания"
       - "🇸🇪 [BL] Сервер 346"
@@ -6118,10 +6093,10 @@ proxy-groups:
       - "🇩🇪 Germany — #21"
       - "🇩🇪 Germany — #20"
       - "🇷🇺 Russia [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "AetrisVPN White list ┃ ✅ SNI: www.vk.com ┃ 🇩🇪 Германия"
       - "🇺🇸 [BL] Сервер 312"
       - "🇨🇭 Switzerland — #9"
-      - "🇳🇱 The Netherlands [*CIDR]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇦🇺 [BL] Сервер 315"
@@ -6178,13 +6153,10 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: www.vk.com ┃ 🇨🇦 Канада"
       - "🇨🇿 Czechia [*CIDR]"
       - "🇵🇱 [BL/AI] Сервер 386"
+      - "🇳🇱 The Netherlands [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR] #2"
-      - "🇳🇱 The Netherlands [*CIDR] #3"
       - "🇪🇪 [BL] Сервер 109"
       - "🇪🇪 [BL] Сервер 110"
-      - "🇱🇻 Latvia [*CIDR]"
-      - "🇫🇮 Finland [*CIDR] #3"
-      - "🇫🇮 Finland [*CIDR] #4"
       - "🇬🇧 [BL] Сервер 372"
       - "Russia | eh.vk.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Russia | www.gosuslugi.ru | TCP | [#LSO - #LinSpisokObhod]"
@@ -6269,7 +6241,7 @@ proxy-groups:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "AetrisVPN White list ┃ ✅ SNI: ligastavok.ru ┃ 🇵🇱 Польша"
       - "Бесплатный VPN tg:VLESSFORU 🇦🇹 #2"
-      - "AetrisVPN White list ┃ 1️⃣ IP: 109.120.188.1 (CIDR) ┃ 🇦🇹 Австрия"
+      - "🇦🇹 Austria [*CIDR] VK"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия #5"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇿🇦 ЮАР"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия #6"
@@ -6279,6 +6251,7 @@ proxy-groups:
       - "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇴"
       - "Бесплатный VPN tg:VLESSFORU 🇺🇸"
+      - "🇯🇵 Japan [*CIDR]"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇧🇾 Беларусь"
       - "🇫🇮 [BL] Сервер 125"
       - "🇦🇹 Austria — #4"
@@ -6303,7 +6276,6 @@ proxy-groups:
       - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "Бесплатный VPN tg:VLESSFORU 🇫🇷"
-      - "🇮🇪 Ireland | 🌐 [*CIDR]"
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇬🇧 Великобритания"
       - "🇩🇪 [BL] Сервер 411"
       - "Бесплатный VPN tg:VLESSFORU 🇺🇸 #2"
@@ -6327,7 +6299,7 @@ proxy-groups:
       - "🇬🇧 [VL] Великобритания #666 | РосТуннель t.me/rjsxrd"
       - "🇪🇺 AetrisVPN t.me/rjsxrd"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #2"
+      - "🇳🇱 The Netherlands [*CIDR] #3"
       - "🇱🇻 Latvia [*CIDR] #2"
       - "🇮🇹 [BL] Сервер 418"
       - "🇮🇹 Italy — #40"
@@ -6336,6 +6308,7 @@ proxy-groups:
       - "🇩🇪 [BL/AI] Сервер 65"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇩🇪 Германия #3"
       - "Finland | sun9-37.userapi.com | TCP | [#LSO - #LinSpisokObhod]"
+      - "🇩🇪 Germany [*CIDR]"
       - "🇸🇬 [BL] Сервер 345"
       - "🇸🇬 [BL] Сервер 88"
       - "🇬🇧 [BL] Сервер 420"
@@ -6343,7 +6316,7 @@ proxy-groups:
       - "🇫🇷 France — #31"
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇩🇪 Германия #5"
       - "🇷🇺 Russia | 🌐 [*CIDR]"
-      - "🇷🇺 [WL] Сервер 23"
+      - "🇷🇺 Russia | 🌐 [*CIDR] #2"
       - "🇳🇱 [BL] Сервер 431"
       - "🇺🇸 [BL] Сервер 24"
       - "AetrisVPN White list ┃ ✅ SNI: amd.com ┃ 🇪🇪 Эстония"
@@ -6467,7 +6440,7 @@ proxy-groups:
       - "🇩🇪 [BL] Сервер 206"
       - "🇳🇱 [BL] Сервер 213"
       - "🇳🇱 [BL] Сервер 212"
-      - "🇩🇪 Germany [*CIDR]"
+      - "🇩🇪 Germany [*CIDR] #2"
       - "🇫🇮 [BL] Сервер 245"
       - "Бесплатный VPN tg:VLESSFORU 🇸🇪"
       - "Бесплатный VPN tg:VLESSFORU 🇸🇪 #2"
