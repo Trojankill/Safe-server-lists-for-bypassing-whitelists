@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-06 03:30:55 UTC
+# 2026-12-06 03:45:33 UTC
 proxies:
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -150,6 +150,22 @@ proxies:
     client-fingerprint: "qq"
     skip-cert-verify: false
     network: "tcp"
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "194.55.239.57"
+    port: 666
+    uuid: "4a6001ed-9a73-4d1d-8f1a-b62ee7c7b625"
+    udp: true
+    tls: true
+    servername: "max.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "E_j9qer8VG87fYf6T-mySq01RcBdmhtMI_2h0powPnM"
+      short-id: "2a2935ca1daefcde"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇰🇿 Казахстан [#РКП]"
     type: "vless"
     server: "194.87.138.206"
@@ -225,7 +241,7 @@ proxies:
       public-key: "D0UNiZXtNh5GpnNRWl8595qyfqNr8v9KENMnVJ3vsCM"
       short-id: "b615d8736170f5be"
     network: "tcp"
-  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "188.225.32.127"
     port: 443
@@ -329,7 +345,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #3"
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "193.233.112.223"
     port: 8443
@@ -433,6 +449,18 @@ proxies:
       - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
+    type: "trojan"
+    server: "78.159.250.172"
+    port: 443
+    password: "2omk9BGDkoE2djptzmQsb1a-9VAdqobB"
+    udp: true
+    sni: "node228.overgroup.cloud"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
   - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП] #3"
     type: "trojan"
     server: "185.86.145.223"
@@ -469,7 +497,16 @@ proxies:
       - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
+    type: "trojan"
+    server: "185.86.147.108"
+    port: 11488
+    password: "gUB2_ewNVzMo4BvFQB0zsfzGMmXcnjx6"
+    udp: true
+    sni: "nownl.cishosts.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
     type: "hysteria2"
     server: "185.193.90.31"
     port: 443
@@ -485,7 +522,7 @@ proxies:
     udp: true
     sni: "vpn.line.sdcsduhsdhfgsdf.ru"
     skip-cert-verify: false
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
     type: "hysteria2"
     server: "185.193.90.31"
     port: 443
@@ -493,7 +530,7 @@ proxies:
     udp: true
     sni: "vpn.line.sdcsduhsdhfgsdf.ru"
     skip-cert-verify: false
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
     type: "hysteria2"
     server: "81.163.21.45"
     port: 443
@@ -501,7 +538,7 @@ proxies:
     udp: true
     sni: "vpn.line.sdcsduhsdhfgsdf.ru"
     skip-cert-verify: false
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
     type: "hysteria2"
     server: "82.148.20.95"
     port: 443
@@ -523,32 +560,35 @@ proxy-groups:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇦🇹 Австрия | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП]"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
       - "🇰🇿 Казахстан [#РКП]"
       - "🏴 Неизвестный [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
-      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #3"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇺🇦 Украина | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
-      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #3"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #4"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #3"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #4"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #5"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
 rules:
   - MATCH,PROXY
