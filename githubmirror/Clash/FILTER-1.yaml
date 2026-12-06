@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-06 18:15:36 UTC
+# 2026-12-06 18:30:50 UTC
 proxies:
   - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -228,6 +228,21 @@ proxies:
     network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
     type: "vless"
+    server: "188.225.44.97"
+    port: 12358
+    uuid: "6b7ad43f-24c9-4f5f-b05d-f64e3b4da560"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "6V01vmstwvGJXz2r2eHE55Fr_L1KRYhjCwk5KD6CwmE"
+      short-id: "b6f632a91065521e"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+    type: "vless"
     server: "185.186.142.75"
     port: 9443
     uuid: "7dd1c08c-5dc9-4574-ae3b-ed9f008597c2"
@@ -242,7 +257,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "UpdateService"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "160.5.218.12"
     port: 2053
@@ -393,7 +408,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "160.5.219.150"
     port: 443
@@ -422,7 +437,7 @@ proxies:
       public-key: "iivfHbIzC0lsTIlaJFsQeCwjW9UmvK2j24gBLI_Qazc"
       short-id: "7efc49a502088d31"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
     type: "vless"
     server: "83.171.241.206"
     port: 443
@@ -446,6 +461,14 @@ proxies:
     sni: "84-23-52-100.sslip.io"
     alpn:
       - "h3"
+    skip-cert-verify: false
+  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #2"
+    type: "hysteria2"
+    server: "45.139.24.119"
+    port: 25443
+    password: "BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA"
+    udp: true
+    sni: "hy2.u-xo.ru"
     skip-cert-verify: false
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
     type: "hysteria2"
@@ -478,6 +501,7 @@ proxy-groups:
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇳🇬 Нигерия | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
@@ -487,10 +511,11 @@ proxy-groups:
       - "🇷🇺 Россия [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП] #2"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #3"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
 rules:
   - MATCH,PROXY
