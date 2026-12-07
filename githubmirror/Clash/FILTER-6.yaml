@@ -1,74 +1,63 @@
 # clash/mihomo subscription
-# 2026-12-07 15:30:49 UTC
+# 2026-12-07 15:45:36 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇰🇿 🇺🇸 | [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇬🇧 🇳🇱 | [*CIDR]"
     type: "vless"
-    server: "138.16.128.187"
+    server: "r3.seguroservice.ru"
     port: 443
-    uuid: "209e201c-46df-48a9-9416-f49882e55679"
+    uuid: "b12f4515-d42a-44e8-a657-61aca6203cb9"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "lqaiilj.videoruru.shop"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "XUkV-040nARDfwt5v2KrzfYfD9RDXaLWQlyIA6HOdFA"
-      short-id: "b6f6b14adad568b0"
-    network: "tcp"
-  - name: "🇪🇸 Spain | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "109.248.239.34"
-    port: 443
-    uuid: "4e9c44d1-2bb1-00cc-97fd-d9fe83d0ad86"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "br34.conversiyalive.org"
+    servername: "sub2.seguroservice.ru"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "_-B19at7zhSJExHA2iEaK-e0ACemN6lQlrk6U2WVZFM"
-      short-id: "368dcfcec031b1ce"
+      public-key: "ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU"
+      short-id: "0ec87f5575bcd41d"
     network: "tcp"
-  - name: "🇹🇷 Turkey | [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "5.45.82.23"
-    port: 443
-    uuid: "a7970b8b-800b-45b6-8533-0ba6c37bd18b"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "tr.staticedge.cloud"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4"
-      short-id: "3019a6f3ed332ef1"
-    network: "tcp"
-  - name: "🇷🇺 Russia | [*CIDR]"
-    type: "vless"
-    server: "95.129.234.40"
+    server: "89.223.7.254"
     port: 8443
-    uuid: "e6baff57-63c0-002a-9312-885918161831"
+    uuid: "e0b725fe-8ece-4897-b71b-568dcbd07ba5"
     udp: true
     tls: true
-    servername: "strm.yandex.net"
-    client-fingerprint: "android"
+    servername: "bellachao.nolags.pw"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI"
-      short-id: "fbe2d169f20b"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
+    network: "ws"
+    ws-opts:
+      path: "/nolags"
+      headers:
+        Host: "bellachao.nolags.pw"
+  - name: "🌐 Anycast-IP | 🇩🇪 [*CIDR]"
+    type: "hysteria2"
+    server: "vpn.line.sdcsduhsdhfgsdf.ru"
+    port: 443
+    password: "dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8"
+    udp: true
+    sni: "vpn.line.sdcsduhsdhfgsdf.ru"
+    skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇦🇱 🇩🇪 [*CIDR]"
+    type: "hysteria2"
+    server: "vpn.line.sdcsduhsdhfgsdf.ru"
+    port: 443
+    password: "dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8"
+    udp: true
+    sni: "vpn.line.sdcsduhsdhfgsdf.ru"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇰🇿 🇺🇸 | [*CIDR]"
-      - "🇪🇸 Spain | 🌐 | [*CIDR]"
-      - "🇹🇷 Turkey | [*CIDR]"
-      - "🇷🇺 Russia | [*CIDR]"
+      - "🌐 Anycast-IP | 🇬🇧 🇳🇱 | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 [*CIDR]"
+      - "🌐 Anycast-IP | 🇦🇱 🇩🇪 [*CIDR]"
 rules:
   - MATCH,PROXY
