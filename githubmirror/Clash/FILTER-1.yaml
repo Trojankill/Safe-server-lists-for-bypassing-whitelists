@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-07 07:45:35 UTC
+# 2026-12-07 08:00:59 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -226,6 +226,19 @@ proxies:
     reality-opts:
       public-key: "CYOxdK7VE9YZ6bBqLpaBHfrAie9wB0AOIwgUsLEwXV0"
     network: "tcp"
+  - name: "🇩🇪 Германия [#РКП]"
+    type: "vless"
+    server: "92.246.136.172"
+    port: 443
+    uuid: "8f25ca56-090e-4a74-b7cd-89222a0bdfb0"
+    udp: true
+    tls: true
+    servername: "dl-cdn.alpinelinux.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28"
+    network: "tcp"
   - name: "🇷🇺 Россия [#РКП] #2"
     type: "vless"
     server: "81.177.220.97"
@@ -286,6 +299,23 @@ proxies:
       public-key: "ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU"
       short-id: "0ec87f5575bcd41d"
     network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "91.215.42.63"
+    port: 443
+    uuid: "bae4a27d-99db-49a4-be2e-6060c53ffc93"
+    udp: true
+    tls: true
+    servername: "me.nehtar.ru"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/v1/data/sync/"
+      headers:
+        Host: "me.nehtar.ru"
   - name: "🇮🇪 Ирландия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "109.73.202.17"
@@ -441,10 +471,12 @@ proxy-groups:
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇮🇪 Ирландия | 🔗 Каскад [#РКП]"
       - "🇮🇪 Ирландия | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП] #3"
