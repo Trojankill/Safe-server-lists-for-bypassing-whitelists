@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-07 12:30:52 UTC
+# 2026-12-07 12:45:39 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -1582,6 +1582,70 @@ proxies:
     network: "h2"
     h2-opts:
       path: "/somonxh"
+  - name: "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "201.24.57.197"
+    port: 443
+    uuid: "445d1ab4-91c8-000d-a5eb-4c6b79064328"
+    udp: true
+    tls: true
+    servername: "net.1.nemnogogo.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "gw.v2.StreamService"
+  - name: "🇮🇹 Италия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "201.24.56.36"
+    port: 443
+    uuid: "445d1ab4-91c8-001e-a5eb-4c6b79064328"
+    udp: true
+    tls: true
+    servername: "data.1.nemnogogo.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "app.v1.MetricsService"
+  - name: "🇮🇹 Италия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "201.24.56.36"
+    port: 443
+    uuid: "445d1ab4-91c8-001f-a5eb-4c6b79064328"
+    udp: true
+    tls: true
+    servername: "data.1.nemnogogo.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "app.v1.MetricsService"
+  - name: "🇯🇵 Япония | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "201.24.57.197"
+    port: 443
+    uuid: "445d1ab4-91c8-0022-a5eb-4c6b79064328"
+    udp: true
+    tls: true
+    servername: "net.1.nemnogogo.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "gw.v2.StreamService"
   - name: "🇳🇱 [BL] Сервер 65"
     type: "vless"
     server: "free-amsterdam-node-1.cloudwidecdn.com"
@@ -2199,6 +2263,21 @@ proxies:
     reality-opts:
       public-key: "0kNvgruPzd9u70wqDKOBeSTGkg-xp80cNoQtbkqWm00"
       short-id: "a931c1b4e496caa2"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "94.26.228.70"
+    port: 14293
+    uuid: "5c66b91d-c11f-4eef-8ee9-f85255697676"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "94.26.228.70"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Uk0lkzXOEC1pbahlfe6KCawkMtG2rjBZJTuucpGgMCg"
+      short-id: "69bcff3e083d91ec"
     network: "tcp"
   - name: "🇸🇪 Sweden | 🌐 [*CIDR] #2"
     type: "vless"
@@ -3447,7 +3526,7 @@ proxies:
       public-key: "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU"
       short-id: "10e6b484e4ec"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "31.128.40.80"
     port: 443
@@ -5410,6 +5489,22 @@ proxies:
       public-key: "_rOwbGC1kgrot0Fu01zaqcw23eKBPXAuR21ReXsvJAE"
       short-id: "8f36a52ab3d6aa24"
     network: "tcp"
+  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "84.38.184.45"
+    port: 443
+    uuid: "fd6865a6-e531-4a11-af60-5a1532efad39"
+    udp: true
+    tls: true
+    servername: "71a4e.tornadonext.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "I4ekKrsqKlatLoJvQMGshZMuzggeWtAE_DwzJeiEuA4"
+      short-id: "e12fb2b8"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇩🇪 [BL] Сервер 239"
     type: "vless"
     server: "206.1.96.127"
@@ -7007,6 +7102,10 @@ proxy-groups:
       - "🇱🇺 Люксембург | 🔗 Каскад [#РКП]"
       - "AetrisVPN White list ┃ ✅ SNI: yastatic.net ┃ 🇩🇪 Германия"
       - "AetrisVPN White list ┃ ✅ SNI: yastatic.net ┃ 🇬🇧 Великобритания"
+      - "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
+      - "🇮🇹 Италия | 🔗 Каскад [#РКП]"
+      - "🇮🇹 Италия | 🔗 Каскад [#РКП] #2"
+      - "🇯🇵 Япония | 🔗 Каскад [#РКП]"
       - "🇳🇱 [BL] Сервер 65"
       - "🇹🇷 [BL/AI] Сервер 433"
       - "🇺🇸 [BL] Сервер 287"
@@ -7048,6 +7147,7 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: www.vk.com ┃ 🇨🇦 Канада"
       - "🇩🇪 Germany — #20"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇸🇪 Sweden | 🌐 [*CIDR] #2"
       - "🇵🇱 [BL/AI] Сервер 435"
       - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #3"
@@ -7131,7 +7231,7 @@ proxy-groups:
       - "🇩🇪 [BL] Сервер 121"
       - "AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇩🇪 Германия #2"
       - "🇩🇪 [BL] Сервер 99"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇫🇮 Finland | TG: @HardVpn_robot t.me/rjsxrd"
       - "🇳🇱 [WL] Сервер 122"
       - "🇬🇧 United Kingdom — #38"
@@ -7262,6 +7362,7 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: www.amazon.com ┃ 🇫🇷 Франция"
       - "🇩🇪 Germany | 🌐 [*CIDR] #3"
       - "🇩🇪 [BL] Сервер 376"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇩🇪 [BL] Сервер 239"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇬🇧 Великобритания #3"
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandexcloud.net ┃ 🇩🇪 Германия"
