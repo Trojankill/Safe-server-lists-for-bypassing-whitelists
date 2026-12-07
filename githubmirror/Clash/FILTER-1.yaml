@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-07 13:01:05 UTC
+# 2026-12-07 13:15:35 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -78,6 +78,21 @@ proxies:
     reality-opts:
       public-key: "XUkV-040nARDfwt5v2KrzfYfD9RDXaLWQlyIA6HOdFA"
       short-id: "b6f6b14adad568b0"
+    network: "tcp"
+  - name: "🇭🇺 Венгрия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.225.36.238"
+    port: 443
+    uuid: "39909c98-ba1b-4ee9-9e5c-6f35ab0149d6"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    encryption: "mlkem768x25519plus.xorpub.0rtt.1_coi21c-2IwqPUeoV6r9BwjGcI7iRys5-nDVXelQkY"
+    servername: "edge-de5.mystatic-cdn.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
     network: "tcp"
   - name: "🇱🇺 Люксембург | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -427,6 +442,83 @@ proxies:
       public-key: "FM_FCyXj3OKqsDvc7ABvxiYC5G1dP_H5W0wjqPOg2Sc"
       short-id: "b981bd7d4c24cddf"
     network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "188.225.38.248"
+    port: 443
+    uuid: "c38e345c-c044-47f2-932e-e67cebdfd28a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ign.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "CV0z7-qi9Htq5AY765PDZy74ZV8bjMyCfWWLG-Ea_2s"
+      short-id: "fe2e437f64f2da7a"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+    type: "vless"
+    server: "89.223.7.254"
+    port: 8443
+    uuid: "e0b725fe-8ece-4897-b71b-568dcbd07ba5"
+    udp: true
+    tls: true
+    servername: "bellachao.nolags.pw"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/nolags"
+      headers:
+        Host: "bellachao.nolags.pw"
+  - name: "🇳🇴 Норвегия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "153.76.167.137"
+    port: 2096
+    uuid: "e3b6a9f0-29dd-4d5d-9556-027d50e6b4ae"
+    udp: true
+    tls: true
+    servername: "id.vk.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇺🇸 США | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "217.19.122.168"
+    port: 2096
+    uuid: "e3b6a9f0-29dd-4d5d-9556-027d50e6b4ae"
+    udp: true
+    tls: true
+    servername: "id.vk.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇦🇹 Австрия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "185.86.147.77"
+    port: 10091
+    uuid: "e56e03db-b61c-4a1c-8efa-fad534260c97"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "185.86.147.77"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg"
+      short-id: "abcd"
+    network: "tcp"
   - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "83.166.244.36"
@@ -514,6 +606,7 @@ proxy-groups:
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
+      - "🇭🇺 Венгрия | 🔗 Каскад [#РКП]"
       - "🇱🇺 Люксембург | 🔗 Каскад [#РКП]"
       - "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
       - "🇮🇹 Италия | 🔗 Каскад [#РКП]"
@@ -537,6 +630,11 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇧🇬 Болгария | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+      - "🇳🇴 Норвегия | 🔗 Каскад [#РКП]"
+      - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
+      - "🇦🇹 Австрия | 🔗 Каскад [#РКП] #2"
       - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #4"
