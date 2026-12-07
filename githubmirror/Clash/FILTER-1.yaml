@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-07 19:45:35 UTC
+# 2026-12-07 20:01:02 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -110,6 +110,20 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "b68cfd16c9b1a48fc2"
+  - name: "🇹🇷 Турция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "94.228.173.184"
+    port: 443
+    uuid: "77b958fe-a83f-416d-97c6-0db330a0ce01"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "q9m4tr20t8.kaspers.icu"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "iUS9CkXqtgOLI1k0OKeyKp_Ux3Mfmrp8I731T6IRpTk"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "160.5.218.12"
@@ -186,7 +200,7 @@ proxies:
       public-key: "gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s"
       short-id: "abcded1950c35dcc"
     network: "tcp"
-  - name: "🇹🇷 Турция | 🔗 Каскад [#РКП]"
+  - name: "🇹🇷 Турция | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "193.233.223.232"
     port: 443
@@ -292,6 +306,21 @@ proxies:
     grpc-opts:
       grpc-service-name: "grpc"
   - name: "🇷🇺 Россия [#РКП] #2"
+    type: "vless"
+    server: "138.16.184.215"
+    port: 443
+    uuid: "fd28c233-ff83-4273-9b75-c84a56ecac7b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.yandex.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0"
+      short-id: "15d14dc53688368c"
+    network: "tcp"
+  - name: "🇷🇺 Россия [#РКП] #3"
     type: "trojan"
     server: "185.229.9.95"
     port: 443
@@ -324,12 +353,13 @@ proxy-groups:
       - "🇮🇳 Индия | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #4"
+      - "🇹🇷 Турция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
-      - "🇹🇷 Турция | 🔗 Каскад [#РКП]"
+      - "🇹🇷 Турция | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #3"
       - "🇷🇺 Россия [#РКП]"
@@ -337,6 +367,7 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇷🇺 Россия [#РКП] #2"
+      - "🇷🇺 Россия [#РКП] #3"
       - "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
