@@ -1,7 +1,22 @@
 # clash/mihomo subscription
-# 2026-12-07 16:45:36 UTC
+# 2026-12-07 17:01:04 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇬🇧 🇳🇱 | [*CIDR]"
+  - name: "🇷🇺 Russia | [*CIDR]"
+    type: "vless"
+    server: "185.16.213.21"
+    port: 443
+    uuid: "3d14edf9-da6d-406f-b03c-00be55395229"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "internity.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "R_km5hxsfjRUsnZfSOBYxB9DwShSIwYacXduHR8_9gE"
+      short-id: "dfcc5c5ac8507f95"
+    network: "tcp"
+  - name: "🇳🇱 The Netherlands | 🌐 [*CIDR]"
     type: "vless"
     server: "r3.seguroservice.ru"
     port: 443
@@ -10,54 +25,26 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "sub2.seguroservice.ru"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU"
       short-id: "0ec87f5575bcd41d"
     network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR]"
-    type: "vless"
-    server: "89.223.7.254"
-    port: 8443
-    uuid: "e0b725fe-8ece-4897-b71b-568dcbd07ba5"
-    udp: true
-    tls: true
-    servername: "bellachao.nolags.pw"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/nolags"
-      headers:
-        Host: "bellachao.nolags.pw"
-  - name: "🌐 Anycast-IP | 🇩🇪 [*CIDR]"
-    type: "hysteria2"
-    server: "vpn.line.sdcsduhsdhfgsdf.ru"
-    port: 443
-    password: "dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8"
-    udp: true
-    sni: "vpn.line.sdcsduhsdhfgsdf.ru"
-    skip-cert-verify: false
   - name: "🌐 Anycast-IP | 🇦🇱 🇩🇪 [*CIDR]"
     type: "hysteria2"
-    server: "vpn.line.sdcsduhsdhfgsdf.ru"
+    server: "vpn2.line.sdcsduhsdhfgsdf.ru"
     port: 443
-    password: "dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8"
+    password: "deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9"
     udp: true
     sni: "vpn.line.sdcsduhsdhfgsdf.ru"
-    alpn:
-      - "h3"
     skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇬🇧 🇳🇱 | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🌐 Anycast-IP | 🇩🇪 [*CIDR]"
+      - "🇷🇺 Russia | [*CIDR]"
+      - "🇳🇱 The Netherlands | 🌐 [*CIDR]"
       - "🌐 Anycast-IP | 🇦🇱 🇩🇪 [*CIDR]"
 rules:
   - MATCH,PROXY
