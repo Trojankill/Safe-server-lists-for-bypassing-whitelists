@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-07 04:15:35 UTC
+# 2026-12-07 04:30:46 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -441,6 +441,23 @@ proxies:
       public-key: "XRhDQ9GSGfSQ_A_c8eIwgVmCu78XUHq49f3xbpvB2Xc"
       short-id: "5ae2728a338a03ce"
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "185.86.145.183"
+    port: 443
+    uuid: "9f8f9e22-279c-4557-bac7-8c1288faf77e"
+    udp: true
+    tls: true
+    servername: "apiws.wytys.ru"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/nl7ws"
+      headers:
+        Host: "apiws.wytys.ru"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "188.130.231.58"
@@ -456,6 +473,21 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.225.37.75"
+    port: 443
+    uuid: "ae626270-b815-4343-8c3b-299b8fac3d4f"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cdn.xhttp.dev"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "R29slRLgBIlchz3wsFdzIckiOP_SVEemfdTwBtkY4jY"
+      short-id: "4577da7532785d7a"
+    network: "tcp"
   - name: "🇩🇪 Германия [#РКП] #3"
     type: "vless"
     server: "92.246.139.171"
@@ -470,7 +502,7 @@ proxies:
     reality-opts:
       public-key: "kPK-5_69umJb2-wJESlWtunsbnL0m-XmE4Jx9Uesqxk"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "160.5.218.12"
     port: 2053
@@ -484,7 +516,7 @@ proxies:
     reality-opts:
       public-key: "vZ22ThhkpXUd5-tY-v5TTrouLHjgYYmeQgqeLt7HRz0"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "168.113.142.147"
     port: 443
@@ -528,6 +560,18 @@ proxies:
       public-key: "PyuTgGxPzl6lT_oLpy_PUzBWS1n-9Xo8CYLCNPsJh3k"
       short-id: "231ba4d8826bfa81"
     network: "tcp"
+  - name: "🇱🇹 Литва | 🔗 Каскад [#РКП]"
+    type: "hysteria2"
+    server: "46.8.210.33"
+    port: 8446
+    password: "9f8f9e22-279c-4557-bac7-8c1288faf77e"
+    udp: true
+    sni: "litelitvalitter.rooferz.surf"
+    alpn:
+      - "h3"
+    obfs: "salamander"
+    obfs-password: "nTm4oBa6QCpWoAFDVtF6mpMpfMfN8CM6"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -561,11 +605,14 @@ proxy-groups:
       - "🇸🇪 Швеция [#РКП] #2"
       - "🇩🇪 Германия [#РКП] #2"
       - "🇷🇺 Россия [#РКП] #3"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
-      - "🇩🇪 Германия [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #6"
       - "🇷🇺 Россия [#РКП] #4"
+      - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
