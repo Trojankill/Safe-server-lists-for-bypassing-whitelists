@@ -1,26 +1,38 @@
 # clash/mihomo subscription
-# 2026-12-08 12:30:50 UTC
+# 2026-12-08 12:45:34 UTC
 proxies:
-  - name: "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+  - name: "🇺🇸 United States | [*CIDR]"
     type: "vless"
-    server: "185.151.241.227"
-    port: 2090
-    uuid: "ea3c32ff-8f23-4cde-b6ff-beed320fba82"
+    server: "168.113.140.230"
+    port: 13443
+    uuid: "e0c9e48a-381c-457b-ad39-e482add79e44"
     udp: true
     tls: true
-    servername: "studio.lindenmark-studio.de"
+    flow: "xtls-rprx-vision"
+    servername: "168.113.140.230"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ"
-      short-id: "60cfa5be"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "cas-gb"
+      public-key: "ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg"
+      short-id: "9a352ffdf73da293"
+    network: "tcp"
+  - name: "🇺🇸 United States [*CIDR]"
+    type: "trojan"
+    server: "185.229.9.95"
+    port: 443
+    password: "UfKrNV7YnSTjKAtPC-ed58p6Zo8Jqj"
+    udp: true
+    sni: "node252.overgroup.cloud"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
 rules:
   - MATCH,PROXY
