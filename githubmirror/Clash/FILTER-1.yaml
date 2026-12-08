@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-08 02:30:48 UTC
+# 2026-12-08 02:45:48 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -323,6 +323,21 @@ proxies:
     reality-opts:
       public-key: "iUS9CkXqtgOLI1k0OKeyKp_Ux3Mfmrp8I731T6IRpTk"
     network: "tcp"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "31.131.251.241"
+    port: 443
+    uuid: "77c676d8-e5d8-4f5e-ad8a-d287cf30850b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "yk83plzd-fr16qn.se.vk-proxy.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "jNXe7N-_v4TM7e9yb53R2Mxibaz8NLTWLjAj8bdbzmY"
+      short-id: "09a8592794dd225c"
+    network: "tcp"
   - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "185.91.52.241"
@@ -355,51 +370,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "168.113.253.48"
-    port: 443
-    uuid: "9e9fed37-5b34-4513-b914-a7ab59676a70"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.skai.online"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "EHYP4Ez6HnoownkYvid_lR89J23n9jFqlMjxiIw0lTM"
-      short-id: "e9211597f1c9c903"
-    network: "tcp"
-  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
-    type: "vless"
-    server: "188.225.39.33"
-    port: 443
-    uuid: "9e9fed37-5b34-4513-b914-a7ab59676a70"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.skai.online"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "EHYP4Ez6HnoownkYvid_lR89J23n9jFqlMjxiIw0lTM"
-      short-id: "e9211597f1c9c903"
-    network: "tcp"
-  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #3"
-    type: "vless"
-    server: "45.151.30.121"
-    port: 443
-    uuid: "9e9fed37-5b34-4513-b914-a7ab59676a70"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.skai.online"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "EHYP4Ez6HnoownkYvid_lR89J23n9jFqlMjxiIw0lTM"
-      short-id: "e9211597f1c9c903"
-    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
     type: "vless"
     server: "31.128.40.80"
@@ -460,7 +430,7 @@ proxies:
       public-key: "nilJ07r1KZ0-KhmRNYeICXGhM9HeG9uxnRaqjYz3fWg"
       short-id: "bbe7cea59ba5fc76"
     network: "tcp"
-  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП] #3"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "168.113.128.68"
     port: 20118
@@ -565,7 +535,7 @@ proxies:
       public-key: "fBh5ODmhid6w6uItOd6STv762Aj_GVNzT17x8cqjACs"
       short-id: "4423d84ee63c2f19"
     network: "tcp"
-  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #4"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "87.239.105.134"
     port: 2053
@@ -676,6 +646,18 @@ proxies:
       - "h2"
       - "http/1.1"
     skip-cert-verify: false
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "trojan"
+    server: "185.229.9.95"
+    port: 443
+    password: "hspGc8dw1kxtGanSPVoKUJG_JVh5cp"
+    udp: true
+    sni: "node252.overgroup.cloud"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #11"
     type: "hysteria2"
     server: "151.236.114.252"
@@ -761,23 +743,21 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇹🇷 Турция | 🔗 Каскад [#РКП] #2"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #3"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
-      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
-      - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
-      - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇹🇷 Турция | 🔗 Каскад [#РКП] #3"
       - "🇫🇮 Финляндия [#РКП]"
-      - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #3"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #4"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
-      - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #4"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #3"
       - "🇰🇿 Казахстан [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
@@ -785,6 +765,7 @@ proxy-groups:
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
+      - "🇷🇺 Россия [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #11"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
       - "🇮🇹 Италия | 🔗 Каскад [#РКП]"
