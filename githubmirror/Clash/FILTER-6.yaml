@@ -1,57 +1,29 @@
 # clash/mihomo subscription
-# 2026-12-08 15:30:53 UTC
+# 2026-12-08 15:45:35 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇳🇱 🇷🇺 | [*CIDR] CDN"
-    type: "vless"
-    server: "yellow-1hmq5ehr3ievlnabv8l2.concept7.ru"
-    port: 443
-    uuid: "bfb5689c-90f4-4a0e-99fb-5f44f4faca92"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.163"
+    port: 54183
+    password: "884efe47-5ae1-4a41-9353-a348fd884342"
     udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api-maps.yandex.ru"
-    client-fingerprint: "android"
+    sni: "api.nevelport.top"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg"
-      short-id: "6b86b273ff34"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇱 | [*CIDR] CDN"
-    type: "vless"
-    server: "yellow-1hmq5ehr3ievlnabv8l2.concept7.ru"
-    port: 443
-    uuid: "bfb5689c-90f4-4a0e-99fb-5f44f4faca92"
+  - name: "🇧🇬 Bulgaria [*CIDR] #2"
+    type: "hysteria2"
+    server: "189.74.114.163"
+    port: 54183
+    password: "a1747f76-ec40-4d5b-b5c8-7591899c9c30"
     udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "river-3-369.rtbcdn.ru"
-    client-fingerprint: "android"
+    sni: "api.nevelport.top"
+    alpn:
+      - "h3"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg"
-      short-id: "7902699be42c"
-    network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "168.113.140.230"
-    port: 13443
-    uuid: "e0c9e48a-381c-457b-ad39-e482add79e44"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "168.113.140.230"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg"
-      short-id: "9a352ffdf73da293"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇳🇱 🇷🇺 | [*CIDR] CDN"
-      - "🌐 Anycast-IP | 🇩🇪 🇳🇱 | [*CIDR] CDN"
-      - "🇺🇸 United States | [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR] #2"
 rules:
   - MATCH,PROXY
