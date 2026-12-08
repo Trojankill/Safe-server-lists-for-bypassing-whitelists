@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-07 23:45:43 UTC
+# 2026-12-08 00:00:59 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -18,6 +18,20 @@ proxies:
       path: "/gateway/v1/ws/b961b03748d6d9f9656aebf90a2218fa"
       headers:
         Host: "redirect.lk.pc-club.app"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "45.8.228.220"
+    port: 443
+    uuid: "09cebed6-106d-49a9-8bbf-a27e0fcebd56"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ruvds.q1t.fun"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04"
+    network: "tcp"
   - name: "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "82.202.157.252"
@@ -397,21 +411,6 @@ proxies:
       public-key: "Zy-GGHQ4J0M5RtpGPF7MUabmQo8nNr9iohVfyrmSGEY"
       short-id: "7e704e370213f498"
     network: "tcp"
-  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "160.5.219.150"
-    port: 443
-    uuid: "c84b60d0-518c-4ec5-997c-2a1fbe29b79e"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ee2247.maxleshax.icu"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "E7-12G4vLAzENlMKjTRWbp4wtVJkEHonOx2uNUI87Rk"
-      short-id: "4bb7d24e7ac4002a"
-    network: "tcp"
   - name: "🇷🇺 Россия [#РКП]"
     type: "vless"
     server: "188.225.38.99"
@@ -555,7 +554,7 @@ proxies:
       public-key: "6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do"
       short-id: "3c6fc84d"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "188.225.27.143"
     port: 12496
@@ -586,6 +585,21 @@ proxies:
       short-id: "b87594c165244b07"
     network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "94.26.228.63"
+    port: 443
+    uuid: "f8c45f8c-691a-433a-aac5-0bb268d153af"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "p4xn8vh3cs.hat.yachts"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Zy-GGHQ4J0M5RtpGPF7MUabmQo8nNr9iohVfyrmSGEY"
+      short-id: "7e704e370213f498"
+    network: "tcp"
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "94.26.228.63"
     port: 443
@@ -687,6 +701,7 @@ proxy-groups:
     type: select
     proxies:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇹🇷 Турция | 🔗 Каскад [#РКП]"
@@ -712,7 +727,6 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
-      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
       - "🇦🇿 Азербайджан | 🔗 Каскад [#РКП]"
       - "🇺🇿 Узбекистан | 🔗 Каскад [#РКП]"
@@ -723,9 +737,10 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
       - "🇦🇹 Австрия | 🔗 Каскад [#РКП] #3"
       - "🇰🇿 Казахстан [#РКП]"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #3"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #11"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #12"
