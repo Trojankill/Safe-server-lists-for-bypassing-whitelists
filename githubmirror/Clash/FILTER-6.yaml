@@ -1,21 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-08 21:45:33 UTC
+# 2026-12-08 22:01:07 UTC
 proxies:
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "vless"
-    server: "186.246.10.91"
-    port: 443
-    uuid: "5ddab364-9a35-4041-9c3f-2cb577a2778f"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "nl1.zipmarine.pro"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
   - name: "🇩🇪 Germany | [*CIDR] VK"
     type: "vless"
     server: "84.23.55.108"
@@ -26,28 +11,12 @@ proxies:
     servername: "cdn.juk.su"
     alpn:
       - "h2"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "45.10.219.15"
-    port: 443
-    uuid: "e97ab971-7b2b-4add-9243-f39e64c5b9ac"
-    udp: true
-    tls: true
-    servername: "teamviewer.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "RJETAkoZ6lowmwc5f0HtPy00c3dfojqQuypriLExXRE"
-      short-id: "abbcd128"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "ads.x5.ru"
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "hysteria2"
     server: "189.74.114.195"
     port: 54183
@@ -61,9 +30,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇱 The Netherlands [*CIDR]"
       - "🇩🇪 Germany | [*CIDR] VK"
-      - "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
+      - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
