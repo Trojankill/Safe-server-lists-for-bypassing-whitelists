@@ -1,29 +1,41 @@
 # clash/mihomo subscription
-# 2026-12-08 16:45:36 UTC
+# 2026-12-08 17:01:04 UTC
 proxies:
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.163"
-    port: 54183
-    password: "884efe47-5ae1-4a41-9353-a348fd884342"
+  - name: "🇹🇷 Turkey | [*CIDR] VK"
+    type: "vless"
+    server: "185.86.144.225"
+    port: 443
+    uuid: "a7970b8b-800b-45b6-8533-0ba6c37bd18b"
     udp: true
-    sni: "api.nevelport.top"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "tr.staticedge.cloud"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR] #2"
-    type: "hysteria2"
-    server: "189.74.114.163"
-    port: 54183
-    password: "a1747f76-ec40-4d5b-b5c8-7591899c9c30"
+    reality-opts:
+      public-key: "JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4"
+      short-id: "3019a6f3ed332ef1"
+    network: "tcp"
+  - name: "🇦🇹 Austria | [*CIDR] VK"
+    type: "vless"
+    server: "185.86.144.225"
+    port: 443
+    uuid: "a7970b8b-800b-45b6-8533-0ba6c37bd18b"
     udp: true
-    sni: "api.nevelport.top"
-    alpn:
-      - "h3"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "at.staticedge.cloud"
+    client-fingerprint: "android"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4"
+      short-id: "3019a6f3ed332ef1"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇧🇬 Bulgaria [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR] #2"
+      - "🇹🇷 Turkey | [*CIDR] VK"
+      - "🇦🇹 Austria | [*CIDR] VK"
 rules:
   - MATCH,PROXY
