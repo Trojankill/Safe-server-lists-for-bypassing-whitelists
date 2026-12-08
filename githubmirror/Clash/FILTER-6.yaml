@@ -1,7 +1,69 @@
 # clash/mihomo subscription
-# 2026-12-08 23:01:01 UTC
+# 2026-12-08 23:15:33 UTC
 proxies:
-  - name: "🇩🇪 Germany | [*CIDR] VK"
+  - name: "🇸🇪 Sweden | [*CIDR]"
+    type: "vless"
+    server: "87.228.33.86"
+    port: 443
+    uuid: "07de793b-93db-4758-a6a7-ab7796263f9d"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "app.fan-video.study"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ"
+      short-id: "52996439b5474f30"
+    network: "tcp"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "vless"
+    server: "196.240.125.236"
+    port: 8443
+    uuid: "4a677799-92e2-41bf-88be-b84edfe2820a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "api-v1-6b182f95.sirius.com.de"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
+    type: "vless"
+    server: "185.86.147.76"
+    port: 443
+    uuid: "75db95b7-dd27-4360-891c-1c091671e0dc"
+    udp: true
+    tls: true
+    servername: "node227.rushtaxi.ru"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇩🇪 Germany | [*CIDR]"
+    type: "vless"
+    server: "95.129.236.28"
+    port: 443
+    uuid: "ae3d695f-1d92-42f1-a03b-405057076953"
+    udp: true
+    tls: true
+    servername: "game.pc-club.app"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/74c4d5e82a8e50ccf09fc628c17dc9be"
+      headers:
+        Host: "game.pc-club.app"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK"
     type: "vless"
     server: "84.23.55.108"
     port: 443
@@ -11,16 +73,31 @@ proxies:
     servername: "cdn.juk.su"
     alpn:
       - "h2"
-    client-fingerprint: "edge"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
+  - name: "🇳🇱 The Netherlands | [*CIDR] VK #2"
+    type: "vless"
+    server: "185.86.145.119"
+    port: 10490
+    uuid: "fdd6022d-25e6-467b-b364-51da37e2a282"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ads.x5.ru"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI"
+      short-id: "4326"
+    network: "tcp"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
     type: "hysteria2"
-    server: "189.74.114.195"
+    server: "189.74.114.163"
     port: 54183
-    password: "6c1d09e4-776e-43fd-99b6-ce7fec83f073"
+    password: "44f8a14f-9313-4eb3-9820-2dde4fff0f0a"
     udp: true
     sni: "api.nevelport.top"
     alpn:
@@ -30,7 +107,12 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany | [*CIDR] VK"
+      - "🇸🇪 Sweden | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR] VK"
+      - "🇩🇪 Germany | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK"
+      - "🇳🇱 The Netherlands | [*CIDR] VK #2"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
