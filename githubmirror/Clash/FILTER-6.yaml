@@ -1,71 +1,40 @@
 # clash/mihomo subscription
-# 2026-12-09 18:15:39 UTC
+# 2026-12-09 18:30:51 UTC
 proxies:
-  - name: "🇺🇿 Uzbekistan | [*CIDR] VK"
+  - name: "🌐 Anycast-IP | 🇦🇪 🇩🇪 | [*CIDR]"
     type: "vless"
-    server: "109.120.182.132"
+    server: "31.77.232.32"
     port: 443
-    uuid: "ae9dc139-1208-4c31-a029-855f4c0ed296"
+    uuid: "9e6c4a8e-ce23-4616-90a7-d4ab442dad50"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "dzen.ru"
-    client-fingerprint: "android"
+    servername: "ghiy.multi-region.online"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "mOSz89fE4nqiB50_nhp2cR7iGAWEpj93JhyLuWVntTU"
-      short-id: "35b067c6e20d74fe"
     network: "tcp"
-  - name: "🇺🇿 Uzbekistan | [*CIDR] VK #2"
+  - name: "🇹🇷 Turkey | [*CIDR] VK"
     type: "vless"
     server: "o1gl-ru.russai.studio"
-    port: 443
+    port: 8443
     uuid: "ae9dc139-1208-4c31-a029-855f4c0ed296"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "dzen.ru"
+    servername: "eda.yandex.ru"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "mOSz89fE4nqiB50_nhp2cR7iGAWEpj93JhyLuWVntTU"
-      short-id: "35b067c6e20d74fe"
+      public-key: "oLtJwwmYeeaUrjsehicWWPBs9Be9WLAVicIP7E8tllY"
+      short-id: "573472fc0ea59a96"
     network: "tcp"
-  - name: "🇿🇦 South Africa | 🌐 [*CIDR]"
-    type: "vless"
-    server: "185.12.127.228"
-    port: 13443
-    uuid: "ea3c32ff-8f23-4cde-b6ff-beed320fba82"
-    udp: true
-    tls: true
-    servername: "press.stonebridge-atelier.vip"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "2zSEmBB_OPLYs7s-c28sEjx7mjEZLqxKDGFhPK9RvG8"
-      short-id: "e427eae4"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "cas-za"
-  - name: "🇺🇸 United States | [*CIDR] VK"
-    type: "trojan"
-    server: "185.86.145.143"
-    port: 443
-    password: "M1FRF_yFsAxA6R6-xauzeSJW8LspRjko"
-    udp: true
-    sni: "node229.overgroup.cloud"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇿 Uzbekistan | [*CIDR] VK"
-      - "🇺🇿 Uzbekistan | [*CIDR] VK #2"
-      - "🇿🇦 South Africa | 🌐 [*CIDR]"
-      - "🇺🇸 United States | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇦🇪 🇩🇪 | [*CIDR]"
+      - "🇹🇷 Turkey | [*CIDR] VK"
 rules:
   - MATCH,PROXY
