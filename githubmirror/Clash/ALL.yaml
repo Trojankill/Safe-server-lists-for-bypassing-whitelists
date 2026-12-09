@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-09 23:30:53 UTC
+# 2026-12-09 23:45:41 UTC
 proxies:
   - name: "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇳🇱 Нидерланды"
     type: "vless"
@@ -3762,6 +3762,23 @@ proxies:
     client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "tcp"
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "vless"
+    server: "94.139.255.113"
+    port: 443
+    uuid: "939cd799-c57f-4549-8d01-6c0e7aa73f0a"
+    udp: true
+    tls: true
+    servername: "akvabur-kaluga.online"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/assets/chunk/tT9qECOssiq4"
+      headers:
+        Host: "akvabur-kaluga.online"
   - name: "🇰🇿 [BL] Сервер 538"
     type: "vless"
     server: "79.182.169.64"
@@ -4063,6 +4080,22 @@ proxies:
       public-key: "dow5lpW0pYEICZXTpnoSYZqx_5MbnWi-K8PDxnX9fkc"
       short-id: "6d9f2e7c4a8b3e1f"
     network: "tcp"
+  - name: "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "138.16.202.121"
+    port: 9096
+    uuid: "a1e4be9f-85ea-4d8e-b24c-21b812325fea"
+    udp: true
+    tls: true
+    servername: "p2g.dostupinet.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "JASBooze12B0nAaLU2QMWkeAqXwh4GmhfPD_O9YteT0"
+      short-id: "6ba85179e30d4fc2"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "inetgrpc"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "138.16.202.121"
@@ -5491,6 +5524,21 @@ proxies:
     reality-opts:
       public-key: "AVDQL--T1NPD8VHM3m2jGq4debHT7GU0EDqKRE6u6xQ"
       short-id: "7346d79bb2471825"
+    network: "tcp"
+  - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "193.164.149.40"
+    port: 443
+    uuid: "e64dc2be-2400-4c84-a416-4791c37d0a39"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "asteroid.grayhole.ru"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "5HUilKb4KzNuK4lPPXVLpU9h4rn3XXDmZcpg0hKaYGw"
+      short-id: "4c26501a11cd9519"
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇺🇸 t.me/rjsxrd #8"
     type: "vless"
@@ -7645,6 +7693,7 @@ proxy-groups:
       - "🇫🇮 [BL] Сервер 519"
       - "🇺🇸 [BL] Сервер 501"
       - "🇳🇱 AetrisVPN t.me/rjsxrd"
+      - "🇷🇺 Россия [#РКП]"
       - "🇰🇿 [BL] Сервер 538"
       - "Russia | dzen.ru | GRPC | [#LSO - #LinSpisokObhod]"
       - "Russia | dzen.ru | TCP | [#LSO - #LinSpisokObhod]"
@@ -7665,6 +7714,7 @@ proxy-groups:
       - "🇺🇸 [BL] Сервер 261"
       - "@LexaVercelbot C-1 #8"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия #5"
+      - "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇻🇳 [BL] Сервер 555"
       - "🇳🇱 [BL/AI] Сервер 373"
@@ -7760,6 +7810,7 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇩🇪 Германия"
       - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
       - "🇱🇻 Латвия | 🔗 Каскад [#РКП] #2"
+      - "🇱🇻 Латвия | 🔗 Каскад [#РКП] #3"
       - "Бесплатный VPN tg:VLESSFORU 🇺🇸 t.me/rjsxrd #8"
       - "Бесплатный VPN tg:VLESSFORU 🇺🇸 t.me/rjsxrd #9"
       - "Kazakhstan | stats.vk-portal.net | TCP | [#LSO - #LinSpisokObhod]"

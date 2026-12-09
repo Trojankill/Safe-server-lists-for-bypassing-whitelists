@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-09 23:30:49 UTC
+# 2026-12-09 23:45:40 UTC
 proxies:
   - name: "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -299,6 +299,39 @@ proxies:
       public-key: "fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg"
       short-id: "abcd"
     network: "tcp"
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "vless"
+    server: "94.139.255.113"
+    port: 443
+    uuid: "939cd799-c57f-4549-8d01-6c0e7aa73f0a"
+    udp: true
+    tls: true
+    servername: "akvabur-kaluga.online"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/assets/chunk/tT9qECOssiq4"
+      headers:
+        Host: "akvabur-kaluga.online"
+  - name: "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "138.16.202.121"
+    port: 9096
+    uuid: "a1e4be9f-85ea-4d8e-b24c-21b812325fea"
+    udp: true
+    tls: true
+    servername: "p2g.dostupinet.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "JASBooze12B0nAaLU2QMWkeAqXwh4GmhfPD_O9YteT0"
+      short-id: "6ba85179e30d4fc2"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "inetgrpc"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "138.16.202.121"
@@ -422,6 +455,21 @@ proxies:
       public-key: "AVDQL--T1NPD8VHM3m2jGq4debHT7GU0EDqKRE6u6xQ"
       short-id: "7346d79bb2471825"
     network: "tcp"
+  - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "193.164.149.40"
+    port: 443
+    uuid: "e64dc2be-2400-4c84-a416-4791c37d0a39"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "asteroid.grayhole.ru"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "5HUilKb4KzNuK4lPPXVLpU9h4rn3XXDmZcpg0hKaYGw"
+      short-id: "4c26501a11cd9519"
+    network: "tcp"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "194.87.131.40"
@@ -461,6 +509,8 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
       - "🇦🇹 Австрия | 🔗 Каскад [#РКП] #2"
+      - "🇷🇺 Россия [#РКП]"
+      - "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇨🇦 Канада | 🔗 Каскад [#РКП]"
@@ -469,6 +519,7 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
       - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
       - "🇱🇻 Латвия | 🔗 Каскад [#РКП] #2"
+      - "🇱🇻 Латвия | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
