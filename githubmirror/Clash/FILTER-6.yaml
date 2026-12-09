@@ -1,24 +1,71 @@
 # clash/mihomo subscription
-# 2026-12-09 17:01:06 UTC
+# 2026-12-09 17:15:38 UTC
 proxies:
-  - name: "🇬🇧 United Kingdom | [*CIDR]"
+  - name: "🇺🇿 Uzbekistan | [*CIDR] VK"
     type: "vless"
-    server: "62.109.22.244"
-    port: 9446
-    uuid: "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241"
+    server: "109.120.182.132"
+    port: 443
+    uuid: "ae9dc139-1208-4c31-a029-855f4c0ed296"
     udp: true
     tls: true
-    servername: "a.webcraft-lab.org"
+    flow: "xtls-rprx-vision"
+    servername: "dzen.ru"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ"
-      short-id: "cd02457b7409923f"
+      public-key: "mOSz89fE4nqiB50_nhp2cR7iGAWEpj93JhyLuWVntTU"
+      short-id: "35b067c6e20d74fe"
     network: "tcp"
+  - name: "🇺🇿 Uzbekistan | [*CIDR] VK #2"
+    type: "vless"
+    server: "o1gl-ru.russai.studio"
+    port: 443
+    uuid: "ae9dc139-1208-4c31-a029-855f4c0ed296"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "dzen.ru"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "mOSz89fE4nqiB50_nhp2cR7iGAWEpj93JhyLuWVntTU"
+      short-id: "35b067c6e20d74fe"
+    network: "tcp"
+  - name: "🇿🇦 South Africa | 🌐 [*CIDR]"
+    type: "vless"
+    server: "185.12.127.228"
+    port: 13443
+    uuid: "ea3c32ff-8f23-4cde-b6ff-beed320fba82"
+    udp: true
+    tls: true
+    servername: "press.stonebridge-atelier.vip"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "2zSEmBB_OPLYs7s-c28sEjx7mjEZLqxKDGFhPK9RvG8"
+      short-id: "e427eae4"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "cas-za"
+  - name: "🇺🇸 United States | [*CIDR] VK"
+    type: "trojan"
+    server: "185.86.145.143"
+    port: 443
+    password: "M1FRF_yFsAxA6R6-xauzeSJW8LspRjko"
+    udp: true
+    sni: "node229.overgroup.cloud"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇬🇧 United Kingdom | [*CIDR]"
+      - "🇺🇿 Uzbekistan | [*CIDR] VK"
+      - "🇺🇿 Uzbekistan | [*CIDR] VK #2"
+      - "🇿🇦 South Africa | 🌐 [*CIDR]"
+      - "🇺🇸 United States | [*CIDR] VK"
 rules:
   - MATCH,PROXY
