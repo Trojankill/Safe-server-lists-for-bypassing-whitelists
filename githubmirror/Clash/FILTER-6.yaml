@@ -1,72 +1,10 @@
 # clash/mihomo subscription
-# 2026-12-09 15:30:53 UTC
+# 2026-12-09 15:45:45 UTC
 proxies:
-  - name: "🇩🇪 Germany [*CIDR]"
-    type: "vless"
-    server: "185.178.208.167"
-    port: 443
-    uuid: "111230c1-6324-48cd-96f9-e35354de6da1"
-    udp: true
-    tls: true
-    servername: "inetdostup.com"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/makh-de/"
-      headers:
-        Host: "s677777.autokupol.ru"
-  - name: "🌐 Anycast-IP | 🇦🇹 🇬🇧 | [*CIDR]"
-    type: "vless"
-    server: "81.177.160.180"
-    port: 41445
-    uuid: "3f65c8c2-43e1-4552-89f1-912fa683ad41"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.booking.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I"
-      short-id: "c3d4e5f607182939"
-    network: "tcp"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "196.240.125.238"
-    port: 8443
-    uuid: "a7db48c8-f072-4dac-ac17-32eb6f04d11d"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api-v1-6b192ca5.sirius.com.de"
-    alpn:
-      - "h2"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇿🇦 South Africa | [*CIDR]"
-    type: "vless"
-    server: "185.12.127.228"
-    port: 13443
-    uuid: "ea3c32ff-8f23-4cde-b6ff-beed320fba82"
-    udp: true
-    tls: true
-    servername: "press.stonebridge-atelier.vip"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "2zSEmBB_OPLYs7s-c28sEjx7mjEZLqxKDGFhPK9RvG8"
-      short-id: "e427eae4"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "cas-za"
-  - name: "🇪🇪 Estonia | 🌐 | [*CIDR]"
+  - name: "🇬🇧 United Kingdom | [*CIDR]"
     type: "vless"
     server: "62.109.22.244"
-    port: 9443
+    port: 9446
     uuid: "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241"
     udp: true
     tls: true
@@ -77,45 +15,10 @@ proxies:
       public-key: "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ"
       short-id: "cd02457b7409923f"
     network: "tcp"
-  - name: "🇵🇱 Poland [*CIDR]"
-    type: "hysteria2"
-    server: "31.76.230.209"
-    port: 2090
-    password: "8bbd1025-182e-4aa5-a745-6b8911ed4394"
-    udp: true
-    sni: "ru1.olympicvpn.online"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "🇵🇱 Poland [*CIDR] #2"
-    type: "hysteria2"
-    server: "31.76.230.209"
-    port: 2090
-    password: "8bbd1025-182e-4aa5-a745-6b8911ed4394"
-    udp: true
-    sni: "ru1.olympicvpn.online"
-    skip-cert-verify: false
-  - name: "🇵🇱 Poland [*CIDR] #3"
-    type: "hysteria2"
-    server: "ru1.olympicvpn.online"
-    port: 2090
-    password: "8bbd1025-182e-4aa5-a745-6b8911ed4394"
-    udp: true
-    sni: "ru1.olympicvpn.online"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany [*CIDR]"
-      - "🌐 Anycast-IP | 🇦🇹 🇬🇧 | [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🇿🇦 South Africa | [*CIDR]"
-      - "🇪🇪 Estonia | 🌐 | [*CIDR]"
-      - "🇵🇱 Poland [*CIDR]"
-      - "🇵🇱 Poland [*CIDR] #2"
-      - "🇵🇱 Poland [*CIDR] #3"
+      - "🇬🇧 United Kingdom | [*CIDR]"
 rules:
   - MATCH,PROXY
