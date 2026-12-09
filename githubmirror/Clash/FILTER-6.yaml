@@ -1,49 +1,53 @@
 # clash/mihomo subscription
-# 2026-12-09 12:45:36 UTC
+# 2026-12-09 13:01:03 UTC
 proxies:
-  - name: "🇫🇮 Finland | 🌐 [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "168.113.180.81"
+    server: "185.178.208.167"
     port: 443
-    uuid: "490a0a86-65d5-49ce-9770-6badbcd0efa2"
+    uuid: "111230c1-6324-48cd-96f9-e35354de6da1"
     udp: true
     tls: true
-    servername: "id.vk.com"
+    servername: "inetdostup.com"
+    alpn:
+      - "http/1.1"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-  - name: "🇫🇮 Finland | 🌐 [*CIDR] #2"
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/makh-de/"
+      headers:
+        Host: "s677777.autokupol.ru"
+  - name: "🇩🇪 Germany | [*CIDR] #2"
     type: "vless"
-    server: "ss.bb.dopus.club"
+    server: "trx.tools"
     port: 443
-    uuid: "490a0a86-65d5-49ce-9770-6badbcd0efa2"
+    uuid: "111230c1-6324-48cd-96f9-e35354de6da1"
     udp: true
     tls: true
-    servername: "id.vk.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-  - name: "🇬🇧 United Kingdom | [*CIDR]"
-    type: "vless"
-    server: "a.webcraft-lab.org"
-    port: 9446
-    uuid: "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241"
-    udp: true
-    tls: true
-    servername: "a.webcraft-lab.org"
+    servername: "inetdostup.com"
+    alpn:
+      - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ"
-      short-id: "cd02457b7409923f"
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/makh-de/"
+      headers:
+        Host: "s677777.autokupol.ru"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "vless"
+    server: "196.240.125.238"
+    port: 8443
+    uuid: "a7db48c8-f072-4dac-ac17-32eb6f04d11d"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "api-v1-6b192ca5.sirius.com.de"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
     network: "tcp"
   - name: "🇵🇱 Poland [*CIDR]"
     type: "hysteria2"
@@ -55,24 +59,13 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇩🇪 🇫🇮 🇳🇱 [*CIDR]"
-    type: "hysteria2"
-    server: "89.110.91.145"
-    port: 444
-    password: "a8dffcbf-d83e-4711-8694-3a865c39704f"
-    udp: true
-    sni: "ru-mow-01.theunknows.com"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇮 Finland | 🌐 [*CIDR]"
-      - "🇫🇮 Finland | 🌐 [*CIDR] #2"
-      - "🇬🇧 United Kingdom | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR] #2"
+      - "🇳🇱 The Netherlands [*CIDR]"
       - "🇵🇱 Poland [*CIDR]"
-      - "🌐 Anycast-IP | 🇩🇪 🇫🇮 🇳🇱 [*CIDR]"
 rules:
   - MATCH,PROXY
