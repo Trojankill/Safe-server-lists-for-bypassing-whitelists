@@ -1,40 +1,73 @@
 # clash/mihomo subscription
-# 2026-12-09 19:45:35 UTC
+# 2026-12-09 20:01:00 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇦🇪 🇩🇪 | [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR]"
     type: "vless"
-    server: "31.77.232.32"
-    port: 443
-    uuid: "9e6c4a8e-ce23-4616-90a7-d4ab442dad50"
+    server: "194.87.151.104"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "ghiy.multi-region.online"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "chrome"
+    servername: "anycast-download.msemse.ru"
+    client-fingerprint: "android"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY"
+      short-id: "089727d3"
     network: "tcp"
-  - name: "🇹🇷 Turkey | [*CIDR] VK"
+  - name: "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
     type: "vless"
-    server: "o1gl-ru.russai.studio"
-    port: 8443
-    uuid: "ae9dc139-1208-4c31-a029-855f4c0ed296"
+    server: "45.142.211.252"
+    port: 443
+    uuid: "c45deb3c-18a7-4fbd-849c-525503c0e2a0"
+    udp: true
+    tls: true
+    servername: "sun6-20.userapi.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "XGf4L-XOuBauLpraxuQNbBnAPOQtKbiXxQD-k3a0tEo"
+      short-id: "39053276"
+    network: "tcp"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "72.56.238.252"
+    port: 7443
+    uuid: "c45deb3c-18a7-4fbd-849c-525503c0e2a0"
+    udp: true
+    tls: true
+    servername: "redhat.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "pg6v30LBoUyQNlNg-Kq3caLOFZPHYHwEXJbdT-EATjA"
+      short-id: "6439f7c6"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "168.113.132.25"
+    port: 2097
+    uuid: "d15522ca-4673-47a8-8b05-fdbb00cc2ab1"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "eda.yandex.ru"
+    servername: "youflexsite.jumpingcrab.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "oLtJwwmYeeaUrjsehicWWPBs9Be9WLAVicIP7E8tllY"
-      short-id: "573472fc0ea59a96"
+      public-key: "oXxFu7sdiNZNNQlXuXolXrXzJ0GrhNsLq5zzXnua-VA"
+      short-id: "00331fe34fd90088"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇦🇪 🇩🇪 | [*CIDR]"
-      - "🇹🇷 Turkey | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR]"
+      - "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+      - "🇺🇸 United States | 🌐 | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR]"
 rules:
   - MATCH,PROXY
