@@ -1,51 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-09 08:30:49 UTC
+# 2026-12-09 08:45:36 UTC
 proxies:
-  - name: "🇫🇮 Finland | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "168.113.180.81"
-    port: 443
-    uuid: "490a0a86-65d5-49ce-9770-6badbcd0efa2"
-    udp: true
-    tls: true
-    servername: "id.vk.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-  - name: "🇫🇮 Finland | 🌐 | [*CIDR] #2"
-    type: "vless"
-    server: "ss.bb.dopus.club"
-    port: 443
-    uuid: "490a0a86-65d5-49ce-9770-6badbcd0efa2"
-    udp: true
-    tls: true
-    servername: "id.vk.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
   - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "vless"
-    server: "196.240.125.237"
-    port: 8443
-    uuid: "6b79c862-21da-4a27-aba4-40a08d4a5464"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api-v1-6b18bb8f.sirius.com.de"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
     type: "vless"
     server: "196.240.125.237"
     port: 8443
@@ -56,31 +12,13 @@ proxies:
     servername: "api-v1-6b18bb80.sirius.com.de"
     alpn:
       - "h2"
-    client-fingerprint: "firefox"
+    client-fingerprint: "edge"
     skip-cert-verify: false
-    network: "tcp"
-  - name: "🇫🇮 Finland | 🌐 | [*CIDR] #3"
-    type: "vless"
-    server: "185.175.44.85"
-    port: 443
-    uuid: "f19f93df-f9e2-479f-ac01-517bc14a64aa"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fi.cdnconnss.org"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "7Gi8eiUU9TIVbGuvSU16gl5-Aqt7tcCSB9x6CSxyvik"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇮 Finland | 🌐 | [*CIDR]"
-      - "🇫🇮 Finland | 🌐 | [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
-      - "🇫🇮 Finland | 🌐 | [*CIDR] #3"
 rules:
   - MATCH,PROXY
