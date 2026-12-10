@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-10 00:15:35 UTC
+# 2026-12-10 00:30:48 UTC
 proxies:
   - name: "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -239,6 +239,23 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
+  - name: "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "95.129.232.184"
+    port: 443
+    uuid: "46d1702a-2058-4fc7-a6a3-6e7f2a3d4b5a"
+    udp: true
+    tls: true
+    servername: "global.prem-ai.shop"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/f9fd2d0e43584196b71f8a8e8a0800da"
+      headers:
+        Host: "global.prem-ai.shop"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "160.5.218.3"
@@ -347,7 +364,7 @@ proxies:
       path: "/assets/chunk/tT9qECOssiq4"
       headers:
         Host: "akvabur-kaluga.online"
-  - name: "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
+  - name: "🇨🇭 Швейцария | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "138.16.202.121"
     port: 9096
@@ -456,51 +473,6 @@ proxies:
       public-key: "Kr76_lSjyLmTCoS0FwHC456MYpT-ydZubeye9kXk13M"
       short-id: "76b77802a2f5c06c"
     network: "tcp"
-  - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "157.22.191.204"
-    port: 443
-    uuid: "e64dc2be-2400-4c84-a416-4791c37d0a39"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "titan.grayhole.ru"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "GKTN_J10hkwOJujmWSzvg3bMnz_IJi7sF_i5jtBKIEM"
-      short-id: "8723f6281de824e7"
-    network: "tcp"
-  - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП] #2"
-    type: "vless"
-    server: "176.108.251.213"
-    port: 443
-    uuid: "e64dc2be-2400-4c84-a416-4791c37d0a39"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "deneb.grayhole.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "AVDQL--T1NPD8VHM3m2jGq4debHT7GU0EDqKRE6u6xQ"
-      short-id: "7346d79bb2471825"
-    network: "tcp"
-  - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП] #3"
-    type: "vless"
-    server: "193.164.149.40"
-    port: 443
-    uuid: "e64dc2be-2400-4c84-a416-4791c37d0a39"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "asteroid.grayhole.ru"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "5HUilKb4KzNuK4lPPXVLpU9h4rn3XXDmZcpg0hKaYGw"
-      short-id: "4c26501a11cd9519"
-    network: "tcp"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "194.87.131.40"
@@ -551,6 +523,7 @@ proxy-groups:
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #3"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #4"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
@@ -558,16 +531,13 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8"
       - "🇦🇹 Австрия | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП]"
-      - "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
+      - "🇨🇭 Швейцария | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇨🇦 Канада | 🔗 Каскад [#РКП]"
       - "🇸🇬 Сингапур | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
-      - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
-      - "🇱🇻 Латвия | 🔗 Каскад [#РКП] #2"
-      - "🇱🇻 Латвия | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
 rules:
