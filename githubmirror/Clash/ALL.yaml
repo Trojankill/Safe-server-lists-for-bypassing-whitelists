@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-10 02:30:50 UTC
+# 2026-12-10 02:45:38 UTC
 proxies:
   - name: "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇳🇱 Нидерланды"
     type: "vless"
@@ -2193,6 +2193,21 @@ proxies:
       public-key: "QZiKeygQkG92DFn35fifsUKH2pHT37cAYTvhlG5c_V0"
       short-id: "af133bb9dc19d678"
     network: "tcp"
+  - name: "🇫🇮 Finland [*CIDR]"
+    type: "vless"
+    server: "194.87.43.184"
+    port: 443
+    uuid: "3fec5e01-bee1-4e03-90eb-534778cea2ea"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fl1.zipmarine.pro"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
   - name: "🇩🇰 [BL] Сервер 286"
     type: "vless"
     server: "9.205.153.93"
@@ -2284,6 +2299,21 @@ proxies:
     reality-opts:
       public-key: "SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18"
       short-id: "12"
+    network: "tcp"
+  - name: "🇫🇮 Finland [*CIDR] #2"
+    type: "vless"
+    server: "194.87.43.184"
+    port: 443
+    uuid: "41e1caf8-9a6b-4bd6-a98a-e3bb84a8f3ed"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fl1.zipmarine.pro"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
     network: "tcp"
   - name: "🇳🇱 [BL] Сервер 81"
     type: "vless"
@@ -3393,20 +3423,6 @@ proxies:
     reality-opts:
       public-key: "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0"
       short-id: "c5265be9bcd5c30c"
-    network: "tcp"
-  - name: "🇷🇺 Russia | [*CIDR] VK"
-    type: "vless"
-    server: "ru.srv.fx-srv.org"
-    port: 8443
-    uuid: "75f04bde-bac5-02bc-badb-94618f26626d"
-    udp: true
-    tls: true
-    servername: "ru.srv.fx-srv.org"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c"
-      short-id: "cff755b6abaaac41"
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇫🇮 #3"
     type: "vless"
@@ -5671,6 +5687,23 @@ proxies:
       public-key: "mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s"
       short-id: "c9f29eea"
     network: "tcp"
+  - name: "🇸🇪 Sweden | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "185.178.208.167"
+    port: 443
+    uuid: "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497"
+    udp: true
+    tls: true
+    servername: "inetdostup.com"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/stream"
+      headers:
+        Host: "s677777.autokupol.ru"
   - name: "@LexaVercelbot C-1 #30"
     type: "vless"
     server: "trx.tools"
@@ -5827,21 +5860,6 @@ proxies:
     reality-opts:
       public-key: "0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4"
       short-id: "75f8e8aa8cebf3d9"
-    network: "tcp"
-  - name: "🇱🇻 Latvia | [*CIDR]"
-    type: "vless"
-    server: "157.22.191.204"
-    port: 443
-    uuid: "e64dc2be-2400-4c84-a416-4791c37d0a39"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "titan.grayhole.ru"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "GKTN_J10hkwOJujmWSzvg3bMnz_IJi7sF_i5jtBKIEM"
-      short-id: "8723f6281de824e7"
     network: "tcp"
   - name: "Kazakhstan | stats.vk-portal.net | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -7882,12 +7900,14 @@ proxy-groups:
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #2"
       - "AetrisVPN White list ┃ ✅ SNI: travel.yandex.ru ┃ 🇷🇺 Россия"
       - "AetrisVPN White list ┃ ✅ SNI: travel.yandex.ru ┃ 🇷🇺 Россия #2"
+      - "🇫🇮 Finland [*CIDR]"
       - "🇩🇰 [BL] Сервер 286"
       - "🇹🇷 [VL] Турция #3218 | РосТуннель t.me/rjsxrd"
       - "🇩🇪 [BL] Сервер 340"
       - "🇱🇻 [BL] Сервер 341"
       - "AetrisVPN White list ┃ ✅ SNI: amp-api-edge.apps.apple.com ┃ 🇳🇱 Нидерланды"
       - "🇺🇸 [BL] Сервер 469"
+      - "🇫🇮 Finland [*CIDR] #2"
       - "🇳🇱 [BL] Сервер 81"
       - "韩国|@ripaojiedian t.me/rjsxrd"
       - "🇰🇿 [BL] Сервер 524"
@@ -7962,7 +7982,6 @@ proxy-groups:
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #5"
       - "AetrisVPN White list ┃ ✅ SNI: iosapps.itunes.apple.com ┃ 🇯🇵 Япония"
       - "🇺🇸 [BL] Сервер 554"
-      - "🇷🇺 Russia | [*CIDR] VK"
       - "Бесплатный VPN tg:VLESSFORU 🇫🇮 #3"
       - "🇫🇷 [BL] Сервер 555"
       - "🇬🇧 [BL] Сервер 572"
@@ -8114,6 +8133,7 @@ proxy-groups:
       - "🇺🇸 [WL] Сервер 23"
       - "🇮🇹 Italy — #38"
       - "AetrisVPN White list ┃ ✅ SNI: ligastavok.ru ┃ 🇷🇺 Россия"
+      - "🇸🇪 Sweden | 🌐 | [*CIDR]"
       - "@LexaVercelbot C-1 #30"
       - "🇳🇱 [BL] Сервер 528"
       - "🇬🇧_英国 (15) t.me/rjsxrd"
@@ -8124,7 +8144,6 @@ proxy-groups:
       - "🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd #3"
       - "🇱🇻 [BL] Сервер 127"
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇩🇪 Германия"
-      - "🇱🇻 Latvia | [*CIDR]"
       - "Kazakhstan | stats.vk-portal.net | TCP | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | stats.vk-portal.net | TCP | [#LSO - #LinSpisokObhod]"
       - "🇦🇪 [VL] ОАЭ #4319 | РосТуннель t.me/rjsxrd"

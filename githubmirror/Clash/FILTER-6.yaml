@@ -1,22 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-10 02:30:48 UTC
+# 2026-12-10 02:45:36 UTC
 proxies:
   - name: "🇩🇪 Germany [*CIDR]"
-    type: "vless"
-    server: "37.9.4.138"
-    port: 443
-    uuid: "0b3f63ee-c1ba-4832-96b8-92a526c53bb5"
-    udp: true
-    tls: true
-    servername: "png.createsomepictures.online"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇩🇪 Germany [*CIDR] #2"
     type: "vless"
     server: "185.178.208.167"
     port: 443
@@ -26,14 +11,14 @@ proxies:
     servername: "inetdostup.com"
     alpn:
       - "http/1.1"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/v2/makh-de/"
       headers:
         Host: "s677777.autokupol.ru"
-  - name: "🇩🇪 Germany [*CIDR] #3"
+  - name: "🇩🇪 Germany [*CIDR] #2"
     type: "vless"
     server: "trx.tools"
     port: 443
@@ -50,43 +35,61 @@ proxies:
       path: "/api/v2/makh-de/"
       headers:
         Host: "s677777.autokupol.ru"
-  - name: "🇷🇺 Russia | [*CIDR] VK"
+  - name: "🇫🇮 Finland [*CIDR]"
     type: "vless"
-    server: "ru.srv.fx-srv.org"
-    port: 8443
-    uuid: "75f04bde-bac5-02bc-badb-94618f26626d"
-    udp: true
-    tls: true
-    servername: "ru.srv.fx-srv.org"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c"
-      short-id: "cff755b6abaaac41"
-    network: "tcp"
-  - name: "🇱🇻 Latvia | [*CIDR]"
-    type: "vless"
-    server: "157.22.191.204"
+    server: "194.87.43.184"
     port: 443
-    uuid: "e64dc2be-2400-4c84-a416-4791c37d0a39"
+    uuid: "3fec5e01-bee1-4e03-90eb-534778cea2ea"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "titan.grayhole.ru"
-    client-fingerprint: "edge"
+    servername: "fl1.zipmarine.pro"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "GKTN_J10hkwOJujmWSzvg3bMnz_IJi7sF_i5jtBKIEM"
-      short-id: "8723f6281de824e7"
     network: "tcp"
+  - name: "🇫🇮 Finland [*CIDR] #2"
+    type: "vless"
+    server: "194.87.43.184"
+    port: 443
+    uuid: "41e1caf8-9a6b-4bd6-a98a-e3bb84a8f3ed"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fl1.zipmarine.pro"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇸🇪 Sweden | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "185.178.208.167"
+    port: 443
+    uuid: "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497"
+    udp: true
+    tls: true
+    servername: "inetdostup.com"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/stream"
+      headers:
+        Host: "s677777.autokupol.ru"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇩🇪 Germany [*CIDR]"
       - "🇩🇪 Germany [*CIDR] #2"
-      - "🇩🇪 Germany [*CIDR] #3"
-      - "🇷🇺 Russia | [*CIDR] VK"
-      - "🇱🇻 Latvia | [*CIDR]"
+      - "🇫🇮 Finland [*CIDR]"
+      - "🇫🇮 Finland [*CIDR] #2"
+      - "🇸🇪 Sweden | 🌐 | [*CIDR]"
 rules:
   - MATCH,PROXY
