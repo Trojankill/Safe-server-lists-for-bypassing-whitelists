@@ -1,43 +1,45 @@
 # clash/mihomo subscription
-# 2026-12-10 09:30:52 UTC
+# 2026-12-10 09:45:36 UTC
 proxies:
-  - name: "🇩🇪 Germany | 🌐 | [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
-    server: "95.129.232.184"
+    server: "185.178.208.167"
     port: 443
-    uuid: "46d1702a-2058-4fc7-a6a3-6e7f2a3d4b5a"
+    uuid: "111230c1-6324-48cd-96f9-e35354de6da1"
     udp: true
     tls: true
-    servername: "global.prem-ai.shop"
+    servername: "inetdostup.com"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
-      path: "/gateway/v1/ws/f9fd2d0e43584196b71f8a8e8a0800da"
+      path: "/api/v2/makh-de/"
       headers:
-        Host: "global.prem-ai.shop"
-  - name: "🇵🇱 Poland | [*CIDR]"
+        Host: "s677777.autokupol.ru"
+  - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
-    server: "72.56.237.246"
-    port: 9470
-    uuid: "775ef7cb-3935-477e-b0bc-fca594655d9e"
+    server: "trx.tools"
+    port: 443
+    uuid: "111230c1-6324-48cd-96f9-e35354de6da1"
     udp: true
     tls: true
-    servername: "photos.dotameridian.com"
+    servername: "inetdostup.com"
     alpn:
-      - "h2"
-    client-fingerprint: "chrome"
+      - "http/1.1"
+    client-fingerprint: "edge"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/makh-de/"
+      headers:
+        Host: "s677777.autokupol.ru"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany | 🌐 | [*CIDR]"
-      - "🇵🇱 Poland | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇩🇪 Germany [*CIDR]"
 rules:
   - MATCH,PROXY
