@@ -1,20 +1,35 @@
 # clash/mihomo subscription
-# 2026-12-10 19:30:51 UTC
+# 2026-12-10 19:45:45 UTC
 proxies:
-  - name: "🇹🇷 Turkey | [*CIDR] VK"
+  - name: "🇨🇭 Switzerland | [*CIDR]"
     type: "vless"
-    server: "90.156.218.126"
-    port: 18563
-    uuid: "7e3b4184-f063-4625-8686-9f7ff82818b5"
+    server: "157.22.175.211"
+    port: 2091
+    uuid: "050bcb87-8f57-405f-bbd0-005b4db35739"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.oracle.com"
+    servername: "ads.x5.ru"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc"
-      short-id: "89e0494514ec"
+      public-key: "0LOzKJRaDoTWqdTjkwfFN3kApfYBGnJWlVzUrHG3mnA"
+      short-id: "927507c052769eee"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇫🇮 Finland [*CIDR]"
+    type: "vless"
+    server: "87.228.32.194"
+    port: 443
+    uuid: "0de8519e-aa8e-4024-9aa4-ad9f29a2941d"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "photo.mensnewspaper.online"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
     network: "tcp"
   - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
@@ -43,13 +58,30 @@ proxies:
     servername: "inetdostup.com"
     alpn:
       - "http/1.1"
-    client-fingerprint: "safari"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/v2/stream"
       headers:
         Host: "s677777.autokupol.ru"
+  - name: "🇩🇪 Germany [*CIDR] #3"
+    type: "vless"
+    server: "91.215.43.114"
+    port: 443
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    tls: true
+    servername: "uplink.session.stream-stars.org"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/v4/media/stream/620b926127"
+      headers:
+        Host: "uplink.session.stream-stars.org"
   - name: "🇪🇪 Estonia | 🌐 [*CIDR]"
     type: "hysteria2"
     server: "168.113.142.28"
@@ -57,6 +89,16 @@ proxies:
     password: "7e3b4184-f063-4625-8686-9f7ff82818b5"
     udp: true
     sni: "nl.chick-chirik.com"
+    skip-cert-verify: false
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.196"
+    port: 54183
+    password: "9023c98f-048a-4092-b071-fe3441e64d9c"
+    udp: true
+    sni: "api.nevelport.top"
+    alpn:
+      - "h3"
     skip-cert-verify: false
   - name: "🇪🇪 Estonia | 🌐 [*CIDR] #2"
     type: "hysteria2"
@@ -70,10 +112,13 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇹🇷 Turkey | [*CIDR] VK"
+      - "🇨🇭 Switzerland | [*CIDR]"
+      - "🇫🇮 Finland [*CIDR]"
       - "🇩🇪 Germany [*CIDR]"
       - "🇩🇪 Germany [*CIDR] #2"
+      - "🇩🇪 Germany [*CIDR] #3"
       - "🇪🇪 Estonia | 🌐 [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR]"
       - "🇪🇪 Estonia | 🌐 [*CIDR] #2"
 rules:
   - MATCH,PROXY
