@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-10 23:15:37 UTC
+# 2026-12-10 23:30:47 UTC
 proxies:
   - name: "🇧🇾 Беларусь | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -416,6 +416,21 @@ proxies:
       public-key: "NXuW25g9WpE81q1tjzM_Q5CuiuyNefinY_NWNsMXOUE"
       short-id: "4ec1810508cd7623"
     network: "tcp"
+  - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "151.248.116.172"
+    port: 9447
+    uuid: "e619af60-043e-4636-878e-0add35e36791"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "dzen.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik"
+      short-id: "7062de7476118c96"
+    network: "tcp"
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "37.139.32.36"
@@ -497,51 +512,6 @@ proxies:
       path: "/videos/session/mp4"
       headers:
         Host: "start.console.pc-club.app"
-  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "129.101.108.166"
-    port: 443
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "pizza.ninonakano.info"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "RjRxUMkBaWZPU2GlovSFYV4UdIFhc2LETtVUJVgoVj8"
-      short-id: "e9eb910e5af883e3"
-    network: "tcp"
-  - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "194.55.245.93"
-    port: 443
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "lv-forward-test.chick-chirik.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI"
-      short-id: "14cb261561314187"
-    network: "tcp"
-  - name: "🇯🇵 Япония | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "89.208.196.130"
-    port: 7447
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.oracle.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
-      short-id: "c643a34162d37587"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
@@ -573,13 +543,11 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
+      - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #4"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
-      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
-      - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
-      - "🇯🇵 Япония | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
