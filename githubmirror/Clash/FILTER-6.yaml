@@ -1,7 +1,37 @@
 # clash/mihomo subscription
-# 2026-12-10 04:15:35 UTC
+# 2026-12-10 04:30:46 UTC
 proxies:
-  - name: "🇩🇪 Germany [*CIDR]"
+  - name: "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "194.87.151.64"
+    port: 5443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "anycast-download.msemse.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY"
+      short-id: "089727d3"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR]"
+    type: "vless"
+    server: "194.87.151.64"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "anycast-download.msemse.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY"
+      short-id: "089727d3"
+    network: "tcp"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
     server: "185.178.208.167"
     port: 443
@@ -11,14 +41,14 @@ proxies:
     servername: "inetdostup.com"
     alpn:
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/v2/makh-de/"
       headers:
         Host: "s677777.autokupol.ru"
-  - name: "🇩🇪 Germany [*CIDR] #2"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "trx.tools"
     port: 443
@@ -28,44 +58,14 @@ proxies:
     servername: "inetdostup.com"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/v2/makh-de/"
       headers:
         Host: "s677777.autokupol.ru"
-  - name: "🇫🇮 Finland [*CIDR]"
-    type: "vless"
-    server: "194.87.43.184"
-    port: 443
-    uuid: "3fec5e01-bee1-4e03-90eb-534778cea2ea"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fl1.zipmarine.pro"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇫🇮 Finland [*CIDR] #2"
-    type: "vless"
-    server: "194.87.43.184"
-    port: 443
-    uuid: "41e1caf8-9a6b-4bd6-a98a-e3bb84a8f3ed"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fl1.zipmarine.pro"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇸🇪 Sweden | 🌐 | [*CIDR]"
+  - name: "🇸🇪 Sweden | [*CIDR]"
     type: "vless"
     server: "185.178.208.167"
     port: 443
@@ -75,7 +75,7 @@ proxies:
     servername: "inetdostup.com"
     alpn:
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -86,10 +86,10 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany [*CIDR]"
-      - "🇩🇪 Germany [*CIDR] #2"
-      - "🇫🇮 Finland [*CIDR]"
-      - "🇫🇮 Finland [*CIDR] #2"
-      - "🇸🇪 Sweden | 🌐 | [*CIDR]"
+      - "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇸🇪 Sweden | [*CIDR]"
 rules:
   - MATCH,PROXY
