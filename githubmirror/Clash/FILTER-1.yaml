@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-10 21:01:04 UTC
+# 2026-12-10 21:15:43 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -149,6 +149,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "nerp-bridge"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "87.242.127.51"
+    port: 12496
+    uuid: "2e63357b-1eec-4662-9e27-4f29236c7bbd"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "wn-pl47.static-s3.org"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "iR-XkX59uAFEO582wQ8YiXTDFqv_7zD6DB_YpRko4iE"
+      short-id: "955615d24784e3e7"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "185.186.143.152"
@@ -227,7 +242,7 @@ proxies:
       public-key: "0tpu5Zb4rIJ9i2kIYhvbdvbTH5iSWN--YTAMEEqDuSc"
       short-id: "1da13f03d6fd4ef3"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "87.242.127.127"
     port: 15297
@@ -243,7 +258,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "87.242.127.127"
     port: 15297
@@ -487,7 +502,22 @@ proxies:
       public-key: "KLzMAwtvCSgC-4GcEDQ56HPcUeskcVEWdyZLwxULnyU"
       short-id: "e34fbbe0114a2ae9"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "37.139.32.36"
+    port: 443
+    uuid: "e67a0479-63dc-4080-b6df-9c02b6693758"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fl2.zipmarine.pro"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "87.242.127.51"
     port: 12496
@@ -502,7 +532,7 @@ proxies:
       public-key: "iR-XkX59uAFEO582wQ8YiXTDFqv_7zD6DB_YpRko4iE"
       short-id: "955615d24784e3e7"
     network: "tcp"
-  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #4"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "155.212.142.109"
     port: 2099
@@ -583,13 +613,14 @@ proxy-groups:
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
       - "🇷🇴 Румыния | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
@@ -605,8 +636,9 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #4"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #11"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #12"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
