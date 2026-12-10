@@ -1,40 +1,24 @@
 # clash/mihomo subscription
-# 2026-12-10 12:01:01 UTC
+# 2026-12-10 12:15:34 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇦🇪 🇩🇪 | [*CIDR]"
+  - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
     type: "vless"
-    server: "31.77.232.32"
+    server: "31.131.251.39"
     port: 443
-    uuid: "9e6c4a8e-ce23-4616-90a7-d4ab442dad50"
+    uuid: "688af678-b53f-4759-ac5f-d97b2371527d"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ghiy.multi-region.online"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇹🇷 Turkey | [*CIDR] VK"
-    type: "vless"
-    server: "o1gl-ru.russai.studio"
-    port: 8443
-    uuid: "ae9dc139-1208-4c31-a029-855f4c0ed296"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "eda.yandex.ru"
-    client-fingerprint: "chrome"
+    servername: "1.1.1.1"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "oLtJwwmYeeaUrjsehicWWPBs9Be9WLAVicIP7E8tllY"
-      short-id: "573472fc0ea59a96"
+      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
+      short-id: "db04ce8bdb8900f1"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇦🇪 🇩🇪 | [*CIDR]"
-      - "🇹🇷 Turkey | [*CIDR] VK"
+      - "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
 rules:
   - MATCH,PROXY
