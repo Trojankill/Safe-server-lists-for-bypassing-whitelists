@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-10 18:30:58 UTC
+# 2026-12-10 18:45:40 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -30,6 +30,21 @@ proxies:
       public-key: "LDGw1H2rNAJEVcuDoS0GdoO7wmPqYasJomO_wH1q5HU"
       short-id: "1b2a3f"
     network: "tcp"
+  - name: "🇱🇹 Литва | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "95.129.234.114"
+    port: 8443
+    uuid: "2cd5c435-01be-0067-aad5-b0e7b2835640"
+    udp: true
+    tls: true
+    servername: "edge08.nerpvpn.net"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "nerp-bridge"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "178.72.144.169"
@@ -383,7 +398,36 @@ proxies:
     reality-opts:
       public-key: "6eyhGO2SLBuoWEF1VIbuKTiTAJGqJldxXT0E7T_RwgE"
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
+    type: "vless"
+    server: "185.65.148.151"
+    port: 443
+    uuid: "e3ad6bd8-e3c6-11f1-94ba-6a07915ff4be"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cdn.cyberlabgames.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "OXGyPSVw3dd6qspyGo-9Fc_hEjylc9vHVHk1I1TlPwU"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+    type: "vless"
+    server: "185.65.148.53"
+    port: 443
+    uuid: "e3ad6bd8-e3c6-11f1-94ba-6a07915ff4be"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cdnd.cyberlabgames.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "KLzMAwtvCSgC-4GcEDQ56HPcUeskcVEWdyZLwxULnyU"
+      short-id: "e34fbbe0114a2ae9"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
     type: "vless"
     server: "188.225.56.105"
     port: 443
@@ -430,7 +474,7 @@ proxies:
       public-key: "YZMTDscTrA-6qi_cQYAD67BZFPLPdSDrMOtqYPfsoVw"
       short-id: "45ee70d18247e5"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
     type: "vless"
     server: "217.198.6.140"
     port: 8559
@@ -445,7 +489,7 @@ proxies:
       public-key: "7SxI2QPVC608T9WkC1MkaSBUhHi4BSZkyxk20HHx_FA"
       short-id: "94a67ce1ea6fec8e"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
     type: "vless"
     server: "95.129.232.245"
     port: 443
@@ -463,7 +507,7 @@ proxies:
       path: "/videos/session/mp4"
       headers:
         Host: "lk.sowt.app"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #11"
     type: "vless"
     server: "95.129.236.171"
     port: 443
@@ -513,6 +557,7 @@ proxy-groups:
     proxies:
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇪🇸 Испания | 🔗 Каскад [#РКП]"
@@ -536,12 +581,14 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇹🇷 Турция | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #11"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
       - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
