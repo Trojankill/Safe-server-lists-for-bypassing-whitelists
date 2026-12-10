@@ -1,54 +1,39 @@
 # clash/mihomo subscription
-# 2026-12-10 18:01:02 UTC
+# 2026-12-10 18:15:38 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
+  - name: "🇹🇷 Turkey | [*CIDR] VK"
     type: "vless"
-    server: "185.86.147.85"
-    port: 9443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    server: "90.156.218.126"
+    port: 18563
+    uuid: "7e3b4184-f063-4625-8686-9f7ff82818b5"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "smotrim.ru"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
-      short-id: "a72e90b4"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK #2"
-    type: "vless"
-    server: "fsdfgdfgr3.whitenw.net"
-    port: 9443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "smotrim.ru"
+    servername: "www.oracle.com"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
-      short-id: "a72e90b4"
+      public-key: "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc"
+      short-id: "89e0494514ec"
     network: "tcp"
-  - name: "🇪🇪 Estonia | [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
-    server: "95.129.236.22"
+    server: "91.215.43.114"
     port: 443
-    uuid: "1cb1c49c-b9fa-4bb8-8f99-d41cc4a73624"
+    uuid: "7e3b4184-f063-4625-8686-9f7ff82818b5"
     udp: true
     tls: true
-    servername: "albums.play.stream-stars.org"
+    servername: "uplink.session.stream-stars.org"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
-      path: "/gateway/v1/ws/9eff735f656f350b5b60be76b5ebe11e"
+      path: "/api/v4/media/stream/620b926127"
       headers:
-        Host: "albums.play.stream-stars.org"
-  - name: "🇩🇪 Germany [*CIDR]"
+        Host: "uplink.session.stream-stars.org"
+  - name: "🇩🇪 Germany [*CIDR] #2"
     type: "vless"
     server: "185.178.208.167"
     port: 443
@@ -85,10 +70,9 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK #2"
-      - "🇪🇪 Estonia | [*CIDR]"
+      - "🇹🇷 Turkey | [*CIDR] VK"
       - "🇩🇪 Germany [*CIDR]"
+      - "🇩🇪 Germany [*CIDR] #2"
       - "🇪🇪 Estonia | 🌐 [*CIDR]"
       - "🇪🇪 Estonia | 🌐 [*CIDR] #2"
 rules:
