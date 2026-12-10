@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-10 16:01:06 UTC
+# 2026-12-10 16:15:41 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -46,6 +46,23 @@ proxies:
       public-key: "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE"
       short-id: "468c24cd9125cb78"
     network: "tcp"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "95.129.236.22"
+    port: 443
+    uuid: "1cb1c49c-b9fa-4bb8-8f99-d41cc4a73624"
+    udp: true
+    tls: true
+    servername: "albums.play.stream-stars.org"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/9eff735f656f350b5b60be76b5ebe11e"
+      headers:
+        Host: "albums.play.stream-stars.org"
   - name: "🇪🇸 Испания | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "45.80.70.104"
@@ -123,6 +140,22 @@ proxies:
       public-key: "Dxm2tT6yInqaqenPOO41WCrIzrKheX8p2FEZuw7DDV4"
       short-id: "92f415b9a31a7eb5"
     network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "87.242.127.127"
+    port: 15297
+    uuid: "5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84"
+    udp: true
+    tls: true
+    servername: "it.amplik.net"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "194.55.239.206"
@@ -216,7 +249,41 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "185.86.147.158"
+    port: 443
+    uuid: "c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e"
+    udp: true
+    tls: true
+    servername: "portal.rerowros.ru"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/rgws?x=varris2"
+      headers:
+        Host: "portal.rerowros.ru"
+  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "194.55.239.231"
+    port: 443
+    uuid: "d8153d3b-60cc-4edf-bf2a-bb4bf5544f44"
+    udp: true
+    tls: true
+    servername: "crm.nelerop.app"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/v1/events"
+      headers:
+        Host: "crm.nelerop.app"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "217.198.6.140"
     port: 8583
@@ -311,7 +378,7 @@ proxies:
       path: "/videos/session/mp4"
       headers:
         Host: "start.console.pc-club.app"
-  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
     type: "hysteria2"
     server: "168.113.142.28"
     port: 443
@@ -319,7 +386,7 @@ proxies:
     udp: true
     sni: "nl.chick-chirik.com"
     skip-cert-verify: false
-  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #3"
     type: "hysteria2"
     server: "168.113.142.28"
     port: 443
@@ -334,24 +401,28 @@ proxy-groups:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇪🇸 Испания | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
       - "🇹🇷 Турция | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
-      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #3"
 rules:
   - MATCH,PROXY
