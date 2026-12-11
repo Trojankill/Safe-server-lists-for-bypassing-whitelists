@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-11 01:45:31 UTC
+# 2026-12-11 02:00:59 UTC
 proxies:
+  - name: "🇵🇱 Poland | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "178.249.68.52"
+    port: 8444
+    uuid: "09fd41fb-a793-43b3-b0d5-9a015a073d21"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "st.ozone.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "DrOBPqkaXJm_dfm1Pv0EMMu-LXUxxyFCYPfE8bTvQw4"
+      short-id: "8beb6f9c94e28abf"
+    network: "tcp"
   - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
     server: "37.9.4.138"
@@ -16,7 +31,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "🇮🇱 Israel [*CIDR] VK"
+  - name: "🇮🇱 Israel | [*CIDR] VK"
     type: "vless"
     server: "37.139.32.36"
     port: 443
@@ -28,24 +43,25 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "ios"
     skip-cert-verify: false
-    network: "tcp"
-  - name: "🇷🇺 Russia | [*CIDR] VK"
-    type: "vless"
-    server: "ru.srv.fx-srv.org"
-    port: 8443
-    uuid: "4597c517-7460-02bc-91cc-c4ad19165a38"
-    udp: true
-    tls: true
-    servername: "ru.srv.fx-srv.org"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c"
-      short-id: "cff755b6abaaac41"
     network: "tcp"
   - name: "🇺🇸 United States | [*CIDR]"
+    type: "vless"
+    server: "45.133.149.212"
+    port: 25323
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cdn-usa.peregrine-sub.net"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
+      short-id: "9b4f3c3936a17085"
+    network: "tcp"
+  - name: "🇺🇸 United States | [*CIDR] #2"
     type: "vless"
     server: "cdn-usa.peregrine-sub.net"
     port: 25323
@@ -60,20 +76,54 @@ proxies:
       public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
       short-id: "9b4f3c3936a17085"
     network: "tcp"
-  - name: "🇷🇺 Russia | [*CIDR] VK #2"
+  - name: "🇵🇱 Poland | 🌐 | [*CIDR] #2"
     type: "vless"
-    server: "ru.srv.fx-srv.org"
-    port: 8443
-    uuid: "75f04bde-bac5-02bc-badb-94618f26626d"
+    server: "135.106.183.108"
+    port: 443
+    uuid: "6008ba80-751c-4903-9b9b-edb6317ddf6c"
     udp: true
     tls: true
-    servername: "ru.srv.fx-srv.org"
+    flow: "xtls-rprx-vision"
+    servername: "static.rutube.ru"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c"
-      short-id: "cff755b6abaaac41"
+      public-key: "DecfKXlrQlIcQ_NMaiMq0PVeQH9ub3c32cJfwkKzSw4"
+      short-id: "fef4fb2a821f1b55"
     network: "tcp"
+  - name: "🇫🇮 Finland | [*CIDR]"
+    type: "vless"
+    server: "82.148.26.119"
+    port: 443
+    uuid: "7b51a629-d9e4-447f-a20f-38e032da121b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "top-fwz1.mail.ru"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "67OnFDPJ6WEl3PAGqJnAv0HrS9n-HhPLnCSWR89EshI"
+      short-id: "21777ff78dbcdaff"
+    network: "tcp"
+  - name: "🇩🇪 Germany | [*CIDR] #2"
+    type: "vless"
+    server: "151.248.116.172"
+    port: 2055
+    uuid: "a0ab93d4-9e8b-4e1d-9ca7-5e3013e537e8"
+    udp: true
+    tls: true
+    servername: "speed.sheyxvpn.shop"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "speed.sheyxvpn.shop"
+      v2ray-http-upgrade: true
   - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
     server: "185.178.208.167"
@@ -91,65 +141,18 @@ proxies:
       path: "/api/v2/stream"
       headers:
         Host: "s677777.autokupol.ru"
-  - name: "🇯🇵 Japan [*CIDR] VK"
-    type: "vless"
-    server: "89.208.196.130"
-    port: 7447
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.oracle.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
-      short-id: "c643a34162d37587"
-    network: "tcp"
-  - name: "🇹🇷 Turkey | [*CIDR] VK"
-    type: "vless"
-    server: "90.156.218.126"
-    port: 18563
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.oracle.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc"
-      short-id: "89e0494514ec"
-    network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR] #2"
-    type: "vless"
-    server: "91.215.43.114"
-    port: 443
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    servername: "uplink.session.stream-stars.org"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v4/media/stream/620b926127"
-      headers:
-        Host: "uplink.session.stream-stars.org"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇵🇱 Poland | 🌐 | [*CIDR]"
       - "🇩🇪 Germany | [*CIDR]"
-      - "🇮🇱 Israel [*CIDR] VK"
-      - "🇷🇺 Russia | [*CIDR] VK"
+      - "🇮🇱 Israel | [*CIDR] VK"
       - "🇺🇸 United States | [*CIDR]"
-      - "🇷🇺 Russia | [*CIDR] VK #2"
-      - "🇩🇪 Germany [*CIDR]"
-      - "🇯🇵 Japan [*CIDR] VK"
-      - "🇹🇷 Turkey | [*CIDR] VK"
+      - "🇺🇸 United States | [*CIDR] #2"
+      - "🇵🇱 Poland | 🌐 | [*CIDR] #2"
+      - "🇫🇮 Finland | [*CIDR]"
       - "🇩🇪 Germany | [*CIDR] #2"
+      - "🇩🇪 Germany [*CIDR]"
 rules:
   - MATCH,PROXY
