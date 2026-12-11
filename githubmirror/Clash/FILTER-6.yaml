@@ -1,20 +1,49 @@
 # clash/mihomo subscription
-# 2026-12-11 19:15:32 UTC
+# 2026-12-11 19:30:47 UTC
 proxies:
-  - name: "🇺🇸 United States [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "cdn-usa.peregrine-sub.net"
-    port: 25323
-    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    server: "55661dt.nl9.hopnode.icu"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cdn-usa.peregrine-sub.net"
+    servername: "55661dt.nl9.hopnode.icu"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
-      short-id: "9b4f3c3936a17085"
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+    network: "tcp"
+  - name: "🇮🇱 Israel | [*CIDR] VK"
+    type: "vless"
+    server: "37.139.32.36"
+    port: 443
+    uuid: "1d9ca6ef-1cbd-4024-92ae-8aee194cd88e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "pl1.zipmarine.pro"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇯🇵 Japan | [*CIDR] VK"
+    type: "vless"
+    server: "89.208.196.130"
+    port: 7447
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.oracle.com"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
+      short-id: "c643a34162d37587"
     network: "tcp"
   - name: "🇹🇷 Turkey | [*CIDR] VK"
     type: "vless"
@@ -31,22 +60,7 @@ proxies:
       public-key: "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc"
       short-id: "89e0494514ec"
     network: "tcp"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK"
-    type: "vless"
-    server: "90.156.218.126"
-    port: 18573
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.oracle.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc"
-      short-id: "89e0494514ec"
-    network: "tcp"
-  - name: "🇯🇵 Japan | [*CIDR] VK"
+  - name: "🇯🇵 Japan | [*CIDR] VK #2"
     type: "vless"
     server: "vk1.sparxiecn.com"
     port: 7447
@@ -61,16 +75,6 @@ proxies:
       public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
       short-id: "c643a34162d37587"
     network: "tcp"
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.167"
-    port: 54183
-    password: "e666310e-d97d-4440-bed0-06b5ef499f54"
-    udp: true
-    sni: "api.siltmeadow.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
   - name: "🇪🇪 Estonia [*CIDR] VK"
     type: "hysteria2"
     server: "ee.chick-chirik.com"
@@ -83,11 +87,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States [*CIDR]"
-      - "🇹🇷 Turkey | [*CIDR] VK"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK"
+      - "🇩🇪 Germany | [*CIDR]"
+      - "🇮🇱 Israel | [*CIDR] VK"
       - "🇯🇵 Japan | [*CIDR] VK"
-      - "🇧🇬 Bulgaria [*CIDR]"
+      - "🇹🇷 Turkey | [*CIDR] VK"
+      - "🇯🇵 Japan | [*CIDR] VK #2"
       - "🇪🇪 Estonia [*CIDR] VK"
 rules:
   - MATCH,PROXY
