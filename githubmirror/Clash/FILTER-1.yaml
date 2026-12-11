@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-11 21:30:48 UTC
+# 2026-12-11 21:45:34 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -126,6 +126,14 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+    type: "hysteria2"
+    server: "84.23.52.120"
+    port: 443
+    password: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    sni: "nl.chick-chirik.com"
+    skip-cert-verify: false
   - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
     type: "hysteria2"
     server: "37.252.21.44"
@@ -149,6 +157,7 @@ proxy-groups:
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇦🇱 Албания | 🔗 Каскад [#РКП]"
       - "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
