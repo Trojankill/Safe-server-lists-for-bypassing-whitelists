@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-11 05:45:32 UTC
+# 2026-12-11 06:01:09 UTC
 proxies:
   - name: "🇵🇱 Poland | 🌐 | [*CIDR]"
     type: "vless"
@@ -46,21 +46,6 @@ proxies:
       public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
       short-id: "9b4f3c3936a17085"
     network: "tcp"
-  - name: "🇦🇲 Armenia | [*CIDR]"
-    type: "vless"
-    server: "201.51.6.17"
-    port: 8444
-    uuid: "5ada8411-2f1f-433c-8798-fef78eaa7044"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "dl.google.com"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "8WEIPxMOEOQIUgY-s7UmDsfMtHfMfGkD3FwqcOV_TxQ"
-      short-id: "a8525d632e1208f4"
-    network: "tcp"
   - name: "🇵🇱 Poland | 🌐 [*CIDR]"
     type: "vless"
     server: "135.106.183.108"
@@ -76,21 +61,6 @@ proxies:
       public-key: "DecfKXlrQlIcQ_NMaiMq0PVeQH9ub3c32cJfwkKzSw4"
       short-id: "fef4fb2a821f1b55"
     network: "tcp"
-  - name: "🇫🇮 Finland | [*CIDR]"
-    type: "vless"
-    server: "82.148.26.119"
-    port: 443
-    uuid: "7b51a629-d9e4-447f-a20f-38e032da121b"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "top-fwz1.mail.ru"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "67OnFDPJ6WEl3PAGqJnAv0HrS9n-HhPLnCSWR89EshI"
-      short-id: "21777ff78dbcdaff"
-    network: "tcp"
   - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
     server: "185.178.208.167"
@@ -101,7 +71,7 @@ proxies:
     servername: "inetdostup.com"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -149,13 +119,31 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.oracle.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
       public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
       short-id: "c643a34162d37587"
     network: "tcp"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.166"
+    port: 54183
+    password: "5e531dae-5ff3-44f3-beb3-34501bd5e991"
+    udp: true
+    sni: "api.nevelport.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
   - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.197"
+    port: 54183
+    password: "85fcb2bb-1cbb-48b9-b7bf-3f268fe959b2"
+    udp: true
+    sni: "api.nevelport.top"
+    skip-cert-verify: false
+  - name: "🇳🇱 The Netherlands [*CIDR] #2"
     type: "hysteria2"
     server: "178.249.68.114"
     port: 443
@@ -165,7 +153,7 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "hysteria2"
     server: "178.249.68.114"
     port: 443
@@ -191,6 +179,14 @@ proxies:
     udp: true
     sni: "node2.transvideoshub.com"
     skip-cert-verify: false
+  - name: "🇪🇪 Estonia [*CIDR] VK"
+    type: "hysteria2"
+    server: "ee.chick-chirik.com"
+    port: 443
+    password: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    sni: "nl.chick-chirik.com"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -198,16 +194,17 @@ proxy-groups:
       - "🇵🇱 Poland | 🌐 | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
       - "🇺🇸 United States [*CIDR] #2"
-      - "🇦🇲 Armenia | [*CIDR]"
       - "🇵🇱 Poland | 🌐 [*CIDR]"
-      - "🇫🇮 Finland | [*CIDR]"
       - "🇩🇪 Germany [*CIDR]"
       - "🇯🇵 Japan [*CIDR] VK"
       - "🇩🇪 Germany [*CIDR] #2"
       - "🇯🇵 Japan | [*CIDR] VK"
+      - "🇧🇬 Bulgaria [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR] #2"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR] #3"
       - "🇳🇱 The Netherlands [*CIDR] #4"
+      - "🇪🇪 Estonia [*CIDR] VK"
 rules:
   - MATCH,PROXY
