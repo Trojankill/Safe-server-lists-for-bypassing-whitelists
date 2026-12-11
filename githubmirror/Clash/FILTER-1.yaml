@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-11 18:30:52 UTC
+# 2026-12-11 18:45:42 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -15,6 +15,36 @@ proxies:
     reality-opts:
       public-key: "FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc"
       short-id: "d94d3f6d21961589"
+    network: "tcp"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "176.108.248.28"
+    port: 443
+    uuid: "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fin4.starmy.store"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "wzvSZSUinIr5O9B18dCSOV6KhUOWUMSpLlRJ7rriVHM"
+      short-id: "b78418a57641a67d"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "176.108.254.241"
+    port: 443
+    uuid: "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fin3.nfnpx.online"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
+      short-id: "c47eebaddf019503"
     network: "tcp"
   - name: "🇧🇾 Беларусь | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -46,7 +76,7 @@ proxies:
       public-key: "gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI"
       short-id: "23fe9e1e312e4a1e"
     network: "tcp"
-  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "45.139.27.238"
     port: 443
@@ -66,8 +96,10 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇧🇾 Беларусь | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
-      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
