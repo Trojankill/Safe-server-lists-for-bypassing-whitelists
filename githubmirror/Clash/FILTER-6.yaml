@@ -1,32 +1,52 @@
 # clash/mihomo subscription
-# 2026-12-11 22:45:33 UTC
+# 2026-12-11 23:00:57 UTC
 proxies:
-  - name: "🇵🇱 Poland [*CIDR]"
+  - name: "🇯🇵 Japan [*CIDR] VK"
     type: "vless"
-    server: "85.208.86.249"
-    port: 443
-    uuid: "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
+    server: "89.208.196.130"
+    port: 7447
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "pl5.starmy.store"
-    client-fingerprint: "ios"
+    servername: "www.oracle.com"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8"
-      short-id: "ae31864abedb1b6a"
+      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
+      short-id: "c643a34162d37587"
+    network: "tcp"
+  - name: "🇹🇷 Turkey | [*CIDR] VK"
+    type: "vless"
+    server: "90.156.218.126"
+    port: 18563
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.oracle.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc"
+      short-id: "89e0494514ec"
+    network: "tcp"
+  - name: "🇯🇵 Japan | [*CIDR] VK"
+    type: "vless"
+    server: "vk1.sparxiecn.com"
+    port: 7447
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.oracle.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
+      short-id: "c643a34162d37587"
     network: "tcp"
   - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.167"
-    port: 54183
-    password: "842a03da-7419-4074-811b-af7949543b86"
-    udp: true
-    sni: "api.siltmeadow.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR] #2"
     type: "hysteria2"
     server: "189.74.114.167"
     port: 54183
@@ -35,6 +55,14 @@ proxies:
     sni: "api.siltmeadow.top"
     skip-cert-verify: false
   - name: "🇪🇪 Estonia [*CIDR] VK"
+    type: "hysteria2"
+    server: "84.23.52.120"
+    port: 443
+    password: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    sni: "nl.chick-chirik.com"
+    skip-cert-verify: false
+  - name: "🇪🇪 Estonia [*CIDR] VK #2"
     type: "hysteria2"
     server: "ee.chick-chirik.com"
     port: 443
@@ -46,9 +74,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇵🇱 Poland [*CIDR]"
+      - "🇯🇵 Japan [*CIDR] VK"
+      - "🇹🇷 Turkey | [*CIDR] VK"
+      - "🇯🇵 Japan | [*CIDR] VK"
       - "🇧🇬 Bulgaria [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR] #2"
       - "🇪🇪 Estonia [*CIDR] VK"
+      - "🇪🇪 Estonia [*CIDR] VK #2"
 rules:
   - MATCH,PROXY
