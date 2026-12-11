@@ -1,37 +1,22 @@
 # clash/mihomo subscription
-# 2026-12-11 20:15:36 UTC
+# 2026-12-11 20:30:55 UTC
 proxies:
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.130.233.134"
+    port: 8509
+    uuid: "283578e7-8dc1-4cc5-9d29-f9eb318bfb65"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "tujoto.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "185.86.145.83"
-    port: 10667
-    uuid: "26b12f16-0241-46c1-a8b0-35e1efc7e9b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cdn370.whitenetwork.cloud"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc"
-      short-id: "d94d3f6d21961589"
-    network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
-    type: "vless"
-    server: "91.224.86.230"
-    port: 443
-    uuid: "57e94a20-2693-4da8-9da6-2a492ed1ee92"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "brru.catneuro.su"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI"
-      short-id: "23fe9e1e312e4a1e"
-    network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "185.86.145.66"
     port: 7443
@@ -45,21 +30,6 @@ proxies:
     reality-opts:
       public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
       short-id: "f7d9e9a2e78e9a17"
-    network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
-    type: "vless"
-    server: "188.225.77.193"
-    port: 443
-    uuid: "5e58ddd9-8007-4644-b984-0139279838b0"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "storage-eu.gifmems.com"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "M9AWCdQsNpBLSQbkchyGT_wCKsbhH8ZfcqcMGBMACGQ"
-      short-id: "97cdcf2eacc0cd9b"
     network: "tcp"
   - name: "🇷🇺 Россия [#РКП]"
     type: "vless"
@@ -106,16 +76,47 @@ proxies:
       public-key: "2v1vd2gw3A9Sw6w36s63QaSeMYnY4DrkEPUdKAbBPzE"
       short-id: "25f11b01338a8963"
     network: "tcp"
+  - name: "🇦🇱 Албания | 🔗 Каскад [#РКП]"
+    type: "hysteria2"
+    server: "37.252.21.44"
+    port: 443
+    password: "al:trial_8347589144.-2CLvTX2Bkp3nq9EchamMGqo"
+    udp: true
+    sni: "www.samsung.com"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
+    type: "hysteria2"
+    server: "77.232.135.19"
+    port: 443
+    password: "ch:trial_8347589144.-2CLvTX2Bkp3nq9EchamMGqo"
+    udp: true
+    sni: "www.samsung.com"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
+    type: "hysteria2"
+    server: "37.252.21.44"
+    port: 443
+    password: "trial_8347589144.-2CLvTX2Bkp3nq9EchamMGqo"
+    udp: true
+    sni: "www.samsung.com"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇷🇺 Россия [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇦🇱 Албания | 🔗 Каскад [#РКП]"
+      - "🇨🇭 Швейцария | 🔗 Каскад [#РКП]"
+      - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
