@@ -1,24 +1,68 @@
 # clash/mihomo subscription
-# 2026-12-11 08:45:40 UTC
+# 2026-12-11 09:01:00 UTC
 proxies:
-  - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+  - name: "🇯🇵 Japan | [*CIDR] VK"
     type: "vless"
-    server: "31.131.251.39"
-    port: 443
-    uuid: "688af678-b53f-4759-ac5f-d97b2371527d"
+    server: "89.208.196.130"
+    port: 7447
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
     udp: true
     tls: true
-    servername: "1.1.1.1"
-    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+    servername: "www.oracle.com"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
-      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
-      short-id: "db04ce8bdb8900f1"
+      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
+      short-id: "c643a34162d37587"
     network: "tcp"
+  - name: "🇩🇪 Germany [*CIDR]"
+    type: "vless"
+    server: "91.215.43.114"
+    port: 443
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    tls: true
+    servername: "uplink.session.stream-stars.org"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/v4/media/stream/620b926127"
+      headers:
+        Host: "uplink.session.stream-stars.org"
+  - name: "🇯🇵 Japan | [*CIDR] VK #2"
+    type: "vless"
+    server: "vk1.sparxiecn.com"
+    port: 7447
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.oracle.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
+      short-id: "c643a34162d37587"
+    network: "tcp"
+  - name: "🇪🇪 Estonia [*CIDR] VK"
+    type: "hysteria2"
+    server: "ee.chick-chirik.com"
+    port: 443
+    password: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    sni: "nl.chick-chirik.com"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+      - "🇯🇵 Japan | [*CIDR] VK"
+      - "🇩🇪 Germany [*CIDR]"
+      - "🇯🇵 Japan | [*CIDR] VK #2"
+      - "🇪🇪 Estonia [*CIDR] VK"
 rules:
   - MATCH,PROXY
