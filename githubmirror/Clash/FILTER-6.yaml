@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-11 21:45:33 UTC
+# 2026-12-11 22:00:56 UTC
 proxies:
-  - name: "🇵🇱 Poland | [*CIDR]"
+  - name: "🇵🇱 Poland [*CIDR]"
     type: "vless"
     server: "85.208.86.249"
     port: 443
@@ -10,107 +10,27 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "pl5.starmy.store"
-    client-fingerprint: "android"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8"
       short-id: "ae31864abedb1b6a"
     network: "tcp"
-  - name: "🇷🇺 Russia | [*CIDR]"
-    type: "vless"
-    server: "85.208.86.249"
-    port: 443
-    uuid: "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "user-ru24.nfnpx.online"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
-      short-id: "ce4cd8d433634055"
-    network: "tcp"
-  - name: "🇧🇾 Belarus | [*CIDR]"
-    type: "vless"
-    server: "89.232.177.203"
-    port: 443
-    uuid: "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "by2.nfnpx.online"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8"
-      short-id: "105c8ced5e3ffd65"
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
-    type: "vless"
-    server: "185.86.145.66"
-    port: 7443
-    uuid: "5e58ddd9-8007-4644-b984-0139279838b0"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "s1.cdnguard.org"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
-      short-id: "f7d9e9a2e78e9a17"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇫🇮 🇸🇪 | [*CIDR]"
-    type: "vless"
-    server: "45.139.27.238"
-    port: 443
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fi.chick-chirik.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "2v1vd2gw3A9Sw6w36s63QaSeMYnY4DrkEPUdKAbBPzE"
-      short-id: "25f11b01338a8963"
-    network: "tcp"
-  - name: "🇯🇵 Japan | [*CIDR] VK"
-    type: "vless"
-    server: "89.208.196.130"
-    port: 7447
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.oracle.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
-      short-id: "c643a34162d37587"
-    network: "tcp"
-  - name: "🇯🇵 Japan | [*CIDR] VK #2"
-    type: "vless"
-    server: "vk1.sparxiecn.com"
-    port: 7447
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.oracle.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
-      short-id: "c643a34162d37587"
-    network: "tcp"
   - name: "🇧🇬 Bulgaria [*CIDR]"
     type: "hysteria2"
     server: "189.74.114.167"
     port: 54183
-    password: "0e5cff83-4bda-4167-a6a0-d825f8c1a6c0"
+    password: "842a03da-7419-4074-811b-af7949543b86"
+    udp: true
+    sni: "api.siltmeadow.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR] #2"
+    type: "hysteria2"
+    server: "189.74.114.167"
+    port: 54183
+    password: "daa27aed-77f2-481f-91a0-8ea7f464bbb9"
     udp: true
     sni: "api.siltmeadow.top"
     skip-cert-verify: false
@@ -126,14 +46,9 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇵🇱 Poland | [*CIDR]"
-      - "🇷🇺 Russia | [*CIDR]"
-      - "🇧🇾 Belarus | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇫🇮 🇸🇪 | [*CIDR]"
-      - "🇯🇵 Japan | [*CIDR] VK"
-      - "🇯🇵 Japan | [*CIDR] VK #2"
+      - "🇵🇱 Poland [*CIDR]"
       - "🇧🇬 Bulgaria [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR] #2"
       - "🇪🇪 Estonia [*CIDR] VK"
 rules:
   - MATCH,PROXY
