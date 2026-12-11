@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-11 19:45:35 UTC
+# 2026-12-11 20:00:58 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -61,6 +61,36 @@ proxies:
       public-key: "M9AWCdQsNpBLSQbkchyGT_wCKsbhH8ZfcqcMGBMACGQ"
       short-id: "97cdcf2eacc0cd9b"
     network: "tcp"
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "vless"
+    server: "176.109.108.223"
+    port: 443
+    uuid: "9d4471f8-9fb9-4d96-96d8-7ae5f17d098b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "user-ru24.nfnpx.online"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
+      short-id: "ce4cd8d433634055"
+    network: "tcp"
+  - name: "🇷🇺 Россия [#РКП] #2"
+    type: "vless"
+    server: "45.151.30.250"
+    port: 443
+    uuid: "9d4471f8-9fb9-4d96-96d8-7ae5f17d098b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "user-ru24.nfnpx.online"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
+      short-id: "ce4cd8d433634055"
+    network: "tcp"
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "45.139.27.238"
@@ -84,6 +114,8 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+      - "🇷🇺 Россия [#РКП]"
+      - "🇷🇺 Россия [#РКП] #2"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
