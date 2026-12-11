@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-11 15:30:52 UTC
+# 2026-12-11 15:45:39 UTC
 proxies:
   - name: "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇳🇱 Нидерланды"
     type: "vless"
@@ -410,23 +410,6 @@ proxies:
       short-id: "4fb6032b378d19d5"
     network: "tcp"
   - name: "🇩🇪 Germany — #19"
-    type: "vless"
-    server: "185.229.9.157"
-    port: 444
-    uuid: "0de87d0c-02f9-5f14-a9ea-7867035e09dc"
-    udp: true
-    tls: true
-    servername: "willowjournal.gazette.help"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/white25-fresh-ws"
-      headers:
-        Host: "willowjournal.gazette.help"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
     type: "vless"
     server: "185.229.9.157"
     port: 444
@@ -3059,21 +3042,6 @@ proxies:
       public-key: "Q_kP5fLcF_gHae9aI2xR_4RY_83uKsjsIDYrvr8obTI"
       short-id: "fe640a786dbb5a80"
     network: "tcp"
-  - name: "🇱🇹 Lithuania | 🌐 [*CIDR]"
-    type: "vless"
-    server: "95.129.234.114"
-    port: 8443
-    uuid: "7f3cd39b-dfb5-0067-a882-c6c980e470ea"
-    udp: true
-    tls: true
-    servername: "edge08.nerpvpn.net"
-    alpn:
-      - "h2"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "nerp-bridge"
   - name: "🇫🇮 [BL] Сервер 297"
     type: "vless"
     server: "62.238.72.246"
@@ -5759,6 +5727,16 @@ proxies:
     obfs: "salamander"
     obfs-password: "03746726cde807abcdd8a9ec7865afab"
     skip-cert-verify: false
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.198"
+    port: 54183
+    password: "266cedf1-8ece-493e-9936-02a424748484"
+    udp: true
+    sni: "api.siltmeadow.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
   - name: "🇩🇪 [BL] Сервер 62"
     type: "hysteria2"
     server: "45.139.196.53"
@@ -6070,7 +6048,6 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇸🇪 Швеция"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇳🇱 Нидерланды"
       - "🇩🇪 Germany — #19"
-      - "🇺🇸 United States | 🌐 | [*CIDR]"
       - "🇫🇷 [WL] Сервер 37"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇨🇦 Канада"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇨🇦 Канада #2"
@@ -6246,7 +6223,6 @@ proxy-groups:
       - "🇸🇪 [BL] Сервер 338"
       - "🇵🇱 [BL] Сервер 336"
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
-      - "🇱🇹 Lithuania | 🌐 [*CIDR]"
       - "🇫🇮 [BL] Сервер 297"
       - "🇺🇸 [BL] Сервер 269"
       - "🇳🇱 [BL] Сервер 266"
@@ -6441,6 +6417,7 @@ proxy-groups:
       - "@LexaVercelbot C-1 #30"
       - "🇩🇪 [WL] Сервер 26"
       - "🇩🇪 [WL] Сервер 95"
+      - "🇳🇱 The Netherlands [*CIDR]"
       - "🇩🇪 [BL] Сервер 62"
       - "🇩🇪 [BL] Сервер 63"
       - "🇩🇪 [BL] Сервер 64"

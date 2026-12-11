@@ -1,23 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-11 15:30:50 UTC
+# 2026-12-11 15:45:37 UTC
 proxies:
-  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "185.229.9.157"
-    port: 444
-    uuid: "0de87d0c-02f9-5f14-a9ea-7867035e09dc"
-    udp: true
-    tls: true
-    servername: "willowjournal.gazette.help"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/white25-fresh-ws"
-      headers:
-        Host: "willowjournal.gazette.help"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "cdn-usa.peregrine-sub.net"
@@ -27,27 +10,12 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "cdn-usa.peregrine-sub.net"
-    client-fingerprint: "firefox"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
       public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
       short-id: "9b4f3c3936a17085"
     network: "tcp"
-  - name: "🇱🇹 Lithuania | 🌐 [*CIDR]"
-    type: "vless"
-    server: "95.129.234.114"
-    port: 8443
-    uuid: "7f3cd39b-dfb5-0067-a882-c6c980e470ea"
-    udp: true
-    tls: true
-    servername: "edge08.nerpvpn.net"
-    alpn:
-      - "h2"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "nerp-bridge"
   - name: "🇹🇷 Turkey | [*CIDR] VK"
     type: "vless"
     server: "90.156.218.126"
@@ -63,6 +31,16 @@ proxies:
       public-key: "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc"
       short-id: "89e0494514ec"
     network: "tcp"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.198"
+    port: 54183
+    password: "266cedf1-8ece-493e-9936-02a424748484"
+    udp: true
+    sni: "api.siltmeadow.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
   - name: "🇪🇪 Estonia [*CIDR] VK"
     type: "hysteria2"
     server: "ee.chick-chirik.com"
@@ -75,10 +53,9 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States | 🌐 | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
-      - "🇱🇹 Lithuania | 🌐 [*CIDR]"
       - "🇹🇷 Turkey | [*CIDR] VK"
+      - "🇳🇱 The Netherlands [*CIDR]"
       - "🇪🇪 Estonia [*CIDR] VK"
 rules:
   - MATCH,PROXY
