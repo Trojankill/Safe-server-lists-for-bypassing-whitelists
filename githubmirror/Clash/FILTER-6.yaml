@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-11 16:30:56 UTC
+# 2026-12-11 16:45:33 UTC
 proxies:
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
@@ -10,11 +10,41 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "cdn-usa.peregrine-sub.net"
-    client-fingerprint: "safari"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
       short-id: "9b4f3c3936a17085"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇰🇿 🇺🇸 | [*CIDR]"
+    type: "vless"
+    server: "45.142.210.11"
+    port: 443
+    uuid: "58af2a32-cc65-4057-978d-0da69016b6b4"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "lqaiilj.videoruru.shop"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "XUkV-040nARDfwt5v2KrzfYfD9RDXaLWQlyIA6HOdFA"
+      short-id: "b6f6b14adad568b0"
+    network: "tcp"
+  - name: "🇯🇵 Japan [*CIDR] VK"
+    type: "vless"
+    server: "89.208.196.130"
+    port: 7447
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.oracle.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
+      short-id: "c643a34162d37587"
     network: "tcp"
   - name: "🇹🇷 Turkey | [*CIDR] VK"
     type: "vless"
@@ -31,15 +61,28 @@ proxies:
       public-key: "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc"
       short-id: "89e0494514ec"
     network: "tcp"
+  - name: "🇯🇵 Japan | [*CIDR] VK"
+    type: "vless"
+    server: "vk1.sparxiecn.com"
+    port: 7447
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.oracle.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
+      short-id: "c643a34162d37587"
+    network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "hysteria2"
-    server: "189.74.114.198"
+    server: "api.siltmeadow.top"
     port: 54183
-    password: "266cedf1-8ece-493e-9936-02a424748484"
+    password: "558242d2-ae39-4a00-808b-8e830f09f991"
     udp: true
     sni: "api.siltmeadow.top"
-    alpn:
-      - "h3"
     skip-cert-verify: false
   - name: "🇪🇪 Estonia [*CIDR] VK"
     type: "hysteria2"
@@ -54,7 +97,10 @@ proxy-groups:
     type: select
     proxies:
       - "🇺🇸 United States [*CIDR]"
+      - "🌐 Anycast-IP | 🇰🇿 🇺🇸 | [*CIDR]"
+      - "🇯🇵 Japan [*CIDR] VK"
       - "🇹🇷 Turkey | [*CIDR] VK"
+      - "🇯🇵 Japan | [*CIDR] VK"
       - "🇳🇱 The Netherlands [*CIDR]"
       - "🇪🇪 Estonia [*CIDR] VK"
 rules:
