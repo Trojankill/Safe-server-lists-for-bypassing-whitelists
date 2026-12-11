@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-11 03:01:01 UTC
+# 2026-12-11 03:15:36 UTC
 proxies:
   - name: "🇵🇱 Poland | 🌐 | [*CIDR]"
     type: "vless"
@@ -16,22 +16,7 @@ proxies:
       public-key: "DrOBPqkaXJm_dfm1Pv0EMMu-LXUxxyFCYPfE8bTvQw4"
       short-id: "8beb6f9c94e28abf"
     network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR]"
-    type: "vless"
-    server: "37.9.4.138"
-    port: 443
-    uuid: "0b3f63ee-c1ba-4832-96b8-92a526c53bb5"
-    udp: true
-    tls: true
-    servername: "png.createsomepictures.online"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇮🇱 Israel | [*CIDR] VK"
+  - name: "🇮🇱 Israel [*CIDR] VK"
     type: "vless"
     server: "37.139.32.36"
     port: 443
@@ -43,10 +28,10 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "ios"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
+  - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "45.133.149.212"
     port: 25323
@@ -55,13 +40,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "cdn-usa.peregrine-sub.net"
-    client-fingerprint: "firefox"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
       public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
       short-id: "9b4f3c3936a17085"
     network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR] #2"
+  - name: "🇺🇸 United States | [*CIDR]"
     type: "vless"
     server: "cdn-usa.peregrine-sub.net"
     port: 25323
@@ -106,25 +91,7 @@ proxies:
       public-key: "67OnFDPJ6WEl3PAGqJnAv0HrS9n-HhPLnCSWR89EshI"
       short-id: "21777ff78dbcdaff"
     network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR] #2"
-    type: "vless"
-    server: "151.248.116.172"
-    port: 2055
-    uuid: "a0ab93d4-9e8b-4e1d-9ca7-5e3013e537e8"
-    udp: true
-    tls: true
-    servername: "speed.sheyxvpn.shop"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.sheyxvpn.shop"
-      v2ray-http-upgrade: true
-  - name: "🇩🇪 Germany [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "185.178.208.167"
     port: 443
@@ -134,25 +101,61 @@ proxies:
     servername: "inetdostup.com"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/v2/stream"
       headers:
         Host: "s677777.autokupol.ru"
+  - name: "🇫🇮 Finland [*CIDR] VK"
+    type: "vless"
+    server: "37.139.32.36"
+    port: 443
+    uuid: "e67a0479-63dc-4080-b6df-9c02b6693758"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fl2.zipmarine.pro"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "hysteria2"
+    server: "178.249.68.114"
+    port: 443
+    password: "e5100f88-397d-438e-9416-6aff457ff754"
+    udp: true
+    sni: "node2.transvideoshub.com"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇳🇱 The Netherlands [*CIDR] #2"
+    type: "hysteria2"
+    server: "node2.transvideoshub.com"
+    port: 443
+    password: "e5100f88-397d-438e-9416-6aff457ff754"
+    udp: true
+    sni: "node2.transvideoshub.com"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇵🇱 Poland | 🌐 | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🇮🇱 Israel | [*CIDR] VK"
+      - "🇮🇱 Israel [*CIDR] VK"
+      - "🇺🇸 United States [*CIDR]"
       - "🇺🇸 United States | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR] #2"
       - "🇵🇱 Poland | 🌐 | [*CIDR] #2"
       - "🇫🇮 Finland | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR] #2"
-      - "🇩🇪 Germany [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇫🇮 Finland [*CIDR] VK"
+      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR] #2"
 rules:
   - MATCH,PROXY
