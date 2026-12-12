@@ -1,41 +1,41 @@
 # clash/mihomo subscription
-# 2026-12-12 15:15:32 UTC
+# 2026-12-12 15:30:56 UTC
 proxies:
-  - name: "🇫🇮 Finland | [*CIDR] VK"
+  - name: "🇷🇺 Russia | [*CIDR]"
     type: "vless"
-    server: "37.139.32.36"
+    server: "176.108.250.223"
     port: 443
-    uuid: "d6c8d8c4-5d0b-4998-8e35-06618f67cff8"
+    uuid: "7e38bd8f-c4b6-49c4-8b53-4efb7055dce5"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "fl3.zipmarine.pro"
-    alpn:
-      - "h2"
-      - "http/1.1"
+    servername: "user-ru24.nfnpx.online"
     client-fingerprint: "android"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
+      short-id: "ce4cd8d433634055"
     network: "tcp"
-  - name: "🇫🇮 Finland | [*CIDR] VK #2"
+  - name: "🇺🇸 United States | [*CIDR] VK"
     type: "vless"
-    server: "fl3.zipmarine.pro"
+    server: "185.86.147.241"
     port: 443
-    uuid: "d6c8d8c4-5d0b-4998-8e35-06618f67cff8"
+    uuid: "8803bb93-2e67-4e1f-b28b-1ae05a33d0c7"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "fl3.zipmarine.pro"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "android"
+    servername: "cindercore.dev"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18"
+      short-id: "59eee550a1014198"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇮 Finland | [*CIDR] VK"
-      - "🇫🇮 Finland | [*CIDR] VK #2"
+      - "🇷🇺 Russia | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR] VK"
 rules:
   - MATCH,PROXY
