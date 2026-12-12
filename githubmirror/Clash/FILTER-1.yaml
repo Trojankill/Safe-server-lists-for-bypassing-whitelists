@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-12 13:30:46 UTC
+# 2026-12-12 13:45:34 UTC
 proxies:
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "81.163.21.33"
+    port: 9443
+    uuid: "34c54270-9f99-4b87-9a84-6967430ea396"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "wf9.sondore.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY"
+      short-id: "911debda80e7b51b"
+    network: "tcp"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "212.193.162.124"
@@ -61,7 +76,22 @@ proxies:
       public-key: "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0"
       short-id: "4c9499e6fc251e0c"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "185.86.147.241"
+    port: 443
+    uuid: "8803bb93-2e67-4e1f-b28b-1ae05a33d0c7"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cindercore.dev"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18"
+      short-id: "59eee550a1014198"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "160.5.216.57"
     port: 443
@@ -76,7 +106,7 @@ proxies:
       public-key: "nZfU4zLA1ayYFZvA9GdboHuRO96lrix8a8MZsIc57wI"
       short-id: "108832f5ed050730"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "194.55.239.60"
     port: 443
@@ -150,7 +180,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "185.86.145.64"
     port: 10452
@@ -184,17 +214,19 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
 rules:
   - MATCH,PROXY
