@@ -1,25 +1,27 @@
 # clash/mihomo subscription
-# 2026-12-12 17:45:40 UTC
+# 2026-12-12 18:00:55 UTC
 proxies:
-  - name: "🇫🇮 Finland | [*CIDR] VK"
+  - name: "🇵🇱 Poland | [*CIDR]"
     type: "vless"
-    server: "37.139.32.36"
+    server: "95.129.232.184"
     port: 443
-    uuid: "d6c8d8c4-5d0b-4998-8e35-06618f67cff8"
+    uuid: "749f5705-2df3-4c3f-aee4-16dbf9c9d42e"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fl3.zipmarine.pro"
+    servername: "global.prem-ai.shop"
     alpn:
-      - "h2"
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-    network: "tcp"
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444"
+      headers:
+        Host: "global.prem-ai.shop"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇮 Finland | [*CIDR] VK"
+      - "🇵🇱 Poland | [*CIDR]"
 rules:
   - MATCH,PROXY
