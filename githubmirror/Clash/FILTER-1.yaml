@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-12 11:15:33 UTC
+# 2026-12-12 11:30:47 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -121,6 +121,22 @@ proxies:
       public-key: "YZMTDscTrA-6qi_cQYAD67BZFPLPdSDrMOtqYPfsoVw"
       short-id: "45ee70d18247e5"
     network: "tcp"
+  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.225.82.165"
+    port: 443
+    uuid: "fd165a5e-66a3-4bd2-ae7d-8828e10212c0"
+    udp: true
+    tls: true
+    servername: "cz.genik.lol"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1EJHH69i3KfzK64-4pWiHjuvv8vUoQZI0alZLHJliWE"
+      short-id: "1f9a8d8d1e9b4a23"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "main"
 proxy-groups:
   - name: PROXY
     type: select
@@ -133,5 +149,6 @@ proxy-groups:
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
