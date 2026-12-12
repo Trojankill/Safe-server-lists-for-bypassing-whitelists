@@ -1,6 +1,36 @@
 # clash/mihomo subscription
-# 2026-12-12 00:01:01 UTC
+# 2026-12-12 00:15:42 UTC
 proxies:
+  - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "nnnddns.aether-runet.top"
+    port: 443
+    uuid: "07a729cc-51f2-491f-be91-0da49e9513f2"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "slowkd.sadiepinki.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo"
+      short-id: "9c2378562188c3cb"
+    network: "tcp"
+  - name: "🇫🇮 Finland | [*CIDR]"
+    type: "vless"
+    server: "176.124.212.32"
+    port: 443
+    uuid: "866565ff-aca7-4ab8-9d3a-5147552b0791"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fabienne.fastly-cdn.org"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1_FZ0m1pzXATVPx7YizN2jruWJh2OGAnzsWjYclWOwU"
+      short-id: "3e0a99644f152b54"
+    network: "tcp"
   - name: "🇯🇵 Japan [*CIDR] VK"
     type: "vless"
     server: "89.208.196.130"
@@ -25,7 +55,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.oracle.com"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc"
@@ -40,7 +70,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.oracle.com"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw"
@@ -50,9 +80,11 @@ proxies:
     type: "hysteria2"
     server: "189.74.114.167"
     port: 54183
-    password: "daa27aed-77f2-481f-91a0-8ea7f464bbb9"
+    password: "0bd0e9ad-a5e9-46a8-9382-450b43dfdb69"
     udp: true
     sni: "api.siltmeadow.top"
+    alpn:
+      - "h3"
     skip-cert-verify: false
   - name: "🇪🇪 Estonia [*CIDR] VK"
     type: "hysteria2"
@@ -74,6 +106,8 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+      - "🇫🇮 Finland | [*CIDR]"
       - "🇯🇵 Japan [*CIDR] VK"
       - "🇹🇷 Turkey | [*CIDR] VK"
       - "🇯🇵 Japan | [*CIDR] VK"
