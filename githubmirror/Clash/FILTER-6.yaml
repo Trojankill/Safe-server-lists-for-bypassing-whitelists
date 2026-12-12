@@ -1,41 +1,41 @@
 # clash/mihomo subscription
-# 2026-12-12 14:00:57 UTC
+# 2026-12-12 14:15:34 UTC
 proxies:
-  - name: "🇬🇧 United Kingdom | [*CIDR]"
+  - name: "🇫🇮 Finland | [*CIDR] VK"
     type: "vless"
-    server: "168.113.140.19"
+    server: "37.139.32.36"
     port: 443
-    uuid: "c12e8e70-410d-4fb5-9409-b0068b8999f4"
+    uuid: "d6c8d8c4-5d0b-4998-8e35-06618f67cff8"
     udp: true
     tls: true
-    servername: "cdn.juk.su"
+    flow: "xtls-rprx-vision"
+    servername: "fl3.zipmarine.pro"
     alpn:
       - "h2"
+      - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇬🇧 United Kingdom | [*CIDR] #2"
+    network: "tcp"
+  - name: "🇫🇮 Finland | [*CIDR] VK #2"
     type: "vless"
-    server: "vkmos.juk.su"
+    server: "fl3.zipmarine.pro"
     port: 443
-    uuid: "c12e8e70-410d-4fb5-9409-b0068b8999f4"
+    uuid: "d6c8d8c4-5d0b-4998-8e35-06618f67cff8"
     udp: true
     tls: true
-    servername: "cdn.juk.su"
+    flow: "xtls-rprx-vision"
+    servername: "fl3.zipmarine.pro"
     alpn:
       - "h2"
+      - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇬🇧 United Kingdom | [*CIDR]"
-      - "🇬🇧 United Kingdom | [*CIDR] #2"
+      - "🇫🇮 Finland | [*CIDR] VK"
+      - "🇫🇮 Finland | [*CIDR] VK #2"
 rules:
   - MATCH,PROXY
