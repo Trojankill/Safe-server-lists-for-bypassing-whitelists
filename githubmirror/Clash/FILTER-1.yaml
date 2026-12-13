@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-13 04:30:45 UTC
+# 2026-12-13 04:45:31 UTC
 proxies:
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "vless"
+    server: "194.55.239.221"
+    port: 443
+    uuid: "05e1ec57-5d67-4074-b9f9-a84985dd118d"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "time.kyras.pw"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "aqNy71NiNIje7J8LH0LqhECk_o2eAyg6ihr0qe5mFXk"
+      short-id: "af3b37c6"
+    network: "tcp"
   - name: "🇱🇹 Литва | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "78.159.246.34"
@@ -313,7 +328,7 @@ proxies:
       public-key: "wstE4zJLLaz7bo2MdljlxJkTFep_C1JfFw7dIWZi0Wk"
       short-id: "65cf8cb8c835b57e"
     network: "tcp"
-  - name: "🇷🇺 Россия [#РКП]"
+  - name: "🇷🇺 Россия [#РКП] #2"
     type: "vless"
     server: "188.225.34.40"
     port: 443
@@ -327,6 +342,36 @@ proxies:
     reality-opts:
       public-key: "Srm7vx9oS48T0ZCx0HfC8Rr0ue8Slr9qTLecQnTLi3A"
       short-id: "b87594c165244b07"
+    network: "tcp"
+  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "178.248.232.142"
+    port: 1337
+    uuid: "d1a61b3f-0d47-4151-babf-f7bd61b01e79"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "only-cur1.voxicheck.com"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4"
+      short-id: "abcd1234"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+    type: "vless"
+    server: "79.174.86.214"
+    port: 443
+    uuid: "e37ae78b-9be8-4300-818d-173402a9366c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "5post-gate.x5.ru"
+    client-fingerprint: "random"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "BbjjRMPPIGkHRqx414sZ2rfyS7rsJ5lyu9uglc2bkQ0"
+      short-id: "8a8efaaffa"
     network: "tcp"
   - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
     type: "vless"
@@ -390,10 +435,23 @@ proxies:
       path: "/api/frame/f47-nl"
       headers:
         Host: "frame47.northcreek.top"
+  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #3"
+    type: "trojan"
+    server: "138.16.240.74"
+    port: 15443
+    password: "5yy7pJ-gBhZzDMa642PQJuqG5t-Kr9kQ"
+    udp: true
+    sni: "br.cishosts.org"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇷🇺 Россия [#РКП]"
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇯🇵 Япония | 🔗 Каскад [#РКП]"
@@ -415,10 +473,13 @@ proxy-groups:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
-      - "🇷🇺 Россия [#РКП]"
+      - "🇷🇺 Россия [#РКП] #2"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #3"
 rules:
   - MATCH,PROXY
