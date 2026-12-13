@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-13 05:00:56 UTC
+# 2026-12-13 05:15:30 UTC
 proxies:
-  - name: "🇳🇴 Norway | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -17,7 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -42,13 +42,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "web.belka.tv"
-    client-fingerprint: "safari"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
       short-id: "26e2b503fada0e3a"
     network: "tcp"
-  - name: "🇺🇸 United States [*CIDR] #2"
+  - name: "🇺🇸 United States | [*CIDR]"
     type: "vless"
     server: "journal14.pocketfern.top"
     port: 443
@@ -65,35 +65,35 @@ proxies:
       path: "/api/editions/j14-de"
       headers:
         Host: "journal14.pocketfern.top"
-  - name: "🇩🇪 Germany | 🌐 [*CIDR]"
+  - name: "🇮🇷 Iran | [*CIDR]"
     type: "vless"
-    server: "brgclf6g.edgecdn.pro"
+    server: "188.225.34.40"
     port: 443
-    uuid: "8d5f4537-adce-40f6-9cc1-180c8b5d3e92"
+    uuid: "cd6aa867-661f-41d1-bace-79f8197dc869"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "hquw.russiabeach.best"
+    servername: "oml.nleksss.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "2Suszd3LFw2lIl3sRS5VVOIBJhHFngvMm9wd5ntu2iQ"
-      short-id: "d90e4a72c6bf1853"
+      public-key: "Srm7vx9oS48T0ZCx0HfC8Rr0ue8Slr9qTLecQnTLi3A"
+      short-id: "b87594c165244b07"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
+  - name: "🇮🇷 Iran [*CIDR]"
     type: "vless"
-    server: "188.130.233.135"
-    port: 8505
-    uuid: "aa723194-c356-4be8-b3a3-8f1528d04f61"
+    server: "oml.nleksss.com"
+    port: 443
+    uuid: "cd6aa867-661f-41d1-bace-79f8197dc869"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "kudame.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
+    servername: "oml.nleksss.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "Srm7vx9oS48T0ZCx0HfC8Rr0ue8Slr9qTLecQnTLi3A"
+      short-id: "b87594c165244b07"
     network: "tcp"
   - name: "🇳🇱 The Netherlands | [*CIDR]"
     type: "vless"
@@ -112,7 +112,7 @@ proxies:
       path: "/api/frame/f47-nl"
       headers:
         Host: "frame47.northcreek.top"
-  - name: "🇳🇱 The Netherlands | [*CIDR] #2"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "frame47.northcreek.top"
     port: 443
@@ -129,21 +129,11 @@ proxies:
       path: "/api/frame/f47-nl"
       headers:
         Host: "frame47.northcreek.top"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.199"
-    port: 54183
-    password: "e37c7460-0d52-4c47-bc4e-930aa4d933b4"
-    udp: true
-    sni: "api.siltmeadow.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
   - name: "🇳🇱 The Netherlands [*CIDR] #2"
     type: "hysteria2"
-    server: "189.74.114.199"
+    server: "api.siltmeadow.top"
     port: 54183
-    password: "e37c7460-0d52-4c47-bc4e-930aa4d933b4"
+    password: "053f6a23-6f2e-4ed3-9d10-9b21a4654ba8"
     udp: true
     sni: "api.siltmeadow.top"
     skip-cert-verify: false
@@ -151,14 +141,13 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
       - "🇺🇸 United States [*CIDR]"
-      - "🇺🇸 United States [*CIDR] #2"
-      - "🇩🇪 Germany | 🌐 [*CIDR]"
-      - "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
+      - "🇮🇷 Iran | [*CIDR]"
+      - "🇮🇷 Iran [*CIDR]"
       - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR] #2"
 rules:
