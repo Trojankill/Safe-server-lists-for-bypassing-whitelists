@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-13 12:15:31 UTC
+# 2026-12-13 12:30:42 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,23 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States [*CIDR]"
+  - name: "🇺🇸 United States | [*CIDR] VK"
     type: "vless"
     server: "web.belka.tv"
     port: 20360
@@ -50,7 +34,7 @@ proxies:
     network: "tcp"
   - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "test-bridge.tlsov.pro"
+    server: "45.10.219.17"
     port: 443
     uuid: "529c133c-46ff-4a47-ac8d-cdef2b300fb5"
     udp: true
@@ -64,7 +48,23 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "ads.x5.ru"
-  - name: "🇺🇸 United States [*CIDR] #2"
+  - name: "🇩🇪 Germany [*CIDR]"
+    type: "vless"
+    server: "test-bridge.tlsov.pro"
+    port: 443
+    uuid: "529c133c-46ff-4a47-ac8d-cdef2b300fb5"
+    udp: true
+    tls: true
+    servername: "teamviewer.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs"
+      short-id: "50"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "ads.x5.ru"
+  - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "journal14.pocketfern.top"
     port: 443
@@ -74,30 +74,30 @@ proxies:
     servername: "journal14.pocketfern.top"
     alpn:
       - "http/1.1"
-    client-fingerprint: "ios"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/editions/j14-de"
       headers:
         Host: "journal14.pocketfern.top"
-  - name: "🇵🇱 Poland [*CIDR]"
+  - name: "🇺🇸 United States | [*CIDR] VK #2"
     type: "vless"
-    server: "95.129.232.184"
+    server: "146.185.242.74"
     port: 443
-    uuid: "a7ae3a6d-794e-4da0-b6f5-b9ad1f16dc65"
+    uuid: "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a"
     udp: true
     tls: true
-    servername: "global.prem-ai.shop"
+    servername: "cedar74.tidecanvas.top"
     alpn:
       - "http/1.1"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
-      path: "/gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444"
+      path: "/api/wash/v74-de"
       headers:
-        Host: "global.prem-ai.shop"
+        Host: "cedar74.tidecanvas.top"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "72.56.8.47"
@@ -132,17 +132,35 @@ proxies:
       path: "/api/frame/f47-nl"
       headers:
         Host: "frame47.northcreek.top"
+  - name: "🇫🇮 Finland | [*CIDR] VK"
+    type: "vless"
+    server: "notes128.gazette.help"
+    port: 443
+    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
+    udp: true
+    tls: true
+    servername: "notes128.gazette.help"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/notes/v128-fi"
+      headers:
+        Host: "notes128.gazette.help"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇺🇸 United States [*CIDR]"
+      - "🇺🇸 United States | [*CIDR] VK"
       - "🇩🇪 Germany | [*CIDR]"
-      - "🇺🇸 United States [*CIDR] #2"
-      - "🇵🇱 Poland [*CIDR]"
+      - "🇩🇪 Germany [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
+      - "🇺🇸 United States | [*CIDR] VK #2"
       - "🇳🇱 The Netherlands [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR] #2"
+      - "🇫🇮 Finland | [*CIDR] VK"
 rules:
   - MATCH,PROXY
