@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-13 14:15:33 UTC
+# 2026-12-13 14:30:54 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -183,6 +183,21 @@ proxies:
       public-key: "Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg"
       short-id: "c95f"
     network: "tcp"
+  - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "92.53.90.171"
+    port: 443
+    uuid: "b5417525-df46-4a9c-ac57-79b2c6c013fb"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "figdfr.save-node.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "YZMTDscTrA-6qi_cQYAD67BZFPLPdSDrMOtqYPfsoVw"
+      short-id: "45ee70d18247e5"
+    network: "tcp"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "109.73.207.222"
@@ -216,6 +231,21 @@ proxies:
       grpc-service-name: "edge.v1.MetricsdIsSYKU"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
     type: "vless"
+    server: "147.45.253.253"
+    port: 443
+    uuid: "d24a4079-7ec2-40fa-ad06-071a93fc6a5e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "depius.aether-runet.top"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs"
+      short-id: "4fa44664f6a566d3"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+    type: "vless"
     server: "188.225.45.89"
     port: 443
     uuid: "df53b00c-45fd-4599-8e37-886898ecde23"
@@ -229,7 +259,24 @@ proxies:
       public-key: "VNNMseT4k8W3SDpbqxSyZ8Xv-St7iKR-MfowJZEj_C4"
       short-id: "f3f67386b3490035"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+    type: "vless"
+    server: "87.242.95.228"
+    port: 443
+    uuid: "e5a563b9-fb6c-53bf-a05f-d4c4b850b3e3"
+    udp: true
+    tls: true
+    servername: "www.liftpult.pro"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/account/refresh/hbHdzb3l8mh4"
+      headers:
+        Host: "www.liftpult.pro"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
     type: "vless"
     server: "185.86.147.158"
     port: 443
@@ -246,6 +293,21 @@ proxies:
       path: "/ws?x=k2"
       headers:
         Host: "volga-snabservice.ru"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+    type: "vless"
+    server: "46.8.210.80"
+    port: 443
+    uuid: "eba884db-243e-430e-b10f-4adb9dd632a5"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "con-new.shop"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ"
+      short-id: "52996439b5474f30"
+    network: "tcp"
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "37.139.40.128"
@@ -279,10 +341,14 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🏴 Неизвестный [#РКП]"
+      - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇧🇬 Болгария | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
