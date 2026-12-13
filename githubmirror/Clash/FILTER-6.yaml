@@ -1,6 +1,38 @@
 # clash/mihomo subscription
-# 2026-12-13 14:45:34 UTC
+# 2026-12-13 15:01:07 UTC
 proxies:
+  - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "153.76.171.159"
+    port: 443
+    uuid: "0246d6fd-680f-4639-b78b-5c755ae0935b"
+    udp: true
+    tls: true
+    servername: "teamviewer.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "RJETAkoZ6lowmwc5f0HtPy00c3dfojqQuypriLExXRE"
+      short-id: "abbcd128"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "ads.x5.ru"
+  - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR] #2"
+    type: "vless"
+    server: "msk-bridge.vz-or.com"
+    port: 443
+    uuid: "0246d6fd-680f-4639-b78b-5c755ae0935b"
+    udp: true
+    tls: true
+    servername: "teamviewer.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "RJETAkoZ6lowmwc5f0HtPy00c3dfojqQuypriLExXRE"
+      short-id: "abbcd128"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "ads.x5.ru"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -9,7 +41,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -26,7 +58,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "web.belka.tv"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
@@ -49,23 +81,7 @@ proxies:
       path: "/api/editions/j14-de"
       headers:
         Host: "journal14.pocketfern.top"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "72.56.236.33"
-    port: 443
-    uuid: "9542bb53-b895-4cda-85a2-511fe030f965"
-    udp: true
-    tls: true
-    servername: "grpc-atlas.gtunnel.co"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "5BAzTp8pDEG9Ki4qHRXbxzdKAd5TDhIfsC2ZDPqiuUY"
-      short-id: "34397235af6e74d2"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-nl"
-  - name: "🇺🇸 United States | [*CIDR] VK #2"
+  - name: "🌐 Anycast-IP | 🇮🇹 🇺🇸 [*CIDR] VK"
     type: "vless"
     server: "146.185.242.74"
     port: 443
@@ -75,14 +91,14 @@ proxies:
     servername: "cedar74.tidecanvas.top"
     alpn:
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/wash/v74-de"
       headers:
         Host: "cedar74.tidecanvas.top"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR] VK"
+  - name: "🌐 Anycast-IP | 🇮🇹 🇺🇸 | [*CIDR] VK"
     type: "vless"
     server: "cedar74.tidecanvas.top"
     port: 443
@@ -99,15 +115,50 @@ proxies:
       path: "/api/wash/v74-de"
       headers:
         Host: "cedar74.tidecanvas.top"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "www.liftpult.pro"
+    port: 443
+    uuid: "e5a563b9-fb6c-53bf-a05f-d4c4b850b3e3"
+    udp: true
+    tls: true
+    servername: "www.liftpult.pro"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/account/refresh/hbHdzb3l8mh4"
+      headers:
+        Host: "www.liftpult.pro"
+  - name: "🌐 Anycast-IP | 🇦🇹 🇩🇪 | [*CIDR]"
+    type: "vless"
+    server: "con-new.shop"
+    port: 443
+    uuid: "eba884db-243e-430e-b10f-4adb9dd632a5"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "con-new.shop"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ"
+      short-id: "52996439b5474f30"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+      - "🇳🇱 The Netherlands | 🌐 | [*CIDR] #2"
       - "🇳🇴 Norway [*CIDR]"
       - "🇺🇸 United States | [*CIDR] VK"
       - "🇺🇸 United States [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR] VK #2"
-      - "🇺🇸 United States | 🌐 | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇮🇹 🇺🇸 [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇮🇹 🇺🇸 | [*CIDR] VK"
+      - "🇺🇸 United States | 🌐 | [*CIDR]"
+      - "🌐 Anycast-IP | 🇦🇹 🇩🇪 | [*CIDR]"
 rules:
   - MATCH,PROXY
