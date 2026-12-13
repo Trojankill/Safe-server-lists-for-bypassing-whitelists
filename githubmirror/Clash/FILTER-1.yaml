@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-13 08:00:54 UTC
+# 2026-12-13 08:15:33 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -91,6 +91,23 @@ proxies:
       public-key: "5Q9VTRxBhYcjzcYAA5GbJaLMDX46tB9lP23zEzSYPFY"
       short-id: "c234d89a78b129ed"
     network: "tcp"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "37.139.40.128"
+    port: 443
+    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
+    udp: true
+    tls: true
+    servername: "notes128.gazette.help"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/notes/v128-fi"
+      headers:
+        Host: "notes128.gazette.help"
 proxy-groups:
   - name: PROXY
     type: select
@@ -101,5 +118,6 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
