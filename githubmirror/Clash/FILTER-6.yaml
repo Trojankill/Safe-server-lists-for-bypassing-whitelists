@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-13 13:30:44 UTC
+# 2026-12-13 13:45:31 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "safari"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -26,44 +26,12 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "web.belka.tv"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
       short-id: "26e2b503fada0e3a"
     network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR]"
-    type: "vless"
-    server: "45.10.219.17"
-    port: 443
-    uuid: "529c133c-46ff-4a47-ac8d-cdef2b300fb5"
-    udp: true
-    tls: true
-    servername: "teamviewer.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs"
-      short-id: "50"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "ads.x5.ru"
-  - name: "🇩🇪 Germany [*CIDR]"
-    type: "vless"
-    server: "test-bridge.tlsov.pro"
-    port: 443
-    uuid: "529c133c-46ff-4a47-ac8d-cdef2b300fb5"
-    udp: true
-    tls: true
-    servername: "teamviewer.com"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs"
-      short-id: "50"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "ads.x5.ru"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "journal14.pocketfern.top"
@@ -81,6 +49,22 @@ proxies:
       path: "/api/editions/j14-de"
       headers:
         Host: "journal14.pocketfern.top"
+  - name: "🇺🇸 United States | [*CIDR]"
+    type: "vless"
+    server: "72.56.236.33"
+    port: 443
+    uuid: "9542bb53-b895-4cda-85a2-511fe030f965"
+    udp: true
+    tls: true
+    servername: "grpc-atlas.gtunnel.co"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "5BAzTp8pDEG9Ki4qHRXbxzdKAd5TDhIfsC2ZDPqiuUY"
+      short-id: "34397235af6e74d2"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-nl"
   - name: "🇺🇸 United States | [*CIDR] VK #2"
     type: "vless"
     server: "146.185.242.74"
@@ -91,76 +75,39 @@ proxies:
     servername: "cedar74.tidecanvas.top"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/wash/v74-de"
       headers:
         Host: "cedar74.tidecanvas.top"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR] VK"
     type: "vless"
-    server: "72.56.8.47"
+    server: "cedar74.tidecanvas.top"
     port: 443
-    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
+    uuid: "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a"
     udp: true
     tls: true
-    servername: "frame47.northcreek.top"
+    servername: "cedar74.tidecanvas.top"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
-      path: "/api/frame/f47-nl"
+      path: "/api/wash/v74-de"
       headers:
-        Host: "frame47.northcreek.top"
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
-    type: "vless"
-    server: "frame47.northcreek.top"
-    port: 443
-    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
-    udp: true
-    tls: true
-    servername: "frame47.northcreek.top"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/frame/f47-nl"
-      headers:
-        Host: "frame47.northcreek.top"
-  - name: "🇫🇮 Finland | [*CIDR] VK"
-    type: "vless"
-    server: "notes128.gazette.help"
-    port: 443
-    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
-    udp: true
-    tls: true
-    servername: "notes128.gazette.help"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/notes/v128-fi"
-      headers:
-        Host: "notes128.gazette.help"
+        Host: "cedar74.tidecanvas.top"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
       - "🇺🇸 United States | [*CIDR] VK"
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🇩🇪 Germany [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
       - "🇺🇸 United States | [*CIDR] VK #2"
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
-      - "🇫🇮 Finland | [*CIDR] VK"
+      - "🇺🇸 United States | 🌐 | [*CIDR] VK"
 rules:
   - MATCH,PROXY
