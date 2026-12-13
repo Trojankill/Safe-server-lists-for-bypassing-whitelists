@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-13 17:45:35 UTC
+# 2026-12-13 18:00:53 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,31 +9,31 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇩🇪 Germany [*CIDR]"
+    type: "vless"
+    server: "test-bridge.tlsov.pro"
+    port: 443
+    uuid: "529c133c-46ff-4a47-ac8d-cdef2b300fb5"
+    udp: true
+    tls: true
+    servername: "teamviewer.com"
     client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
+      public-key: "K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs"
+      short-id: "50"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States | [*CIDR]"
+      grpc-service-name: "ads.x5.ru"
+  - name: "🇮🇹 Italy | [*CIDR]"
     type: "vless"
     server: "journal14.pocketfern.top"
     port: 443
@@ -43,14 +43,14 @@ proxies:
     servername: "journal14.pocketfern.top"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/editions/j14-de"
       headers:
         Host: "journal14.pocketfern.top"
-  - name: "🇺🇸 United States [*CIDR] VK"
+  - name: "🇺🇸 United States | 🌐 [*CIDR] VK"
     type: "vless"
     server: "146.185.242.74"
     port: 443
@@ -67,7 +67,7 @@ proxies:
       path: "/api/wash/v74-de"
       headers:
         Host: "cedar74.tidecanvas.top"
-  - name: "🇺🇸 United States [*CIDR] VK #2"
+  - name: "🇺🇸 United States | [*CIDR] VK"
     type: "vless"
     server: "cedar74.tidecanvas.top"
     port: 443
@@ -77,14 +77,14 @@ proxies:
     servername: "cedar74.tidecanvas.top"
     alpn:
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/wash/v74-de"
       headers:
         Host: "cedar74.tidecanvas.top"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+  - name: "🇺🇸 United States | 🌐 [*CIDR]"
     type: "vless"
     server: "87.242.95.228"
     port: 443
@@ -101,7 +101,7 @@ proxies:
       path: "/account/refresh/hbHdzb3l8mh4"
       headers:
         Host: "www.liftpult.pro"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR] #2"
+  - name: "🇺🇸 United States | 🌐 [*CIDR] #2"
     type: "vless"
     server: "www.liftpult.pro"
     port: 443
@@ -118,36 +118,6 @@ proxies:
       path: "/account/refresh/hbHdzb3l8mh4"
       headers:
         Host: "www.liftpult.pro"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "con-new.shop"
-    port: 443
-    uuid: "eba884db-243e-430e-b10f-4adb9dd632a5"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "con-new.shop"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ"
-      short-id: "52996439b5474f30"
-    network: "tcp"
-  - name: "🇨🇦 Canada | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "yen8ehj.videoruru.shop"
-    port: 443
-    uuid: "f9ad9b24-168d-46ec-bd41-4b4c224171cc"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "yen8ehj.videoruru.shop"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "kmZDgfvVL2SwtL3xjbT8VzYJkJzbU5JCOF7V3p9de0o"
-      short-id: "a51e547f93b8129e"
-    network: "tcp"
   - name: "🇫🇮 Finland | [*CIDR] VK"
     type: "vless"
     server: "37.139.40.128"
@@ -175,47 +145,25 @@ proxies:
     servername: "notes128.gazette.help"
     alpn:
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/notes/v128-fi"
       headers:
         Host: "notes128.gazette.help"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.200"
-    port: 54183
-    password: "43cc896f-b530-48f9-9232-349b5b3d5e5f"
-    udp: true
-    sni: "api.siltmeadow.top"
-    skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.169"
-    port: 54183
-    password: "584b5a93-c9fb-4e2d-b9eb-1e02cee19b8f"
-    udp: true
-    sni: "api.siltmeadow.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇺🇸 United States | [*CIDR]"
-      - "🇺🇸 United States [*CIDR] VK"
-      - "🇺🇸 United States [*CIDR] VK #2"
-      - "🇺🇸 United States | 🌐 | [*CIDR]"
-      - "🇺🇸 United States | 🌐 | [*CIDR] #2"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🇨🇦 Canada | 🌐 | [*CIDR]"
+      - "🇩🇪 Germany [*CIDR]"
+      - "🇮🇹 Italy | [*CIDR]"
+      - "🇺🇸 United States | 🌐 [*CIDR] VK"
+      - "🇺🇸 United States | [*CIDR] VK"
+      - "🇺🇸 United States | 🌐 [*CIDR]"
+      - "🇺🇸 United States | 🌐 [*CIDR] #2"
       - "🇫🇮 Finland | [*CIDR] VK"
       - "🇫🇮 Finland | [*CIDR] VK #2"
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
