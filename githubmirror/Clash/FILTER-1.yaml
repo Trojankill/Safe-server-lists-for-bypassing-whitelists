@@ -1,7 +1,23 @@
 # clash/mihomo subscription
-# 2026-12-13 12:45:33 UTC
+# 2026-12-13 13:01:00 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "153.76.171.159"
+    port: 443
+    uuid: "0246d6fd-680f-4639-b78b-5c755ae0935b"
+    udp: true
+    tls: true
+    servername: "teamviewer.com"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "RJETAkoZ6lowmwc5f0HtPy00c3dfojqQuypriLExXRE"
+      short-id: "abbcd128"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "ads.x5.ru"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "188.225.34.95"
     port: 443
@@ -31,7 +47,7 @@ proxies:
       public-key: "6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY"
       short-id: "911debda80e7b51b"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "81.163.21.33"
     port: 10443
@@ -91,7 +107,7 @@ proxies:
       public-key: "Te3ZcFFTilb6_j4hdotSvXaRYBzGuNiRxuBh8n1NezU"
       short-id: "91d2d3db690f4b59"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "185.86.145.83"
     port: 10667
@@ -137,6 +153,37 @@ proxies:
       public-key: "Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg"
       short-id: "c95f"
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
+    type: "vless"
+    server: "109.73.207.222"
+    port: 443
+    uuid: "cb2adeef-a65b-42de-9658-ba3519ca3f7b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ashigaru.staticpool.org"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "mNlZ_krOeOR-AZsdBpUGAOQnmO4lJKes7HoZX83JIHQ"
+      short-id: "3edd949d170782c3"
+    network: "tcp"
+  - name: "🇧🇬 Болгария | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "45.11.26.25"
+    port: 443
+    uuid: "cf45a2fc-7e9e-0001-bab3-b85b986c464e"
+    udp: true
+    tls: true
+    servername: "stats.ivoryglen.org"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "edge.v1.MetricsdIsSYKU"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "185.86.147.158"
@@ -176,14 +223,17 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
-      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🏴 Неизвестный [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
+      - "🇧🇬 Болгария | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
 rules:
