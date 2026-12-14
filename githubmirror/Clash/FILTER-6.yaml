@@ -1,7 +1,38 @@
 # clash/mihomo subscription
-# 2026-12-14 10:15:34 UTC
+# 2026-12-14 10:30:50 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR] VK"
+  - name: "🇸🇪 Sweden | [*CIDR]"
+    type: "vless"
+    server: "bug.ladybug.su"
+    port: 80
+    uuid: "06e1172f-2bf8-4cb6-8a4e-7f690c2d2fc7"
+    udp: true
+    tls: true
+    servername: "cdn.juk.su"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇳🇴 Norway [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🌐 Anycast-IP | 🇩🇪 [*CIDR] VK"
     type: "vless"
     server: "146.185.242.74"
     port: 443
@@ -11,14 +42,14 @@ proxies:
     servername: "cedar74.tidecanvas.top"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/wash/v74-de"
       headers:
         Host: "cedar74.tidecanvas.top"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR] VK #2"
+  - name: "🌐 Anycast-IP | 🇩🇪 [*CIDR] VK #2"
     type: "vless"
     server: "cedar74.tidecanvas.top"
     port: 443
@@ -28,13 +59,30 @@ proxies:
     servername: "cedar74.tidecanvas.top"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/wash/v74-de"
       headers:
         Host: "cedar74.tidecanvas.top"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "elm220.copperkiln.top"
+    port: 443
+    uuid: "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a"
+    udp: true
+    tls: true
+    servername: "elm220.copperkiln.top"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/elm/e220-nl"
+      headers:
+        Host: "elm220.copperkiln.top"
   - name: "🇫🇮 Finland | [*CIDR] VK"
     type: "vless"
     server: "37.139.40.128"
@@ -73,8 +121,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR] VK #2"
+      - "🇸🇪 Sweden | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇩🇪 [*CIDR] VK #2"
+      - "🇳🇱 The Netherlands | [*CIDR]"
       - "🇫🇮 Finland | [*CIDR] VK"
       - "🇫🇮 Finland | [*CIDR] VK #2"
 rules:
