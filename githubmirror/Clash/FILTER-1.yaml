@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-14 15:15:37 UTC
+# 2026-12-14 15:30:50 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -33,11 +33,27 @@ proxies:
       path: "/api/stone/s52-fi"
       headers:
         Host: "stone52.copperkiln.top"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "185.14.46.159"
+    port: 443
+    uuid: "bc5e57d0-7930-427c-8524-dd56c4bf1372"
+    udp: true
+    tls: true
+    servername: "resurrected.warriorofblacksun.run"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Ww_HS9_n7ob3uESSXtbU23EPM-BOJ5ZYLp-RFB0L0SY"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "xyz"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
