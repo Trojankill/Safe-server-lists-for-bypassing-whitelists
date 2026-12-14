@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-14 11:15:36 UTC
+# 2026-12-14 11:31:09 UTC
 proxies:
   - name: "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇳🇱 Нидерланды"
     type: "vless"
@@ -302,6 +302,21 @@ proxies:
       public-key: "gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI"
       short-id: "23fe9e1e312e4a1e"
     network: "tcp"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "87.228.81.174"
+    port: 80
+    uuid: "06e1172f-2bf8-4cb6-8a4e-7f690c2d2fc7"
+    udp: true
+    tls: true
+    servername: "cdn.juk.su"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "Бесплатный VPN tg:VLESSFORU 🇸🇪"
     type: "vless"
     server: "bug.ladybug.su"
@@ -1163,54 +1178,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "a3bc68a87656"
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "188.130.231.154"
+    port: 443
+    uuid: "26547bc0-17bf-2139-bca9-5152ab27fded"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    servername: "entry12.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+    network: "tcp"
   - name: "🇩🇪 [WL] Сервер 95"
     type: "vless"
     server: "de9.hagrid-connected.com"
@@ -1593,51 +1575,6 @@ proxies:
       public-key: "6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY"
       short-id: "911debda80e7b51b"
     network: "tcp"
-  - name: "LTE/5G Все операторы 🇪🇺 #2"
-    type: "vless"
-    server: "cdn405.whitenetwork.cloud"
-    port: 9443
-    uuid: "34d43061-c814-4de8-a01b-7f59741090d4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "passport.yandex.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Te3ZcFFTilb6_j4hdotSvXaRYBzGuNiRxuBh8n1NezU"
-      short-id: "91d2d3db690f4b59"
-    network: "tcp"
-  - name: "🇩🇪 [BL/AI] Сервер 116"
-    type: "vless"
-    server: "ddnddns.aether-runet.top"
-    port: 443
-    uuid: "34d43061-c814-4de8-a01b-7f59741090d4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "depius.aether-runet.top"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs"
-      short-id: "4fa44664f6a566d3"
-    network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #6"
-    type: "vless"
-    server: "ddnddns.aether-runet.top"
-    port: 443
-    uuid: "34d43061-c814-4de8-a01b-7f59741090d4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "depius.aether-runet.top"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs"
-      short-id: "4fa44664f6a566d3"
-    network: "tcp"
   - name: "🇭🇰 [BL] Сервер 238"
     type: "vless"
     server: "156.226.168.221"
@@ -1729,6 +1666,21 @@ proxies:
       public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
       short-id: "19253fae84102271"
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "200.165.234.74"
+    port: 8451
+    uuid: "3b091901-a07f-408a-9cd8-f7d785b90f77"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "twitch.tv"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "kB6YhYZbonyvtLdx3jwkzyNH9JrYhvCsdj8gcVVDHU4"
+      short-id: "1bf9037908116e5e"
+    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇬🇧"
     type: "vless"
     server: "pl.starsov.pro"
@@ -1789,6 +1741,24 @@ proxies:
       public-key: "3BWvKdhOGM2tYjRGTbKEU4TtQrvig_Ur6Z_wPCEjyCk"
       short-id: "147372bc4990246a"
     network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "95.129.236.171"
+    port: 443
+    uuid: "3eaee83d-126e-488f-be7b-32ee9e222981"
+    udp: true
+    tls: true
+    encryption: "mlkem768x25519plus.native.0rtt.BkS92oNf13N-t2i9ijc4HrbNJQGDwLGqgeK5PVxEzGS8V_dYaZtedewviZtXdxd_zLIAiaap8TmUfbLF4SOMDBBC-dp1oHB_zqYI4yO9FgUG1lSz5aV6zCMMxlxp24epCxIkhhRRN5lZqxbPF8MbNuTGlcCZygYcjYZvNlVCh2KjRlsnPHsJXBYgk8OOwjhtGiuD0kRO0MkVSYY1ZKBwrYAh-UqaE9w3BSsKIam1POQGHOitfsCAihFwDXiTsqWHYmWaEwqg2tlBzNwYgSysYVyEzzi--8cRawBYv6kuVUnDg7gveeG6Z7kMr-rFW-AVfDnACqVx6Dw93QUi_5mtlZirw5QWosSjKZbLLwEetKkySTs9nimukhuv_tRWbcBLnBd2a7MgnaUzkDiFuXQ3ogibfmUwnBcS2reeDPwKomC2rmU8AkhVmylmOpAQxdpM3Ftm6zyZ8KcnJtUweoMV7Xh1OpOt8gB1i5UZvPZn-liAnpTOb0KhAUPOz1gnTbWFCksig4TIwhCMjUCes9gqitwRfEk2mLs0tyVUrBh-yquV-7F3nKYg4juj7mI0wxewhUstmzio-flp97WbveQTKJenSii65NWVUddwHSVwPhckpwQOweFLzrM18yYEbAQ0kgubIsA6v_yaWHUNrih7zGuRCdIfm0Ixh1sOvWa3JsFzT5kdcTo3smN40SoQLhyvJEyi3kp5hwwL0cIUK8ChMLGfJlZ68CoAyktfvszNg4VwBkdvzmFXZ7wnQoXFrWAgdXrDbTRbdjEgSsuH1jEQeoxE5Txd-JwYeDVBcAG1ObOMqTyM81BpSAAWM6gBYQJzA7YIaNa8rjpUZQKo6xsg5NCpCaGNg8MxTvegqboPzJm5VJmEtRKt7padcyxeuTBvGnZ21mZmSkIsNxFbrIOed0gFfqS9_kw1L2pWT4BJANA5TmElr2PCUHU1UPF5rqvEHcGGUNQCA6qCTOkaqEShzcDCt_dQIGhY8mwpjoqkfYcKykNY0tc6nXtal4d0DXELAStO3AEBsqdzHbCL45qTzlZ9M7uo7hRRyOGVB6CvX_q2jJPMs3tAVoyTMGFHirKn3MYVIgHJDURtSuZir_xhY7ZvgTkfZBMULGyJsDGF_qs-BaCLsdFRrETCqkVuIUpvKrxs4puvasKPKpJd6NZ8BrlddJMZKdpChxKmHlVbt0dY6pQ30Fp72gFu8Fo8i2ZQf-SI5WEmddu9TIvErzlbeocleSNloETIv4ycjwlXcynPaeNWL2SIbLXHwmm964dj-leGYrS_sUNFs6xdVGqKgoVu2omicSnIzeWtNvQKz7pMWKxKc6l5FflDbLcVOjGtyRHBPgBO4xOIZzvBUbeNUsCmc2lVRni63AWR88Zp3SR4oEJP5DgqSwVkTKPFb5lps-Q-PYcOeul60Pkk0EpqW4otLsjLK3bKPqER-axskzzK_4OVB6FPxhwjelCgCKtYKpiOeBivUMtilUoxjcBphLAhWeUCxDdG_9gIq0iudIBdQCKePDqhKEwmb7VQqGhSKZ-Xzj1IyrfXxmGbeWnz1irvZ-P7RZmSftw0gB56rcM"
+    servername: "start.console.pc-club.app"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/videos/session/mp4"
+      headers:
+        Host: "start.console.pc-club.app"
   - name: "Бесплатный VPN tg:VLESSFORU 🇬🇷"
     type: "vless"
     server: "95.81.123.150"
@@ -2046,7 +2016,7 @@ proxies:
       public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
       short-id: "26e2b503fada0e3a"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #7"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #6"
     type: "vless"
     server: "161.104.105.155"
     port: 20360
@@ -2150,7 +2120,7 @@ proxies:
       public-key: "xc3sNeKzCnglGYKtYD7pAex0uFFOA4UPjkzYvLUSE1E"
       short-id: "79406f9ed8480559"
     network: "tcp"
-  - name: "LTE/5G Все операторы 🇪🇺 #3"
+  - name: "LTE/5G Все операторы 🇪🇺 #2"
     type: "vless"
     server: "cdn525.whitenetwork.cloud"
     port: 23982
@@ -2197,7 +2167,22 @@ proxies:
       public-key: "93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM"
       short-id: "f9f1d5f7fa9ce307"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #8"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "185.22.235.205"
+    port: 443
+    uuid: "52f3dafc-f594-424a-9b94-d824fec1da15"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ru-ihc.xxxlumaxxx.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "GxEWJafjECUAI--5WjbdNLc8r6jzSTlvdjTqqBxNjyA"
+      short-id: "a25a51a0f5764421"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #7"
     type: "vless"
     server: "ru-ihc.xxxlumaxxx.com"
     port: 443
@@ -2212,6 +2197,21 @@ proxies:
       public-key: "GxEWJafjECUAI--5WjbdNLc8r6jzSTlvdjTqqBxNjyA"
       short-id: "a25a51a0f5764421"
     network: "tcp"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "194.67.99.223"
+    port: 443
+    uuid: "53112c56-93e6-0005-99c8-08ebd4bd3944"
+    udp: true
+    tls: true
+    servername: "5post-gate.x5.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "JrZngZCUjkOrsUgGOLyj0NYH3CQaJRS2_zWUNYI27C8"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇮🇳 [BL] Сервер 247"
     type: "vless"
     server: "194.61.31.126"
@@ -2265,6 +2265,21 @@ proxies:
     servername: "api-v2.adhara.gripe"
     alpn:
       - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "188.130.231.154"
+    port: 443
+    uuid: "552c7a2c-1da3-2139-bf81-dc6f17ff7963"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "entry12.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
@@ -2357,7 +2372,7 @@ proxies:
       public-key: "0kNvgruPzd9u70wqDKOBeSTGkg-xp80cNoQtbkqWm00"
       short-id: "a931c1b4e496caa2"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "46.182.24.234"
     port: 443
@@ -2916,7 +2931,22 @@ proxies:
       public-key: "f47Q5sABFjp150FZz2iy6-fNoD92u9xo5Da0p4xAxis"
       short-id: "716a29cacfca8f11"
     network: "tcp"
-  - name: "LTE/5G Все операторы 🇪🇺 #4"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "194.55.239.10"
+    port: 443
+    uuid: "70531f22-6e45-4f6a-a414-40471c007a9f"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "food.ebaniyautist.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "KSHWuunuwpmoW41Ar977xCV3IKRmW5NyqDfviWWO0XQ"
+      short-id: "2f8f4fa3cb941f6e"
+    network: "tcp"
+  - name: "LTE/5G Все операторы 🇪🇺 #3"
     type: "vless"
     server: "food.ebaniyautist.com"
     port: 443
@@ -3136,7 +3166,7 @@ proxies:
       public-key: "pR8CV43xvSgvzSXPVLCVomjw-yZvNyqU32kietO2pEc"
       short-id: "a6115a2c"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #9"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #8"
     type: "vless"
     server: "48.102.142.231"
     port: 443
@@ -3225,6 +3255,21 @@ proxies:
     reality-opts:
       public-key: "HqaQdD7buKSTfjnVRkurgqFEeP-C8q7HlXk5iMpanyY"
       short-id: "77da2204487a7e19"
+    network: "tcp"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "213.226.112.49"
+    port: 443
+    uuid: "78dadf90-8058-4065-81d7-11841895ffd1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "kaz.appstop.link"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "EJS73UxWw4Kz7o7G55ekNZ7bfRpj3FzJbRIopoH8Vk4"
+      short-id: "8e89d8aa97926e97"
     network: "tcp"
   - name: "LTE/5G Beeline MegafonYota Tele2 🇪🇺"
     type: "vless"
@@ -3479,7 +3524,7 @@ proxies:
       public-key: "2D5iZNQB9JBsikTs63iajJyYANingTRyxaBGADJgLX4"
       short-id: "895df44d08993cc4"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "188.130.139.13"
     port: 8506
@@ -3494,7 +3539,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "188.130.233.23"
     port: 8506
@@ -3525,6 +3570,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: ""
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "213.171.27.230"
+    port: 8443
+    uuid: "8ae18a21-4b46-4036-9f06-5c135f7a15b8"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ccld11.mncdn.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "dow5lpW0pYEICZXTpnoSYZqx_5MbnWi-K8PDxnX9fkc"
+      short-id: "6d9f2e7c4a8b3e1f"
+    network: "tcp"
   - name: "🇭🇰 [BL] Сервер 184"
     type: "vless"
     server: "8.217.1.203"
@@ -3630,6 +3690,21 @@ proxies:
       public-key: "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4"
       short-id: "94acb54627612d43"
     network: "tcp"
+  - name: "🇰🇿 Казахстан | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "168.113.128.68"
+    port: 20107
+    uuid: "9124fbc9-315b-4687-a7de-3d6b91ecbda4"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "giantbarrel.net"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
   - name: "🇳🇱 [WL] Сервер 39"
     type: "vless"
     server: "195.10.205.225"
@@ -3723,22 +3798,7 @@ proxies:
       public-key: "aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg"
       short-id: "c787e06189a11366"
     network: "tcp"
-  - name: "🇪🇪 [BL] Сервер 166"
-    type: "vless"
-    server: "31.58.212.10"
-    port: 443
-    uuid: "95967c4e-f3ed-441c-b593-1b1e70f6154a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "eng.milas.top"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY"
-      short-id: "4fa44664f6a566d3"
-    network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #10"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #9"
     type: "vless"
     server: "177.1.195.212"
     port: 443
@@ -3843,7 +3903,7 @@ proxies:
       public-key: "qSD_MYhqrXQuaMK8JQJ5LwSAg-uFFV8_5e25wxQBgQQ"
       short-id: "e93af8ee383a25ee"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "185.86.145.254"
     port: 2053
@@ -3932,6 +3992,23 @@ proxies:
       public-key: "2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw"
       short-id: "c0129ed0f372d951"
     network: "tcp"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "103.74.93.52"
+    port: 443
+    uuid: "9d0e275e-d1b5-4c71-98e6-b331213504de"
+    udp: true
+    tls: true
+    servername: "stone52.copperkiln.top"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/stone/s52-fi"
+      headers:
+        Host: "stone52.copperkiln.top"
   - name: "AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇩🇪 Германия #2"
     type: "vless"
     server: "46.243.234.143"
@@ -4098,7 +4175,7 @@ proxies:
       public-key: "8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc"
       short-id: "fbcbe39a1765a63d"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #11"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #10"
     type: "vless"
     server: "48.102.143.203"
     port: 2223
@@ -4114,7 +4191,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: ""
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #12"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #11"
     type: "vless"
     server: "48.102.143.203"
     port: 8443
@@ -4266,7 +4343,22 @@ proxies:
       public-key: "ZDHa3Fbl_IxcBtjcWmZtqtsmK1u2vA4en8zDpIkhUA8"
       short-id: "6d021e2120ed3fac"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
+  - name: "🇰🇿 Казахстан | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "168.113.128.68"
+    port: 20107
+    uuid: "aa0688fd-9feb-461a-a83a-6c22b7972bfe"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "giantbarrel.net"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #6"
     type: "vless"
     server: "188.130.233.135"
     port: 8505
@@ -4295,6 +4387,21 @@ proxies:
     reality-opts:
       public-key: "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co"
       short-id: "e60808a5876b245d"
+    network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
+    type: "vless"
+    server: "168.113.142.110"
+    port: 444
+    uuid: "ab8a0c76-23f7-4646-bacd-c61d04cb156a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "dl.google.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "v3oV6FxtFNHu4fWj4hryoTKPZyKzGNXHH-a8TcMZy0U"
+      short-id: "39bf714997818b09"
     network: "tcp"
   - name: "🇨🇿 [BL] Сервер 206"
     type: "vless"
@@ -4341,6 +4448,20 @@ proxies:
     reality-opts:
       public-key: "iZPmBDX_P5DPt8uP89bWfAS7TQ9mtwjIzMm45msvVGQ"
       short-id: "22a90cb8"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+    type: "vless"
+    server: "46.8.210.84"
+    port: 443
+    uuid: "add18e89-0cbf-4c09-9518-d84ae0a95b17"
+    udp: true
+    tls: true
+    servername: "46.8.210.84"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Wj0BBHlvjdPz9dcY981y6DH9W5cH2KIxE0JhjpdV1w0"
+      short-id: "f37ca2"
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇰🇿 #6"
     type: "vless"
@@ -4680,7 +4801,7 @@ proxies:
       public-key: "mLApF78WJzjM4mijtlx4NPIbSA9Hizk66AVeck51wxY"
       short-id: "fe2f8495c476efd4"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #13"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #12"
     type: "vless"
     server: "edge07.tunnely.space"
     port: 443
@@ -4922,7 +5043,7 @@ proxies:
       public-key: "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI"
       short-id: "3cbc3d737fb9c4af"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #14"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #13"
     type: "vless"
     server: "pqtr-de1.happy-cozy.com"
     port: 443
@@ -5058,7 +5179,7 @@ proxies:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
     network: "tcp"
-  - name: "LTE/5G Все операторы 🇪🇺 #5"
+  - name: "LTE/5G Все операторы 🇪🇺 #4"
     type: "vless"
     server: "188.225.33.169"
     port: 443
@@ -5446,6 +5567,23 @@ proxies:
       public-key: "yCKV2xr725jI0sFhm4KbttKl8b9UZrnQTXxZLN2S4BM"
       short-id: "a09b940d"
     network: "tcp"
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "87.242.95.226"
+    port: 443
+    uuid: "df981bee-dec2-4f77-833e-c737343e826f"
+    udp: true
+    tls: true
+    servername: "kedrovyi-bereg.online"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/cart/sync/IvDzdZGhhPr-"
+      headers:
+        Host: "kedrovyi-bereg.online"
   - name: "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇩🇪 Германия #3"
     type: "vless"
     server: "188.120.234.103"
@@ -5476,7 +5614,7 @@ proxies:
       public-key: "6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY"
       short-id: "911debda80e7b51b"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #15"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #14"
     type: "vless"
     server: "155.212.215.147"
     port: 9443
@@ -5507,7 +5645,24 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "7b9452553f64"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+    type: "vless"
+    server: "37.139.40.128"
+    port: 443
+    uuid: "e598c27d-3a29-4e29-83bb-58f0feb7a0c1"
+    udp: true
+    tls: true
+    servername: "notes128.gazette.help"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/notes/v128-de"
+      headers:
+        Host: "notes128.gazette.help"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
     type: "vless"
     server: "185.86.147.158"
     port: 443
@@ -5660,7 +5815,7 @@ proxies:
     client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
     type: "vless"
     server: "168.113.187.116"
     port: 443
@@ -5793,6 +5948,21 @@ proxies:
       public-key: "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU"
       short-id: "a63367d06006b716"
     network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+    type: "vless"
+    server: "188.130.231.152"
+    port: 443
+    uuid: "f16de712-d76d-2135-9413-bd6e2a885873"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "entry14.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
   - name: "AetrisVPN White list ┃ ✅ SNI: amd.com ┃ 🇪🇪 Эстония"
     type: "vless"
     server: "38.180.216.110"
@@ -5855,6 +6025,20 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "s6c67504ac5acd8919e0c"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #7"
+    type: "vless"
+    server: "79.174.92.188"
+    port: 555
+    uuid: "f4808691-f4f7-43ca-9282-76efcb2cb610"
+    udp: true
+    tls: true
+    servername: "1.4.8.8"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
+      short-id: "db04ce8bdb8900f1"
+    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇪🇪 #2"
     type: "vless"
     server: "144.31.170.156"
@@ -5994,6 +6178,21 @@ proxies:
       public-key: "aqOyJK9i1QCRGWP-VMzV61Re2Exxo7ebBnz-gO7IAlY"
       short-id: "4d268573faa79534"
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
+    type: "vless"
+    server: "91.224.86.230"
+    port: 443
+    uuid: "fcfb01ef-67f4-463d-8269-b5aff28c5d73"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "brru.catneuro.su"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI"
+      short-id: "23fe9e1e312e4a1e"
+    network: "tcp"
   - name: "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇬🇧 Великобритания #3"
     type: "vless"
     server: "217.13.104.112"
@@ -6035,6 +6234,20 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "7519c7aaf7b2"
+  - name: "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
+    type: "trojan"
+    server: "45.11.27.197"
+    port: 443
+    password: "_qzhvLtyKQg-KgYUa4PMdAGByqnQcaEz"
+    udp: true
+    sni: "film.sream-video.shop"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "trgrpc"
   - name: "🇹🇲 [TR] Туркмения #4803 | РосТуннель t.me/rjsxrd"
     type: "trojan"
     server: "t29.emnode.top"
@@ -6670,7 +6883,7 @@ proxies:
     udp: true
     sni: "dc1.evilnet.lat"
     skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #16"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #15"
     type: "hysteria2"
     server: "dc1.evilnet.lat"
     port: 443
@@ -6763,6 +6976,7 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇩🇪 Германия #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "Бесплатный VPN tg:VLESSFORU 🇺🇦"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "Бесплатный VPN tg:VLESSFORU 🇸🇪"
       - "🇸🇪 Sweden | [*CIDR]"
       - "🇺🇸 [BL] Сервер 212"
@@ -6820,9 +7034,7 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇩🇪 Германия"
       - "🇮🇱 以色列 | ISR t.me/rjsxrd"
       - "🇵🇱 [BL] Сервер 164"
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇩🇪 [WL] Сервер 95"
       - "🇵🇱 [BL] Сервер 228"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
@@ -6849,19 +7061,18 @@ proxy-groups:
       - "🇳🇱 [BL] Сервер 236"
       - "🇳🇱 [BL] Сервер 237"
       - "🇸🇪 [WL/AI] Сервер 48"
-      - "LTE/5G Все операторы 🇪🇺 #2"
-      - "🇩🇪 [BL/AI] Сервер 116"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #6"
       - "🇭🇰 [BL] Сервер 238"
       - "🇭🇰 [BL] Сервер 239"
       - "🇵🇱 [BL] Сервер 240"
       - "AetrisVPN White list ┃ ✅ SNI: www.vk.com ┃ 🇩🇪 Германия"
       - "Бесплатный VPN tg:VLESSFORU 🇫🇮 t.me/rjsxrd #2"
       - "🇨🇭 Switzerland — #16"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "Бесплатный VPN tg:VLESSFORU 🇬🇧"
       - "🇦🇺 [BL] Сервер 242"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇷🇺 Россия"
       - "🇯🇵 [BL] Сервер 161"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "Бесплатный VPN tg:VLESSFORU 🇬🇷"
       - "AetrisVPN White list ┃ ✅ SNI: travel.yandex.ru ┃ 🇷🇺 Россия"
       - "AetrisVPN White list ┃ ✅ SNI: travel.yandex.ru ┃ 🇷🇺 Россия #2"
@@ -6879,28 +7090,31 @@ proxy-groups:
       - "🇳🇱 The Netherlands — #35"
       - "🇳🇱 The Netherlands — #34"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #7"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #6"
       - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇩🇪 Германия #2"
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇬🇧 Великобритания"
       - "AetrisVPN White list ┃ ✅ SNI: sso.passport.yandex.ru ┃ 🇬🇧 Великобритания"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🌐 [WL] Сервер 49"
-      - "LTE/5G Все операторы 🇪🇺 #3"
+      - "LTE/5G Все операторы 🇪🇺 #2"
       - "🇷🇺 @LexaVercelbot C-1 №31"
       - "Бесплатный VPN tg:VLESSFORU 🇰🇿 #2"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #8"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #7"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇮🇳 [BL] Сервер 247"
       - "🇨🇦 [BL] Сервер 180"
       - "🇳🇱_荷兰 (33) t.me/rjsxrd"
       - "🇳🇱 [BL] Сервер 56"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "LTE/5G Все операторы 🇪🇺 t.me/rjsxrd"
       - "AetrisVPN White list ┃ ✅ SNI: www.mobile.yandex.ru ┃ 🇷🇺 Россия"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇬🇧 Великобритания #2"
       - "🇺🇸 [BL] Сервер 261"
       - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #2"
       - "LTE/5G MTS Beeline Tele2 🇪🇺"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 t.me/rjsxrd #2"
       - "🇵🇱 [BL] Сервер 196"
       - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #3"
@@ -6938,7 +7152,8 @@ proxy-groups:
       - "🇮🇳 [BL] Сервер 260"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #3"
       - "Бесплатный VPN tg:VLESSFORU 🇬🇧 #3"
-      - "LTE/5G Все операторы 🇪🇺 #4"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "LTE/5G Все операторы 🇪🇺 #3"
       - "🇯🇵 [BL] Сервер 264"
       - "🇷🇺_俄罗斯 (13) t.me/rjsxrd"
       - "🇲🇩 [VL] Молдова #72 | РосТуннель t.me/rjsxrd"
@@ -6953,12 +7168,13 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: passport.yandex.ru ┃ 🇩🇪 Германия"
       - "🇷🇺 @LexaVercelbot C-1 №24"
       - "AetrisVPN White list ┃ ✅ SNI: iosapps.itunes.apple.com ┃ 🇯🇵 Япония"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #9"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #8"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #4"
       - "🇺🇸 [BL] Сервер 281"
       - "🇺🇸 [BL] Сервер 93"
       - "🇹🇼 [BL] Сервер 144"
       - "🇫🇷 [BL] Сервер 256"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
       - "LTE/5G Beeline MegafonYota Tele2 🇪🇺"
       - "🇬🇧 [BL] Сервер 315"
       - "unknown | static.yandex.net | RAW | [#LSO - #LinSpisokObhod]"
@@ -6976,9 +7192,10 @@ proxy-groups:
       - "🇰🇿 Kazakhstan | TG: @HardVpn_robot t.me/rjsxrd #2"
       - "🇭🇰_香港 (3) t.me/rjsxrd"
       - "🌐 @LexaVercelbot C-1 №18"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
       - "AetrisVPN White list ┃ ✅ SNI: www.vk.com ┃ 🇩🇪 Германия #2"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
       - "🇭🇰 [BL] Сервер 184"
       - "Бесплатный VPN tg:VLESSFORU 🇰🇿 #3"
       - "🇩🇪 Germany [*CIDR]"
@@ -6986,26 +7203,27 @@ proxy-groups:
       - "Finland | 7k2mx9qvwp.mail.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 t.me/rjsxrd #4"
       - "🇬🇷 Greece — #26"
+      - "🇰🇿 Казахстан | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 [WL] Сервер 39"
       - "Бесплатный VPN tg:VLESSFORU 🇫🇮 t.me/rjsxrd #3"
       - "Бесплатный VPN tg:VLESSFORU 🇫🇮 t.me/rjsxrd #4"
       - "🇳🇱 [BL] Сервер 94"
       - "🇺🇸 [BL] Сервер 257"
       - "🇺🇸 [BL] Сервер 157"
-      - "🇪🇪 [BL] Сервер 166"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #10"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #9"
       - "🇺🇸 United States — #64"
       - "🌐 [BL] Сервер 16"
       - "🇫🇮 [BL] Сервер 267"
       - "🇰🇿 [BL] Сервер 322"
       - "🇷🇺 @LexaVercelbot C-1 №2"
       - "🇵🇱 Poland — #50"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
       - "🇸🇬 [BL] Сервер 106"
       - "unknown | partners.gosuslugi.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇷🇺 AetrisVPN t.me/rjsxrd"
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇩🇪 Германия"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
       - "AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇩🇪 Германия #2"
       - "🇷🇺 @LexaVercelbot C-1 №25"
       - "Бесплатный VPN tg:VLESSFORU 🇰🇿 #4"
@@ -7017,8 +7235,8 @@ proxy-groups:
       - "🇺🇸 [BL] Сервер 252"
       - "AetrisVPN White list ┃ ✅ SNI: ligastavok.ru ┃ 🇵🇱 Польша"
       - "🌀 CYBERPORTAL | White Keys #669 t.me/rjsxrd"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #10"
       - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #11"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #12"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия #4"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #6"
       - "🇪🇪 [BL/AI] Сервер 282"
@@ -7028,11 +7246,14 @@ proxy-groups:
       - "🇷🇺 @LexaVercelbot C-1 №15"
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandexcloud.net ┃ 🇬🇧 Великобритания"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия #6"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
+      - "🇰🇿 Казахстан | 🔗 Каскад [#РКП] #3"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #6"
       - "🇯🇵 [BL] Сервер 159"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇨🇿 [BL] Сервер 206"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇧🇾 Беларусь"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 t.me/rjsxrd #5"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "Бесплатный VPN tg:VLESSFORU 🇰🇿 #6"
       - "Бесплатный VPN tg:VLESSFORU 🇰🇿 #7"
       - "🇫🇮 [BL] Сервер 258"
@@ -7056,7 +7277,7 @@ proxy-groups:
       - "Бесплатный VPN tg:VLESSFORU 🇩🇪 t.me/rjsxrd #4"
       - "Бесплатный VPN tg:VLESSFORU 🇦🇪 t.me/rjsxrd"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия #7"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #13"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #12"
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇺🇸 США #2"
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇺🇸 США #3"
       - "AetrisVPN White list ┃ ✅ SNI: passport.yandex.ru ┃ 🇩🇪 Германия #4"
@@ -7072,7 +7293,7 @@ proxy-groups:
       - "🌐 [BL] Сервер 9"
       - "🌐 [BL] Сервер 28"
       - "🌐 [BL] Сервер 25"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #14"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #13"
       - "AetrisVPN White list ┃ ✅ SNI: www.vk.com ┃ 🇩🇪 Германия #3"
       - "🇯🇵 [BL] Сервер 142"
       - "tg:VLESSFORU 🇫🇮 ⚡"
@@ -7081,7 +7302,7 @@ proxy-groups:
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] #2"
       - "🇺🇸 [BL] Сервер 325"
       - "🇨🇦 Canada — #12"
-      - "LTE/5G Все операторы 🇪🇺 #5"
+      - "LTE/5G Все операторы 🇪🇺 #4"
       - "AetrisVPN White list ┃ ✅ SNI: passport.yandex.ru ┃ 🇩🇪 Германия #6"
       - "🇺🇸 [BL] Сервер 202"
       - "🇳🇱 [BL] Сервер 23"
@@ -7107,11 +7328,13 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия #9"
       - "🇮🇹 Italy — #29"
       - "🇩🇪 [WL] Сервер 69"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇩🇪 Германия #3"
       - "Бесплатный VPN tg:VLESSFORU 🇩🇪 t.me/rjsxrd #5"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #15"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #14"
       - "🇩🇪 [BL] Сервер 152"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
       - "🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd"
       - "🇸🇬 [BL] Сервер 273"
       - "🇸🇪 [WL] Сервер 51"
@@ -7121,7 +7344,7 @@ proxy-groups:
       - "🇩🇪 [BL] Сервер 22"
       - "🇷🇺 Russia (сервер) | 🇩🇪 Germany (выход 179.253.100.37) | @RaViraNet t.me/rjsxrd"
       - "🇷🇺 Russia (сервер) | 🇩🇪 Germany (выход 179.253.100.37) | @RaViraNet t.me/rjsxrd #2"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #6"
       - "The Netherlands | eh.vk.com | TCP | [#LSO - #LinSpisokObhod]"
       - "Russia | smartcaptcha.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod] #2"
       - "AetrisVPN White list ┃ ✅ SNI: apple.com ┃ 🇷🇺 Россия"
@@ -7130,10 +7353,12 @@ proxy-groups:
       - "美国_1214032791 t.me/rjsxrd"
       - "Бесплатный VPN tg:VLESSFORU 🇺🇸 #3"
       - "🇯🇵 [BL] Сервер 274"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
       - "AetrisVPN White list ┃ ✅ SNI: amd.com ┃ 🇪🇪 Эстония"
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇩🇪 Германия #5"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇸🇪 Швеция"
       - "[KrolekVPNReborn] Switzerland 🇨🇭"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #7"
       - "Бесплатный VPN tg:VLESSFORU 🇪🇪 #2"
       - "Бесплатный VPN tg:VLESSFORU 🇦🇹 t.me/rjsxrd"
       - "🌐 @LexaVercelbot C-1 №27"
@@ -7143,9 +7368,11 @@ proxy-groups:
       - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #7"
       - "Бесплатный VPN tg:VLESSFORU 🇲🇩"
       - "Бесплатный VPN tg:VLESSFORU 🇵🇱 t.me/rjsxrd #2"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #7"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇬🇧 Великобритания #3"
       - "Бесплатный VPN tg:VLESSFORU 🇺🇸 #4"
       - "Бесплатный VPN tg:VLESSFORU 🇫🇮 #2"
+      - "🇦🇹 Австрия | 🔗 Каскад [#РКП]"
       - "🇹🇲 [TR] Туркмения #4803 | РосТуннель t.me/rjsxrd"
       - "Бесплатный VPN tg:VLESSFORU 🇺🇸 #5"
       - "🇩🇪 [BL] Сервер 349"
@@ -7201,7 +7428,7 @@ proxy-groups:
       - "🇹🇷 [BL] Сервер 326"
       - "🇩🇪 [BL] Сервер 76"
       - "🇩🇪 [BL] Сервер 78"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #16"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #15"
       - "阿联酋_121403004 t.me/rjsxrd"
       - "🇳🇱 [BL] Сервер 297"
       - "🇺🇸 [BL] Сервер 328"
