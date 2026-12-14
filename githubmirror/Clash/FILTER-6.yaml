@@ -1,22 +1,36 @@
 # clash/mihomo subscription
-# 2026-12-13 23:45:34 UTC
+# 2026-12-14 00:01:00 UTC
 proxies:
-  - name: "🇳🇴 Norway | [*CIDR]"
+  - name: "🇵🇱 Poland | 🌐 | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "31.128.43.11"
+    port: 10443
+    uuid: "0be059ca-a61f-47d6-9164-8093cea4cc81"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    servername: "pl1.atlasleaf.net"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+      grpc-service-name: "grpc-pl"
+  - name: "🇩🇪 Germany | [*CIDR]"
+    type: "vless"
+    server: "31.128.43.11"
+    port: 11443
+    uuid: "0be059ca-a61f-47d6-9164-8093cea4cc81"
+    udp: true
+    tls: true
+    servername: "de.atlasleaf.net"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-de"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -25,6 +39,22 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
@@ -33,7 +63,22 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States | [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+    type: "vless"
+    server: "80.85.155.172"
+    port: 41449
+    uuid: "3f65c8c2-43e1-4552-89f1-912fa683ad41"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.booking.com"
+    client-fingerprint: "ios"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I"
+      short-id: "e5f60718293a4b5c"
+    network: "tcp"
+  - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "web.belka.tv"
     port: 20360
@@ -42,11 +87,25 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "web.belka.tv"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
       short-id: "26e2b503fada0e3a"
+    network: "tcp"
+  - name: "🇷🇺 Russia | [*CIDR]"
+    type: "vless"
+    server: "80.66.79.158"
+    port: 443
+    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
+    udp: true
+    tls: true
+    servername: "90ac46t.msk1.safetunn.shop"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
+      short-id: "ec25ece1e3a2ca63"
     network: "tcp"
   - name: "🇺🇸 United States [*CIDR] VK"
     type: "vless"
@@ -58,7 +117,7 @@ proxies:
     servername: "cedar74.tidecanvas.top"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -82,53 +141,21 @@ proxies:
       path: "/api/wash/v74-de"
       headers:
         Host: "cedar74.tidecanvas.top"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR] VK"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
     type: "vless"
-    server: "185.86.145.62"
-    port: 12928
-    uuid: "af75cfac-8647-4a12-9e9b-65ac1ed5e79d"
+    server: "46.8.210.80"
+    port: 443
+    uuid: "eba884db-243e-430e-b10f-4adb9dd632a5"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "api.vk.ru"
+    servername: "con-new.shop"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "SpaQwVwYrqARyO6gaKmO7KO84nlL0xOrpTHvoft8dks"
-      short-id: "57523ef4b505485f"
+      public-key: "oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ"
+      short-id: "52996439b5474f30"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
-    type: "vless"
-    server: "87.228.32.87"
-    port: 443
-    uuid: "c727715d-263a-0001-a832-9d1b1d9706e9"
-    udp: true
-    tls: true
-    servername: "net.ivoryglen.org"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "media.v2.PushViIogc8"
-  - name: "🇳🇱 The Netherlands | [*CIDR] #2"
-    type: "vless"
-    server: "net.ivoryglen.org"
-    port: 443
-    uuid: "c727715d-263a-0001-a832-9d1b1d9706e9"
-    udp: true
-    tls: true
-    servername: "net.ivoryglen.org"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "media.v2.PushViIogc8"
   - name: "🇫🇮 Finland | 🌐 [*CIDR] VK"
     type: "vless"
     server: "37.139.40.128"
@@ -163,19 +190,56 @@ proxies:
       path: "/api/notes/v128-fi"
       headers:
         Host: "notes128.gazette.help"
+  - name: "🇵🇱 Poland | 🌐 [*CIDR]"
+    type: "trojan"
+    server: "80.66.65.203"
+    port: 8443
+    password: "k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA"
+    udp: true
+    sni: "achieve.shubnechkin.online"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+  - name: "🇵🇱 Poland | 🌐 | [*CIDR] #2"
+    type: "trojan"
+    server: "achieve.shubnechkin.online"
+    port: 8443
+    password: "k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA"
+    udp: true
+    sni: "achieve.shubnechkin.online"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.169"
+    port: 54183
+    password: "16298f9a-3903-47d6-a20f-f7b8fe5da295"
+    udp: true
+    sni: "api.siltmeadow.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway | [*CIDR]"
+      - "🇵🇱 Poland | 🌐 | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
+      - "🇷🇺 Russia | [*CIDR]"
       - "🇺🇸 United States [*CIDR] VK"
       - "🇺🇸 United States [*CIDR] VK #2"
-      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR] VK"
-      - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR] #2"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
       - "🇫🇮 Finland | 🌐 [*CIDR] VK"
       - "🇫🇮 Finland | 🌐 [*CIDR] VK #2"
+      - "🇵🇱 Poland | 🌐 [*CIDR]"
+      - "🇵🇱 Poland | 🌐 | [*CIDR] #2"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
