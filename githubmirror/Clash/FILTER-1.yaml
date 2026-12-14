@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-14 12:45:33 UTC
+# 2026-12-14 13:00:58 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -19,6 +19,21 @@ proxies:
       grpc-service-name: ""
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
+    server: "200.169.185.20"
+    port: 443
+    uuid: "34d43061-c814-4de8-a01b-7f59741090d4"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "depius.aether-runet.top"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs"
+      short-id: "4fa44664f6a566d3"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
     server: "155.212.132.73"
     port: 443
     uuid: "4022d533-2fc6-44a6-ba05-6c2007da21cb"
@@ -31,11 +46,63 @@ proxies:
     reality-opts:
       public-key: "5cwdF0FjiU3hbo3AgDP4dxC5-hU3INkIUEYoRr-QGD0"
     network: "tcp"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "89.208.197.185"
+    port: 443
+    uuid: "950fd4e4-b7ca-490a-83e6-60d136b5d816"
+    udp: true
+    tls: true
+    servername: "maple185.aldercraft.top"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/maple/m185-fi"
+      headers:
+        Host: "maple185.aldercraft.top"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "103.74.93.52"
+    port: 443
+    uuid: "9d0e275e-d1b5-4c71-98e6-b331213504de"
+    udp: true
+    tls: true
+    servername: "stone52.copperkiln.top"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/stone/s52-fi"
+      headers:
+        Host: "stone52.copperkiln.top"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "79.174.92.188"
+    port: 555
+    uuid: "f4808691-f4f7-43ca-9282-76efcb2cb610"
+    udp: true
+    tls: true
+    servername: "1.4.8.8"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
+      short-id: "db04ce8bdb8900f1"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
