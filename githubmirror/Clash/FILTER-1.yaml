@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-14 14:01:03 UTC
+# 2026-12-14 14:15:38 UTC
 proxies:
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "94.228.123.178"
+    port: 8443
+    uuid: "080f787d-e0d4-4a03-9335-c6a69a5dba4c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "kaskad-piter.pravdazanamo.lol"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "LqKtRFJyDZzkcgTXE7c3rC0dsM1vxMQFKBvjHipl9WM"
+      short-id: "03b9057b4682b84c"
+    network: "tcp"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "78.159.245.160"
@@ -32,6 +47,21 @@ proxies:
       public-key: "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs"
       short-id: "4fa44664f6a566d3"
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "153.76.160.159"
+    port: 2106
+    uuid: "388b85a4-520b-44e3-b456-2c1b8b36fe8f"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "nlv4.foxxxylife.world"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "7Sgrk_e_xr6JlzrCEMob_HCJegdW4npLYlUyQlFITiQ"
+      short-id: "71413020c75c1a45"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "155.212.132.73"
@@ -46,7 +76,7 @@ proxies:
     reality-opts:
       public-key: "5cwdF0FjiU3hbo3AgDP4dxC5-hU3INkIUEYoRr-QGD0"
     network: "tcp"
-  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "89.208.197.185"
     port: 443
@@ -63,7 +93,7 @@ proxies:
       path: "/api/maple/m185-fi"
       headers:
         Host: "maple185.aldercraft.top"
-  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "103.74.93.52"
     port: 443
@@ -98,11 +128,13 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
-      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
