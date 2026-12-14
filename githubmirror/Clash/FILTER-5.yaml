@@ -1,21 +1,22 @@
 # clash/mihomo subscription
-# 2026-12-14 05:00:58 UTC
+# 2026-12-14 05:15:34 UTC
 proxies:
-  - name: "France | fr3.umarketvpn.pro | TCP | [#LSO - #LinSpisokObhod]"
+  - name: "Russia | portal.rerowros.ru | WebSocket | [#LSO - #LinSpisokObhod]"
     type: "vless"
-    server: "82.24.142.18"
+    server: "185.86.147.158"
     port: 443
-    uuid: "0debbafb-d40b-43ec-81e8-1d2566d714c1"
+    uuid: "00da270a-c35a-4102-afbc-2788ef40003a"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fr3.umarketvpn.pro"
-    client-fingerprint: "firefox"
+    servername: "portal.rerowros.ru"
+    alpn:
+      - "http/1.1"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "vsih_MV2EqBkRu_bb0Fvdrdp_1jXGbIbDUqSZeikeC4"
-      short-id: "fee3f9515dab6de9"
-    network: "tcp"
+    network: "ws"
+    ws-opts:
+      path: "/rgws?x=varris1"
+      headers:
+        Host: "portal.rerowros.ru"
   - name: "The Netherlands | vk.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "85.10.147.85"
@@ -76,34 +77,33 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: ""
-  - name: "Russia | 1.4.8.8 | TCP | [#LSO - #LinSpisokObhod]"
+  - name: "Russia | smartcaptcha.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
-    server: "79.174.92.188"
-    port: 555
-    uuid: "688af678-b53f-4759-ac5f-d97b2371527d"
-    udp: true
-    tls: true
-    servername: "1.4.8.8"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
-      short-id: "db04ce8bdb8900f1"
-    network: "tcp"
-  - name: "Germany | s6xnqbaju7.mail.ru | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "212.87.190.1"
-    port: 443
-    uuid: "6dfa261e-6527-47f1-b6c9-8db65d316a5d"
+    server: "46.254.19.228"
+    port: 3443
+    uuid: "5f54914c-eb1b-4961-9e09-52a08799c514"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "s6xnqbaju7.mail.ru"
+    servername: "smartcaptcha.yandexcloud.net"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc"
-      short-id: "773766fc725cf7f2"
+      public-key: "4oiWlOWUv0QCnwydqyOA7sBvR6JWFe7-f8YOFN2kXCQ"
+    network: "tcp"
+  - name: "unknown | static.yandex.net | RAW | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "de2.x8lab.org"
+    port: 443
+    uuid: "7c234cd9-29a8-494b-b36a-3fed4d4f2c92"
+    udp: true
+    tls: true
+    servername: "static.yandex.net"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ"
+      short-id: "c44bcdb731f12c41"
     network: "tcp"
   - name: "Russia | cocoon-ai.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -120,20 +120,35 @@ proxies:
       public-key: "ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc"
       short-id: "7a7d1701b0c6b8f5"
     network: "tcp"
-  - name: "Russia | cdn231.lowriderclub.fans | RAW | [#LSO - #LinSpisokObhod]"
+  - name: "Finland | 7k2mx9qvwp.mail.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
-    server: "185.229.9.25"
-    port: 49071
+    server: "178.214.125.6"
+    port: 443
+    uuid: "8e0f350a-d57a-4f59-945a-1ca52efda968"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "7k2mx9qvwp.mail.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY"
+      short-id: "6172ba9cffe9c22f"
+    network: "tcp"
+  - name: "Russia | m.vk.com | RAW | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "185.86.145.254"
+    port: 2053
     uuid: "99797d71-e1f6-485b-ac08-0abbb5b0c3dc"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "cdn231.lowriderclub.fans"
+    servername: "m.vk.com"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg"
-      short-id: "c95f"
+      public-key: "qSD_MYhqrXQuaMK8JQJ5LwSAg-uFFV8_5e25wxQBgQQ"
+      short-id: "e93af8ee383a25ee"
     network: "tcp"
   - name: "unknown | partners.gosuslugi.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -148,20 +163,6 @@ proxies:
     skip-cert-verify: false
     reality-opts:
       public-key: "8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs"
-    network: "tcp"
-  - name: "Kazakhstan | google.com | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "185.224.210.89"
-    port: 443
-    uuid: "9f8eb995-e392-41e8-94c4-ba8d84c96030"
-    udp: true
-    tls: true
-    servername: "google.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg"
-      short-id: "31"
     network: "tcp"
   - name: "France | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -209,20 +210,6 @@ proxies:
     reality-opts:
       public-key: "Jh-iLI-XNyBSy-12gPcO8jPkFpv4GTOiBGYpti5UPhw"
     network: "tcp"
-  - name: "Latvia | m.vk.com | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "45.38.143.210"
-    port: 30584
-    uuid: "cebc5f19-18d9-48e6-9029-fb4b04caf393"
-    udp: true
-    tls: true
-    servername: "m.vk.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y"
-      short-id: "67ece882d65d0f1a"
-    network: "tcp"
   - name: "Russia | volga-snabservice.ru | WebSocket | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "185.86.147.158"
@@ -240,6 +227,49 @@ proxies:
       path: "/ws?x=k2"
       headers:
         Host: "volga-snabservice.ru"
+  - name: "The Netherlands | eh.vk.com | TCP | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "177.202.92.27"
+    port: 443
+    uuid: "ed34be10-65c9-4933-9e05-213b2b5fc96c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "eh.vk.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "sv24D5Rh73kDK0F0fQxaSYvvPysoMRt8G-Vm5MjQoHU"
+    network: "tcp"
+  - name: "Russia | smartcaptcha.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod] #2"
+    type: "vless"
+    server: "46.254.19.39"
+    port: 443
+    uuid: "ed34be10-65c9-4933-9e05-213b2b5fc96c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "smartcaptcha.yandexcloud.net"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "maEcFG2CQupwOGLZQfCreUqukBqbcvog67-zVx9exB0"
+    network: "tcp"
+  - name: "unknown | eh.vk.com | TCP | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "wifi-se.pinkworld.online"
+    port: 443
+    uuid: "f293c0fd-08eb-ea60-97f2-3d6f09d6dea7"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "eh.vk.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "8MsnbzzhOSrPRzuOZ93WoH9dpTMaMu0g5MC99eaGLTA"
+      short-id: "f9577fd72143e7db"
+    network: "tcp"
   - name: "Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]"
     type: "trojan"
     server: "trojan.about.lso"
@@ -248,29 +278,7 @@ proxies:
     udp: true
     sni: "trojan.lso"
     skip-cert-verify: false
-  - name: "🇩🇪 [WL] Сервер 51"
-    type: "vmess"
-    server: "185.177.229.95"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "France | fr3.umarketvpn.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod]"
-    type: "hysteria2"
-    server: "82.24.142.18"
-    port: 443
-    password: "0debbafb-d40b-43ec-81e8-1d2566d714c1"
-    udp: true
-    sni: "fr3.umarketvpn.pro"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "Подписка #LSO© Hy2: 1 [#LSO - #LinSpisokObhod]"
+  - name: "Подписка #LSO© Hy2: 0 [#LSO - #LinSpisokObhod]"
     type: "hysteria2"
     server: "hy2.about.lso"
     port: 443
@@ -285,25 +293,25 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "France | fr3.umarketvpn.pro | TCP | [#LSO - #LinSpisokObhod]"
+      - "Russia | portal.rerowros.ru | WebSocket | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | vk.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "United States | www.apple.com | RAW | [#LSO - #LinSpisokObhod]"
       - "Germany | 8d3887t.nl25.h1clayd.shop | TCP | [#LSO - #LinSpisokObhod]"
       - "Switzerland | ch3.skskks.top | GRPC | [#LSO - #LinSpisokObhod]"
-      - "Russia | 1.4.8.8 | TCP | [#LSO - #LinSpisokObhod]"
-      - "Germany | s6xnqbaju7.mail.ru | TCP | [#LSO - #LinSpisokObhod]"
+      - "Russia | smartcaptcha.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]"
+      - "unknown | static.yandex.net | RAW | [#LSO - #LinSpisokObhod]"
       - "Russia | cocoon-ai.ru | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | cdn231.lowriderclub.fans | RAW | [#LSO - #LinSpisokObhod]"
+      - "Finland | 7k2mx9qvwp.mail.ru | TCP | [#LSO - #LinSpisokObhod]"
+      - "Russia | m.vk.com | RAW | [#LSO - #LinSpisokObhod]"
       - "unknown | partners.gosuslugi.ru | TCP | [#LSO - #LinSpisokObhod]"
-      - "Kazakhstan | google.com | TCP | [#LSO - #LinSpisokObhod]"
       - "France | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Finland | max.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Russia | ya.ru | TCP | [#LSO - #LinSpisokObhod]"
-      - "Latvia | m.vk.com | TCP | [#LSO - #LinSpisokObhod]"
       - "Russia | volga-snabservice.ru | WebSocket | [#LSO - #LinSpisokObhod]"
+      - "The Netherlands | eh.vk.com | TCP | [#LSO - #LinSpisokObhod]"
+      - "Russia | smartcaptcha.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod] #2"
+      - "unknown | eh.vk.com | TCP | [#LSO - #LinSpisokObhod]"
       - "Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]"
-      - "🇩🇪 [WL] Сервер 51"
-      - "France | fr3.umarketvpn.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod]"
-      - "Подписка #LSO© Hy2: 1 [#LSO - #LinSpisokObhod]"
+      - "Подписка #LSO© Hy2: 0 [#LSO - #LinSpisokObhod]"
 rules:
   - MATCH,PROXY

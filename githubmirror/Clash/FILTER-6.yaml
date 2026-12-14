@@ -1,38 +1,37 @@
 # clash/mihomo subscription
-# 2026-12-14 05:00:58 UTC
+# 2026-12-14 05:15:34 UTC
 proxies:
-  - name: "🇩🇪 Germany | [*CIDR]"
+  - name: "🇯🇵 Japan | [*CIDR]"
     type: "vless"
-    server: "72.56.242.59"
-    port: 443
-    uuid: "17a2c66f-ec3b-4fc6-bd14-4bbfc20072b1"
+    server: "188.120.225.85"
+    port: 41448
+    uuid: "3f65c8c2-43e1-4552-89f1-912fa683ad41"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "chrysoprase.lumenhop.com"
-    client-fingerprint: "android"
+    servername: "www.booking.com"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "KXUWKDtpcwCk-4VLw7ufzjniBoHXzWRG1u6w2DFtEww"
-      short-id: "8b724b0673be0e69"
+      public-key: "EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I"
+      short-id: "09f696119a54ea3c"
     network: "tcp"
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇺🇸 United States | [*CIDR] VK"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "161.104.105.155"
+    port: 20360
+    uuid: "490fcb18-cefb-460e-845b-6806c043a527"
     udp: true
     tls: true
-    servername: "dl.google.com"
+    flow: "xtls-rprx-vision"
+    servername: "web.belka.tv"
     client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States | [*CIDR] VK"
+      public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
+      short-id: "26e2b503fada0e3a"
+    network: "tcp"
+  - name: "🇺🇸 United States | [*CIDR] VK #2"
     type: "vless"
     server: "web.belka.tv"
     port: 20360
@@ -41,7 +40,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "web.belka.tv"
-    client-fingerprint: "firefox"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
       public-key: "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo"
@@ -81,41 +80,24 @@ proxies:
       path: "/api/wash/v74-de"
       headers:
         Host: "cedar74.tidecanvas.top"
-  - name: "🇰🇿 Kazakhstan [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR] VK"
     type: "vless"
-    server: "153.51.171.73"
-    port: 61443
-    uuid: "f6fe36cc-b7bb-4a40-b880-be9104be2050"
+    server: "de4.zipmarine.pro"
+    port: 443
+    uuid: "d6c8d8c4-5d0b-4998-8e35-06618f67cff8"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "profitscheck.com"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "vUqDEx0U33StHVKNQz11H_FsuwVmfqwUZlRNv0zmvzY"
-      short-id: "a7f3c91e2b6d0485"
-    network: "tcp"
-  - name: "🇫🇮 Finland | 🌐 | [*CIDR] VK"
-    type: "vless"
-    server: "37.139.40.128"
-    port: 443
-    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
-    udp: true
-    tls: true
-    servername: "notes128.gazette.help"
-    alpn:
-      - "http/1.1"
+    servername: "de4.zipmarine.pro"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/notes/v128-fi"
-      headers:
-        Host: "notes128.gazette.help"
-  - name: "🇫🇮 Finland | [*CIDR] VK"
+    reality-opts:
+      public-key: "PvHIiMkHT9Ek6n5OQvB2bme7-czebmun1WzWGISFJSU"
+      short-id: "54583739c8cf4cd8"
+    network: "tcp"
+  - name: "🇫🇮 Finland | 🌐 [*CIDR] VK"
     type: "vless"
-    server: "notes128.gazette.help"
+    server: "37.139.40.128"
     port: 443
     uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
     udp: true
@@ -130,17 +112,70 @@ proxies:
       path: "/api/notes/v128-fi"
       headers:
         Host: "notes128.gazette.help"
+  - name: "🇫🇮 Finland | 🌐 [*CIDR] VK #2"
+    type: "vless"
+    server: "notes128.gazette.help"
+    port: 443
+    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
+    udp: true
+    tls: true
+    servername: "notes128.gazette.help"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/notes/v128-fi"
+      headers:
+        Host: "notes128.gazette.help"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇬🇧 | [*CIDR]"
+    type: "trojan"
+    server: "video.rf-video.cloud"
+    port: 443
+    password: "bd0ap1CQE_VVDuUQ0kyJ_YSF2KuzDNPk"
+    udp: true
+    sni: "video.rf-video.cloud"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "trgrpc"
+  - name: "🇫🇷 France | [*CIDR]"
+    type: "trojan"
+    server: "87.228.101.52"
+    port: 2053
+    password: "yFxKQBGj3ZYhSzATv4DutUSMdaAsMLj6"
+    udp: true
+    sni: "vkc9.secured-by-tenzo.sbs"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.169"
+    port: 54183
+    password: "e6233a37-2b77-4742-979a-24b2d51529f5"
+    udp: true
+    sni: "api.siltmeadow.top"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🇳🇴 Norway [*CIDR]"
+      - "🇯🇵 Japan | [*CIDR]"
       - "🇺🇸 United States | [*CIDR] VK"
+      - "🇺🇸 United States | [*CIDR] VK #2"
       - "🇺🇸 United States [*CIDR] VK"
       - "🇺🇸 United States [*CIDR] VK #2"
-      - "🇰🇿 Kazakhstan [*CIDR]"
-      - "🇫🇮 Finland | 🌐 | [*CIDR] VK"
-      - "🇫🇮 Finland | [*CIDR] VK"
+      - "🇩🇪 Germany | [*CIDR] VK"
+      - "🇫🇮 Finland | 🌐 [*CIDR] VK"
+      - "🇫🇮 Finland | 🌐 [*CIDR] VK #2"
+      - "🌐 Anycast-IP | 🇩🇪 🇬🇧 | [*CIDR]"
+      - "🇫🇷 France | [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
