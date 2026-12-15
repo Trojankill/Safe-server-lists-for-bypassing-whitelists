@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-15 14:45:37 UTC
+# 2026-12-15 15:01:01 UTC
 proxies:
   - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -19,6 +19,21 @@ proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "109.248.239.208"
+    port: 443
+    uuid: "0ee37a27-ce91-03e9-8861-03a55aad1b40"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "mail.google.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA"
+      short-id: "df52bcc58115a930"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "109.248.239.212"
     port: 443
     uuid: "0ee37a27-ce91-03e9-8861-03a55aad1b40"
     udp: true
@@ -105,7 +120,7 @@ proxies:
       public-key: "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE"
       short-id: "468c24cd9125cb78"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "213.171.26.214"
     port: 80
@@ -120,7 +135,7 @@ proxies:
     client-fingerprint: "edge"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "188.120.250.121"
     port: 443
@@ -210,7 +225,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "vosk-grpc"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "46.182.24.234"
     port: 443
@@ -225,7 +240,7 @@ proxies:
       public-key: "0kNvgruPzd9u70wqDKOBeSTGkg-xp80cNoQtbkqWm00"
       short-id: "a931c1b4e496caa2"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
     type: "vless"
     server: "45.8.146.172"
     port: 443
@@ -240,7 +255,7 @@ proxies:
       public-key: "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg"
       short-id: "f78bf48629ccc913"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
     type: "vless"
     server: "5.188.118.39"
     port: 443
@@ -349,7 +364,7 @@ proxies:
       public-key: "XRhDQ9GSGfSQ_A_c8eIwgVmCu78XUHq49f3xbpvB2Xc"
       short-id: "5ae2728a338a03ce"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
     type: "vless"
     server: "136.234.95.146"
     port: 443
@@ -366,7 +381,7 @@ proxies:
       path: "/api/creek/c146-de"
       headers:
         Host: "creek146.harborlinepress.org"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
     type: "vless"
     server: "136.234.95.146"
     port: 443
@@ -400,7 +415,7 @@ proxies:
       path: "/api/creek/c146-fi"
       headers:
         Host: "creek146.harborlinepress.org"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
     type: "vless"
     server: "109.196.102.163"
     port: 55553
@@ -556,31 +571,32 @@ proxy-groups:
     proxies:
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП] #2"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП] #2"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇷🇺 Россия [#РКП] #3"
       - "🇯🇵 Япония | 🔗 Каскад [#РКП]"
       - "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП] #4"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
-      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇦🇱 Албания | 🔗 Каскад [#РКП]"
