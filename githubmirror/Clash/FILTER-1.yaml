@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-16 19:15:34 UTC
+# 2026-12-16 19:31:02 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -104,6 +104,20 @@ proxies:
       public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
       short-id: "8e9a2ce5d3aafcbd"
     network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "37.139.33.70"
+    port: 443
+    uuid: "a5a4f59e-24d4-4a6f-bfe6-5e94b9a81730"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "pl06d.kubservice.icu"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "z-TKWOWgZLfzQ-wNdwXQqVwaUgCmbchM2Xtrk1NGynU"
+    network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "82.202.180.130"
@@ -120,7 +134,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "87.242.127.51"
     port: 12496
@@ -151,7 +165,7 @@ proxies:
       path: "/api/v2/events"
       headers:
         Host: "smallyak.com"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #6"
     type: "vless"
     server: "79.174.92.188"
     port: 555
@@ -192,10 +206,11 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
-      - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
-      - "🇷🇺 Россия [#РКП]"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
+      - "🇷🇺 Россия [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #6"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
 rules:
   - MATCH,PROXY
