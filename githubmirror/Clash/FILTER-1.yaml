@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-16 01:30:56 UTC
+# 2026-12-16 01:45:37 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -121,6 +121,21 @@ proxies:
       public-key: "ejbzKnJoNSYWWIcDgo9Ghy-lQvjsp3QQFAGKDaFQbUo"
       short-id: "624ed7c00c61576b"
     network: "tcp"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "37.139.43.209"
+    port: 443
+    uuid: "61e581a9-9f14-4c16-9048-aa5857b36ec3"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "hel.mtmajestic.space"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "ejbzKnJoNSYWWIcDgo9Ghy-lQvjsp3QQFAGKDaFQbUo"
+      short-id: "624ed7c00c61576b"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "45.8.146.172"
@@ -184,6 +199,21 @@ proxies:
   - name: "🇰🇿 Казахстан | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "213.171.31.145"
+    port: 443
+    uuid: "c02988b1-afa0-4125-813d-8412cd7b7e15"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "kz.greatecloud.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇰🇿 Казахстан | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "82.202.157.252"
     port: 443
     uuid: "c02988b1-afa0-4125-813d-8412cd7b7e15"
     udp: true
@@ -362,7 +392,7 @@ proxies:
       public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
       short-id: "db04ce8bdb8900f1"
     network: "tcp"
-  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "37.139.40.128"
     port: 443
@@ -391,11 +421,13 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП] #2"
+      - "🇰🇿 Казахстан | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇲🇩 Молдова | 🔗 Каскад [#РКП]"
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
@@ -407,6 +439,6 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
-      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
 rules:
   - MATCH,PROXY
