@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-16 20:30:52 UTC
+# 2026-12-16 20:45:33 UTC
 proxies:
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "185.86.145.83"
+    port: 10667
+    uuid: "04d4feb6-f10f-4994-90fc-1984c504ba5e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc"
+      short-id: "d94d3f6d21961589"
+    network: "tcp"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "87.242.127.51"
@@ -45,6 +60,23 @@ proxies:
       public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
       short-id: "843f1527bf032568"
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "185.86.145.183"
+    port: 52499
+    uuid: "35310999-55fc-4b47-93f2-bfe80ebd6002"
+    udp: true
+    tls: true
+    servername: "reki67.rullerofthework.tattoo"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/r67ws"
+      headers:
+        Host: "reki67.rullerofthework.tattoo"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "45.8.146.172"
@@ -88,6 +120,20 @@ proxies:
     skip-cert-verify: false
     reality-opts:
       public-key: "z-TKWOWgZLfzQ-wNdwXQqVwaUgCmbchM2Xtrk1NGynU"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "95.163.227.157"
+    port: 443
+    uuid: "a5bb21ff-3fd9-42c4-8f83-bf5997c65fb6"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cdn-de.penis.team"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "sq_zyypHV154AT3UIc8a6Jqgpzr-trnEeaLub2_s2EE"
     network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -170,12 +216,15 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
