@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-16 14:01:06 UTC
+# 2026-12-16 14:15:34 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -45,6 +45,21 @@ proxies:
     reality-opts:
       public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
       short-id: "843f1527bf032568"
+    network: "tcp"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "153.76.160.159"
+    port: 2101
+    uuid: "4c3b2115-4688-49c6-88a8-72ac26d49aef"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fnhz.foxxxylife.world"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "PpzRbmCkUdQiOMG4cdFKH41r86O9_UckAIYGTiN7GwI"
+      short-id: "f108fb656583104e"
     network: "tcp"
   - name: "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -121,6 +136,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "vless"
+    server: "94.26.228.100"
+    port: 443
+    uuid: "b0b9baf9-e2de-4da5-9772-4b29a700c98d"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "s6.yastatic.sbs"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "x4zdsxwfI9DpYK90CIBLJCr1EL3dOOPioZG1leNpEU8"
+      short-id: "3e509156dbc29b82"
+    network: "tcp"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "87.242.127.51"
@@ -151,6 +181,21 @@ proxies:
       public-key: "ktZwTv4kNGwzRnqH_Bo_GMQi2yaPewgcRNdmZqnvTms"
       short-id: "e8908135e0446e51"
     network: "tcp"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.246.224.140"
+    port: 443
+    uuid: "eab45218-31d2-4747-b280-d6180448ef4f"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "jlz0kuvuzc.zenaltra-hub95.cyou"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "esjSMExL6v40ksVJD5urvmQD4XZVWfBOCvStdk-q4DE"
+      short-id: "6ba85179e30d4fc2"
+    network: "tcp"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "79.174.92.188"
@@ -165,7 +210,7 @@ proxies:
       public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
       short-id: "db04ce8bdb8900f1"
     network: "tcp"
-  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "37.139.40.128"
     port: 443
@@ -189,14 +234,17 @@ proxy-groups:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇰🇿 Казахстан | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
+      - "🇷🇺 Россия [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
-      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
