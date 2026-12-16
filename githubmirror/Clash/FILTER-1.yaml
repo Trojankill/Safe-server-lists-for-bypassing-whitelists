@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-16 23:15:37 UTC
+# 2026-12-16 23:30:51 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -45,6 +45,21 @@ proxies:
       public-key: "C90opmMUMenRE7ZCwZag-c8VqbW-hC7F1WToxWsBins"
       short-id: "4bda0c0b9e54b8ee"
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "185.86.145.254"
+    port: 36443
+    uuid: "1c19279c-0684-478c-8523-c2bb208a170e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "tse1.hat.onl"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM"
+      short-id: "ce680883ad484149"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "157.22.192.233"
@@ -73,6 +88,21 @@ proxies:
       - "h2"
     client-fingerprint: "firefox"
     skip-cert-verify: false
+    network: "tcp"
+  - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.225.38.248"
+    port: 443
+    uuid: "3aa4e91a-f43b-4e08-b6cb-07264c1e0bea"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "liderpirsger48.raha.su"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "mLm7rswHgLKriLhtlvRIm0Do1rrBieZ6u3IFEcmLiA0"
+      short-id: "2e0d013d5b340abb"
     network: "tcp"
   - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -119,7 +149,7 @@ proxies:
       public-key: "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE"
       short-id: "0c203e78519eb899"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "37.139.33.70"
     port: 443
@@ -133,7 +163,7 @@ proxies:
     reality-opts:
       public-key: "z-TKWOWgZLfzQ-wNdwXQqVwaUgCmbchM2Xtrk1NGynU"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "188.225.56.116"
     port: 443
@@ -318,6 +348,50 @@ proxies:
       path: "/api/notes/v128-fi"
       headers:
         Host: "notes128.gazette.help"
+  - name: "🇷🇺 Россия [#РКП] #4"
+    type: "trojan"
+    server: "185.86.145.143"
+    port: 443
+    password: "4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy"
+    udp: true
+    sni: "node229.overgroup.cloud"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+  - name: "🇷🇺 Россия [#РКП] #5"
+    type: "trojan"
+    server: "78.159.250.227"
+    port: 443
+    password: "4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy"
+    udp: true
+    sni: "node229.overgroup.cloud"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+    type: "hysteria2"
+    server: "46.8.210.180"
+    port: 44445
+    password: "e70bcbc5-4dd9-4829-b8b2-9c1a39a04a84"
+    udp: true
+    sni: "althys.superbuba.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+    type: "hysteria2"
+    server: "46.8.210.190"
+    port: 44445
+    password: "e70bcbc5-4dd9-4829-b8b2-9c1a39a04a84"
+    udp: true
+    sni: "althys2.superbuba.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -325,13 +399,15 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
@@ -343,5 +419,9 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
       - "🇷🇺 Россия [#РКП] #3"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇷🇺 Россия [#РКП] #4"
+      - "🇷🇺 Россия [#РКП] #5"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
 rules:
   - MATCH,PROXY
