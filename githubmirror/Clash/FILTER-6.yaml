@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-17 21:01:16 UTC
+# 2026-12-17 21:15:31 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -17,7 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
+  - name: "🇳🇴 Norway | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -33,62 +33,58 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇬🇧 United Kingdom | [*CIDR]"
+  - name: "🇹🇷 Turkey | [*CIDR]"
     type: "vless"
-    server: "136.234.21.165"
-    port: 55751
-    uuid: "c438ee30-b90d-504d-96e7-9658e0fc0c36"
+    server: "136.234.21.171"
+    port: 58556
+    uuid: "6289c848-d920-4fc2-a965-756a988d1cf4"
     udp: true
     tls: true
-    servername: "9c3ba1g.uk1.hopnode.icu"
+    servername: "e9da12g.de24.hopnode.icu"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "DHGkUUV5xIakBYQYkPhZh0YUkPP8ZBCxnnsh9J3xri8"
-      short-id: "17ae1caee6c2d981"
+      public-key: "rWhoozTOrxh6ZoODyHHtKEaCWPUP3snfynZp5P62nnk"
+      short-id: "99e0099df39b25cc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "2eab25483a33"
+  - name: "🇹🇷 Turkey | [*CIDR] #2"
+    type: "vless"
+    server: "136.234.21.171"
+    port: 58556
+    uuid: "6289c848-d920-4fc2-a965-756a988d1cf4"
+    udp: true
+    tls: true
+    servername: "a13924t.de24.hopnode.icu"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "lvc69X0urp7tW9BnORBQpzYoQ5-xkjkUOVu3Eq7tUQM"
+      short-id: "2eb11e9d739cf7af"
     network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR] VK"
+  - name: "🇪🇸 Spain | [*CIDR]"
     type: "vless"
-    server: "37.139.40.128"
-    port: 443
-    uuid: "e598c27d-3a29-4e29-83bb-58f0feb7a0c1"
+    server: "136.234.21.163"
+    port: 39131
+    uuid: "c438ee30-b90d-504d-96e7-9658e0fc0c36"
     udp: true
     tls: true
-    servername: "notes128.gazette.help"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
+    servername: "2f32c9x.es17.hollins.pics"
+    client-fingerprint: "edge"
     skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/notes/v128-de"
-      headers:
-        Host: "notes128.gazette.help"
-  - name: "🇫🇮 Finland | 🌐 | [*CIDR] VK"
-    type: "vless"
-    server: "37.139.40.128"
-    port: 443
-    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
-    udp: true
-    tls: true
-    servername: "notes128.gazette.help"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/notes/v128-fi"
-      headers:
-        Host: "notes128.gazette.help"
+    reality-opts:
+      public-key: "m5xk3pC0vlxSZfdyYEVcDOcgefZEVXXOhygkRFiB1G8"
+      short-id: "be038a1c29427792"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇬🇧 United Kingdom | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR] VK"
-      - "🇫🇮 Finland | 🌐 | [*CIDR] VK"
+      - "🇳🇴 Norway | [*CIDR]"
+      - "🇹🇷 Turkey | [*CIDR]"
+      - "🇹🇷 Turkey | [*CIDR] #2"
+      - "🇪🇸 Spain | [*CIDR]"
 rules:
   - MATCH,PROXY
