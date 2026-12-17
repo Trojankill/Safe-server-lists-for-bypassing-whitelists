@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-17 19:45:34 UTC
+# 2026-12-17 20:00:57 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -17,6 +17,36 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇬🇧 United Kingdom | [*CIDR]"
+    type: "vless"
+    server: "136.234.21.165"
+    port: 55751
+    uuid: "c438ee30-b90d-504d-96e7-9658e0fc0c36"
+    udp: true
+    tls: true
+    servername: "9c3ba1g.uk1.hopnode.icu"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "DHGkUUV5xIakBYQYkPhZh0YUkPP8ZBCxnnsh9J3xri8"
+      short-id: "17ae1caee6c2d981"
+    network: "tcp"
   - name: "🇩🇪 Germany | [*CIDR] VK"
     type: "vless"
     server: "37.139.40.128"
@@ -34,41 +64,7 @@ proxies:
       path: "/api/notes/v128-de"
       headers:
         Host: "notes128.gazette.help"
-  - name: "🇷🇺 Russia | 🌐 [*CIDR] VK"
-    type: "vless"
-    server: "185.86.145.118"
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    udp: true
-    tls: true
-    servername: "smallyak.com"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
-  - name: "🇷🇺 Russia | 🌐 | [*CIDR] VK"
-    type: "vless"
-    server: "smallyak.com"
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    udp: true
-    tls: true
-    servername: "smallyak.com"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
-  - name: "🇫🇮 Finland | [*CIDR] VK"
+  - name: "🇫🇮 Finland | 🌐 | [*CIDR] VK"
     type: "vless"
     server: "37.139.40.128"
     port: 443
@@ -90,9 +86,9 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇬🇧 United Kingdom | [*CIDR]"
       - "🇩🇪 Germany | [*CIDR] VK"
-      - "🇷🇺 Russia | 🌐 [*CIDR] VK"
-      - "🇷🇺 Russia | 🌐 | [*CIDR] VK"
-      - "🇫🇮 Finland | [*CIDR] VK"
+      - "🇫🇮 Finland | 🌐 | [*CIDR] VK"
 rules:
   - MATCH,PROXY
