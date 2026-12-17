@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-17 13:45:34 UTC
+# 2026-12-17 14:00:56 UTC
 proxies:
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "5.129.251.41"
+    port: 443
+    uuid: "1d31b47d-1666-4e68-b06a-131ba5fef598"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "pro.hy-webhook.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "4eJG1I16Q11wC1-iTA3CaUkZLffGWScsWN0m-hL6zWs"
+      short-id: "c9853cb51a2cdfe4"
+    network: "tcp"
   - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "159.194.248.111"
@@ -16,7 +31,7 @@ proxies:
       public-key: "uIIJxT4pvM9oHDn0Z3Poomud7wG6jEXnD5ng9jU3k1s"
       short-id: "d9d94e8c1a06ab03"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "159.194.248.111"
     port: 25568
@@ -141,8 +156,9 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
