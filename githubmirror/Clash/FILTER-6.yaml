@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-17 22:15:54 UTC
+# 2026-12-17 22:30:48 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -25,7 +25,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -33,7 +33,37 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇹🇷 Turkey | [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK"
+    type: "vless"
+    server: "185.86.144.239"
+    port: 443
+    uuid: "42d73cb9-aba1-480c-b2e0-240d99f30915"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "media.saimaaframes.org"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk"
+      short-id: "06ed416aa320c622"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK #2"
+    type: "vless"
+    server: "90.156.218.248"
+    port: 443
+    uuid: "42d73cb9-aba1-480c-b2e0-240d99f30915"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "prints.saimaaframes.org"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk"
+      short-id: "06ed416aa320c622"
+    network: "tcp"
+  - name: "🇹🇷 Turkey [*CIDR]"
     type: "vless"
     server: "136.234.21.171"
     port: 58556
@@ -41,7 +71,7 @@ proxies:
     udp: true
     tls: true
     servername: "e9da12g.de24.hopnode.icu"
-    client-fingerprint: "android"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "rWhoozTOrxh6ZoODyHHtKEaCWPUP3snfynZp5P62nnk"
@@ -49,7 +79,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "2eab25483a33"
-  - name: "🇹🇷 Turkey | [*CIDR] #2"
+  - name: "🇹🇷 Turkey | [*CIDR]"
     type: "vless"
     server: "136.234.21.171"
     port: 58556
@@ -63,7 +93,22 @@ proxies:
       public-key: "lvc69X0urp7tW9BnORBQpzYoQ5-xkjkUOVu3Eq7tUQM"
       short-id: "2eb11e9d739cf7af"
     network: "tcp"
-  - name: "🇪🇸 Spain | [*CIDR]"
+  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
+    type: "vless"
+    server: "sub-edge-07-1g.whitenw.net"
+    port: 20004
+    uuid: "a10e0042-a39a-4deb-a0aa-dd75a73886a4"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ligastavok.ru"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
+    network: "tcp"
+  - name: "🇪🇸 Spain [*CIDR]"
     type: "vless"
     server: "136.234.21.163"
     port: 39131
@@ -83,8 +128,11 @@ proxy-groups:
     proxies:
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway | [*CIDR]"
+      - "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK #2"
+      - "🇹🇷 Turkey [*CIDR]"
       - "🇹🇷 Turkey | [*CIDR]"
-      - "🇹🇷 Turkey | [*CIDR] #2"
-      - "🇪🇸 Spain | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR] VK"
+      - "🇪🇸 Spain [*CIDR]"
 rules:
   - MATCH,PROXY
