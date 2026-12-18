@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 02:01:11 UTC
+# 2026-12-18 02:15:31 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -45,10 +45,10 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "entry17.hagrid-connected.com"
     port: 443
@@ -60,25 +60,10 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR] VK"
-    type: "vless"
-    server: "213.219.212.164"
-    port: 80
-    uuid: "ba7c789f-cb86-474a-a765-d3fc1465faf9"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "de.drom-buy.help"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇷🇺 Russia [*CIDR] VK"
+  - name: "🇷🇺 Russia | [*CIDR] VK"
     type: "trojan"
     server: "185.86.145.142"
     port: 10458
@@ -87,9 +72,9 @@ proxies:
     sni: "ru1.quickgo.cc"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
-  - name: "🇷🇺 Russia | [*CIDR] VK"
+  - name: "🇷🇺 Russia | [*CIDR] VK #2"
     type: "trojan"
     server: "suzdal-divan.xrent.cloud"
     port: 10458
@@ -98,25 +83,7 @@ proxies:
     sni: "ru1.quickgo.cc"
     alpn:
       - "http/1.1"
-    client-fingerprint: "safari"
-    skip-cert-verify: false
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.211"
-    port: 54183
-    password: "018cf824-0dc2-4d93-90a4-9c1ae37004c0"
-    udp: true
-    sni: "volgawavegrid.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
-    type: "hysteria2"
-    server: "189.74.114.211"
-    port: 54183
-    password: "018cf824-0dc2-4d93-90a4-9c1ae37004c0"
-    udp: true
-    sni: "volgawavegrid.top"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
 proxy-groups:
   - name: PROXY
@@ -125,11 +92,8 @@ proxy-groups:
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
       - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR] VK"
-      - "🇷🇺 Russia [*CIDR] VK"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "🇷🇺 Russia | [*CIDR] VK"
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
+      - "🇷🇺 Russia | [*CIDR] VK #2"
 rules:
   - MATCH,PROXY
