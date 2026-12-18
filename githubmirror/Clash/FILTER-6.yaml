@@ -1,23 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-18 06:15:34 UTC
+# 2026-12-18 06:30:49 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -33,33 +17,23 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
-    server: "service.13sub.top"
-    port: 2053
-    uuid: "69776f37-933a-40ab-b77b-cf13dd46f6d2"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ozon.ru"
+    servername: "dl.google.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ"
-      short-id: "a552d938ab06951e"
-    network: "tcp"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
   - name: "🇷🇺 Russia | [*CIDR] VK"
-    type: "trojan"
-    server: "185.86.145.142"
-    port: 10458
-    password: "7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr"
-    udp: true
-    sni: "ru1.quickgo.cc"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-  - name: "🇷🇺 Russia | [*CIDR] VK #2"
     type: "trojan"
     server: "suzdal-divan.xrent.cloud"
     port: 10458
@@ -70,14 +44,21 @@ proxies:
       - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.179"
+    port: 54183
+    password: "145d697e-d4ae-4ffa-a0dc-699361ad9b7f"
+    udp: true
+    sni: "volgawavegrid.top"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "🇷🇺 Russia | [*CIDR] VK"
-      - "🇷🇺 Russia | [*CIDR] VK #2"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
