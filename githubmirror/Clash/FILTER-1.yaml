@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 18:30:49 UTC
+# 2026-12-18 18:45:38 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -31,24 +31,11 @@ proxies:
       public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
       short-id: "8e9a2ce5d3aafcbd"
     network: "tcp"
-  - name: "🇷🇺 Россия [#РКП]"
-    type: "trojan"
-    server: "78.159.250.227"
-    port: 443
-    password: "KJfjyTS4870q_Xskprx6RKEb9t8dyJ"
-    udp: true
-    sni: "node229.overgroup.cloud"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
-      - "🇷🇺 Россия [#РКП]"
 rules:
   - MATCH,PROXY
