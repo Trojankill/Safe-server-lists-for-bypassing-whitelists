@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 03:15:39 UTC
+# 2026-12-18 03:30:53 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,7 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -33,58 +33,67 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇹🇷 Turkey | [*CIDR]"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
     type: "vless"
-    server: "136.234.21.171"
-    port: 58556
-    uuid: "6289c848-d920-4fc2-a965-756a988d1cf4"
+    server: "entry17.hagrid-connected.com"
+    port: 443
+    uuid: "5ae2784f-faf8-2136-aadb-fce8f0a94f2a"
     udp: true
     tls: true
-    servername: "e9da12g.de24.hopnode.icu"
-    client-fingerprint: "android"
+    flow: "xtls-rprx-vision"
+    servername: "entry17.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "rWhoozTOrxh6ZoODyHHtKEaCWPUP3snfynZp5P62nnk"
-      short-id: "99e0099df39b25cc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "2eab25483a33"
-  - name: "🇹🇷 Turkey | [*CIDR] #2"
+    network: "tcp"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
-    server: "136.234.21.171"
-    port: 58556
-    uuid: "6289c848-d920-4fc2-a965-756a988d1cf4"
+    server: "entry17.hagrid-connected.com"
+    port: 443
+    uuid: "5ae2784f-faf8-2139-aadb-fce8f0a94f2a"
     udp: true
     tls: true
-    servername: "a13924t.de24.hopnode.icu"
+    flow: "xtls-rprx-vision"
+    servername: "entry17.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "lvc69X0urp7tW9BnORBQpzYoQ5-xkjkUOVu3Eq7tUQM"
-      short-id: "2eb11e9d739cf7af"
     network: "tcp"
-  - name: "🇪🇸 Spain | [*CIDR]"
-    type: "vless"
-    server: "136.234.21.163"
-    port: 39131
-    uuid: "c438ee30-b90d-504d-96e7-9658e0fc0c36"
+  - name: "🇷🇺 Russia | [*CIDR] VK"
+    type: "trojan"
+    server: "185.86.145.142"
+    port: 10458
+    password: "7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr"
     udp: true
-    tls: true
-    servername: "2f32c9x.es17.hollins.pics"
+    sni: "ru1.quickgo.cc"
+    alpn:
+      - "http/1.1"
     client-fingerprint: "edge"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "m5xk3pC0vlxSZfdyYEVcDOcgefZEVXXOhygkRFiB1G8"
-      short-id: "be038a1c29427792"
-    network: "tcp"
+  - name: "🇷🇺 Russia | [*CIDR] VK #2"
+    type: "trojan"
+    server: "suzdal-divan.xrent.cloud"
+    port: 10458
+    password: "7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr"
+    udp: true
+    sni: "ru1.quickgo.cc"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway | [*CIDR]"
-      - "🇹🇷 Turkey | [*CIDR]"
-      - "🇹🇷 Turkey | [*CIDR] #2"
-      - "🇪🇸 Spain | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇳🇱 The Netherlands | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇷🇺 Russia | [*CIDR] VK"
+      - "🇷🇺 Russia | [*CIDR] VK #2"
 rules:
   - MATCH,PROXY
