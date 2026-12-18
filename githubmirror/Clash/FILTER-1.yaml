@@ -1,53 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-18 16:31:01 UTC
+# 2026-12-18 16:45:36 UTC
 proxies:
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "168.113.141.244"
-    port: 40006
-    uuid: "04862346-4a86-473f-97b5-e38b11592b8d"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "news.intercom-home.online"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "37.143.15.213"
-    port: 443
-    uuid: "719017e7-b6bd-4ee3-8639-a81214a300b7"
-    udp: true
-    tls: true
-    servername: "node107.rushtaxi.ru"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "185.86.147.76"
-    port: 443
-    uuid: "9daf6e25-8a1c-4887-a69f-4d2b80e40e02"
-    udp: true
-    tls: true
-    servername: "node227.rushtaxi.ru"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🏴 Неизвестный [#РКП]"
     type: "vless"
     server: "87.242.127.51"
     port: 12496
@@ -77,53 +31,7 @@ proxies:
       public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
       short-id: "8e9a2ce5d3aafcbd"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
-    type: "vless"
-    server: "168.113.139.107"
-    port: 443
-    uuid: "d7bf61ac-7bef-452e-9359-c09cb53a25a4"
-    udp: true
-    tls: true
-    servername: "fenjournal.novacelestia.live"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "glush.pl.wifi.v1"
-  - name: "🇷🇴 Румыния | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "45.90.247.247"
-    port: 8443
-    uuid: "fb3b675f-8b0a-4a94-8e86-00017585508b"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fast-speed.online"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "qAdvhy4qsi8Puo9Usbo5ijLuBq3G0F0r6PsnNEh0S1g"
-      short-id: "7c3f9a21"
-    network: "tcp"
   - name: "🇷🇺 Россия [#РКП]"
-    type: "trojan"
-    server: "185.86.145.143"
-    port: 443
-    password: "Hqd3cnf0eEqUCa1tAfHtyNG_x0vfQD"
-    udp: true
-    sni: "node229.overgroup.cloud"
-    skip-cert-verify: false
-  - name: "🇷🇺 Россия [#РКП] #2"
-    type: "trojan"
-    server: "78.159.250.227"
-    port: 443
-    password: "Hqd3cnf0eEqUCa1tAfHtyNG_x0vfQD"
-    udp: true
-    sni: "node229.overgroup.cloud"
-    skip-cert-verify: false
-  - name: "🇷🇺 Россия [#РКП] #3"
     type: "trojan"
     server: "78.159.250.227"
     port: 443
@@ -139,15 +47,8 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
-      - "🏴 Неизвестный [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
-      - "🇷🇴 Румыния | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
-      - "🇷🇺 Россия [#РКП] #2"
-      - "🇷🇺 Россия [#РКП] #3"
 rules:
   - MATCH,PROXY
