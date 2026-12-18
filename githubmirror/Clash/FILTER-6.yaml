@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-18 07:31:03 UTC
+# 2026-12-18 07:45:58 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -9,41 +9,45 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway | [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇩🇪 Germany | [*CIDR]"
+    type: "vless"
+    server: "189.74.106.57"
+    port: 443
+    uuid: "922f1550-a10c-4f15-b696-effa7726df4a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "api.kieselgarten.top"
     client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇷🇺 Russia | [*CIDR] VK"
-    type: "trojan"
-    server: "suzdal-divan.xrent.cloud"
-    port: 10458
-    password: "7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr"
-    udp: true
-    sni: "ru1.quickgo.cc"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
   - name: "🇧🇬 Bulgaria [*CIDR]"
     type: "hysteria2"
     server: "189.74.114.179"
@@ -52,13 +56,24 @@ proxies:
     udp: true
     sni: "volgawavegrid.top"
     skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR] #2"
+    type: "hysteria2"
+    server: "189.74.114.179"
+    port: 54183
+    password: "922f1550-a10c-4f15-b696-effa7726df4a"
+    udp: true
+    sni: "volgawavegrid.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇷🇺 Russia | [*CIDR] VK"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇳🇴 Norway | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
       - "🇧🇬 Bulgaria [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR] #2"
 rules:
   - MATCH,PROXY
