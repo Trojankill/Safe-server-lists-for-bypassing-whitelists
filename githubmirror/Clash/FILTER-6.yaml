@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 17:45:37 UTC
+# 2026-12-18 18:00:55 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -25,7 +25,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -33,75 +33,11 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇵🇱 Poland | [*CIDR]"
-    type: "vless"
-    server: "37.143.15.213"
-    port: 443
-    uuid: "719017e7-b6bd-4ee3-8639-a81214a300b7"
-    udp: true
-    tls: true
-    servername: "node107.rushtaxi.ru"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
-    type: "vless"
-    server: "185.86.147.76"
-    port: 443
-    uuid: "9daf6e25-8a1c-4887-a69f-4d2b80e40e02"
-    udp: true
-    tls: true
-    servername: "node227.rushtaxi.ru"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇺🇸 United States | [*CIDR] VK"
-    type: "trojan"
-    server: "185.86.145.143"
-    port: 443
-    password: "Hqd3cnf0eEqUCa1tAfHtyNG_x0vfQD"
-    udp: true
-    sni: "node229.overgroup.cloud"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.179"
-    port: 54183
-    password: "1927605e-0956-4693-bab1-9f083afb8ee6"
-    udp: true
-    sni: "volgawavegrid.top"
-    skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR] #2"
-    type: "hysteria2"
-    server: "189.74.114.179"
-    port: 54183
-    password: "d8f09ff7-4b7e-40b7-b1ee-98a2200a1faa"
-    udp: true
-    sni: "volgawavegrid.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
-      - "🇵🇱 Poland | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR] VK"
-      - "🇺🇸 United States | [*CIDR] VK"
-      - "🇧🇬 Bulgaria [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR] #2"
 rules:
   - MATCH,PROXY
