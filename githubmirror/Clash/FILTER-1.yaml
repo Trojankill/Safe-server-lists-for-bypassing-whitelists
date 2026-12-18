@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 10:30:50 UTC
+# 2026-12-18 10:45:39 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -16,22 +16,6 @@ proxies:
       public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
       short-id: "8e9a2ce5d3aafcbd"
     network: "tcp"
-  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "82.202.180.130"
-    port: 443
-    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
-    udp: true
-    tls: true
-    servername: "api-05.maxcdn.lc"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
-      short-id: "316d0a3751f3122d"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "87.242.127.51"
@@ -52,7 +36,6 @@ proxy-groups:
     type: select
     proxies:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
-      - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
