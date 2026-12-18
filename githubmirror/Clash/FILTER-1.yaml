@@ -1,50 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-18 06:45:37 UTC
+# 2026-12-18 07:00:59 UTC
 proxies:
-  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "153.76.160.159"
-    port: 2101
-    uuid: "4c3b2115-4688-49c6-88a8-72ac26d49aef"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fnhz.foxxxylife.world"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "PpzRbmCkUdQiOMG4cdFKH41r86O9_UckAIYGTiN7GwI"
-      short-id: "f108fb656583104e"
-    network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "153.76.160.159"
-    port: 2106
-    uuid: "76d7a6e2-f409-4058-ae57-20806f905a09"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "nlv4.foxxxylife.world"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "7Sgrk_e_xr6JlzrCEMob_HCJegdW4npLYlUyQlFITiQ"
-      short-id: "71413020c75c1a45"
-    network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "37.139.33.70"
-    port: 443
-    uuid: "a5a4f59e-24d4-4a6f-bfe6-5e94b9a81730"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "pl06d.kubservice.icu"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "z-TKWOWgZLfzQ-wNdwXQqVwaUgCmbchM2Xtrk1NGynU"
-    network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "82.202.180.130"
@@ -61,46 +17,10 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
-    type: "vless"
-    server: "82.202.180.130"
-    port: 443
-    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
-    udp: true
-    tls: true
-    servername: "api-05.maxcdn.lc"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
-      short-id: "316d0a3751f3122d"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
-    type: "vless"
-    server: "153.76.160.159"
-    port: 2101
-    uuid: "e0799f77-d2f1-466d-8c9c-628113cd1cc4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fnhz.foxxxylife.world"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "PpzRbmCkUdQiOMG4cdFKH41r86O9_UckAIYGTiN7GwI"
-      short-id: "f108fb656583104e"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
-      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
-      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
