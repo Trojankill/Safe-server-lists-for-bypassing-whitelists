@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 19:16:08 UTC
+# 2026-12-18 19:30:55 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -15,6 +15,21 @@ proxies:
     reality-opts:
       public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
       short-id: "8e9a2ce5d3aafcbd"
+    network: "tcp"
+  - name: "🇦🇪 ОАЭ | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "176.108.241.207"
+    port: 443
+    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ae1.nfnpx.online"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "dXE5v17-DZRQINbMF3MKScHYtw9HG6G6M8i2dvNp3g4"
+      short-id: "c913b4746db7a8e9"
     network: "tcp"
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
@@ -36,6 +51,7 @@ proxy-groups:
     type: select
     proxies:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇦🇪 ОАЭ | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
