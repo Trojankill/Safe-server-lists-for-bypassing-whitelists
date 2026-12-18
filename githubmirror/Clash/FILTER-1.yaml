@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-18 08:45:39 UTC
+# 2026-12-18 09:00:59 UTC
 proxies:
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "87.242.127.51"
+    port: 12496
+    uuid: "a59b0fe9-0a8f-4582-89a1-acf4a5044dd7"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "pl29.static-s3.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
+      short-id: "8e9a2ce5d3aafcbd"
+    network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "82.202.180.130"
@@ -17,10 +32,27 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "87.242.127.51"
+    port: 12496
+    uuid: "c17d8208-1cdc-44cb-a16d-4484a9356396"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "pl29.static-s3.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
+      short-id: "8e9a2ce5d3aafcbd"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
 rules:
   - MATCH,PROXY
