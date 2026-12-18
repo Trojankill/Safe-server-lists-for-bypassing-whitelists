@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 15:30:57 UTC
+# 2026-12-18 15:45:49 UTC
 proxies:
   - name: "🇷🇺 [WL] Сервер 81"
     type: "vless"
@@ -47,6 +47,20 @@ proxies:
     reality-opts:
       public-key: "LT_0j3zQkaqgtJHvyaG24xz0IfmXUswVCTeC75Qsgjo"
       short-id: "6f15101ff2cc4887"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "168.113.141.244"
+    port: 40006
+    uuid: "04862346-4a86-473f-97b5-e38b11592b8d"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "news.intercom-home.online"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
     network: "tcp"
   - name: "@LexaVercelbot C-1 #16"
     type: "vless"
@@ -2609,6 +2623,22 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "37.143.15.213"
+    port: 443
+    uuid: "719017e7-b6bd-4ee3-8639-a81214a300b7"
+    udp: true
+    tls: true
+    servername: "node107.rushtaxi.ru"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "AetrisVPN White list ┃ ✅ SNI: passport.yandex.ru ┃ 🇩🇪 Германия #3"
     type: "vless"
     server: "fodei5.birtix-vids.net"
@@ -3031,6 +3061,22 @@ proxies:
     grpc-opts:
       grpc-service-name: "grpc-wl"
   - name: "@LexaVercelbot C-1 #23"
+    type: "vless"
+    server: "185.86.147.76"
+    port: 443
+    uuid: "9daf6e25-8a1c-4887-a69f-4d2b80e40e02"
+    udp: true
+    tls: true
+    servername: "node227.rushtaxi.ru"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "185.86.147.76"
     port: 443
@@ -3498,7 +3544,7 @@ proxies:
       public-key: "sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg"
       short-id: "34d522eb873ccc55"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "87.242.127.51"
     port: 12496
@@ -3871,7 +3917,7 @@ proxies:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
     network: "tcp"
-  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "168.113.139.107"
     port: 443
@@ -4375,6 +4421,14 @@ proxies:
       path: "/images"
       headers:
         Host: "zephyr-tw2.bpca2026.top"
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "trojan"
+    server: "185.86.145.143"
+    port: 443
+    password: "Hqd3cnf0eEqUCa1tAfHtyNG_x0vfQD"
+    udp: true
+    sni: "node229.overgroup.cloud"
+    skip-cert-verify: false
   - name: "@LexaVercelbot 🇫🇲 C-1 #100"
     type: "trojan"
     server: "78.159.250.227"
@@ -4387,7 +4441,27 @@ proxies:
       - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
+  - name: "🇷🇺 Россия [#РКП] #2"
+    type: "trojan"
+    server: "78.159.250.227"
+    port: 443
+    password: "Hqd3cnf0eEqUCa1tAfHtyNG_x0vfQD"
+    udp: true
+    sni: "node229.overgroup.cloud"
+    skip-cert-verify: false
   - name: "@LexaVercelbot C-1 #1"
+    type: "trojan"
+    server: "78.159.250.227"
+    port: 443
+    password: "KJfjyTS4870q_Xskprx6RKEb9t8dyJ"
+    udp: true
+    sni: "node229.overgroup.cloud"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+  - name: "🇷🇺 Россия [#РКП] #3"
     type: "trojan"
     server: "78.159.250.227"
     port: 443
@@ -9391,6 +9465,7 @@ proxy-groups:
       - "🇷🇺 [WL] Сервер 81"
       - "加拿大_121818102 t.me/rjsxrd"
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇳🇱 Нидерланды"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "@LexaVercelbot C-1 #16"
       - "🇫🇷 [BL] Сервер 252"
       - "AetrisVPN White list ┃ ✅ SNI: passport.yandex.ru ┃ 🇩🇪 Германия"
@@ -9561,6 +9636,7 @@ proxy-groups:
       - "🇩🇪 [BL] Сервер 375"
       - "@LexaVercelbot 🇫🇲 C-1 #101"
       - "@LexaVercelbot 🇫🇲 C-1 #102"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "AetrisVPN White list ┃ ✅ SNI: passport.yandex.ru ┃ 🇩🇪 Германия #3"
       - "AetrisVPN White list ┃ ✅ SNI: iosapps.itunes.apple.com ┃ 🇯🇵 Япония"
       - "🇩🇪 [BL] Сервер 330"
@@ -9590,6 +9666,7 @@ proxy-groups:
       - "🇨🇦 [BL] Сервер 214"
       - "AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇩🇪 Германия #2"
       - "@LexaVercelbot C-1 #23"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇳🇱 [BL] Сервер 332"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия #4"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇷🇺 Россия #3"
@@ -9620,7 +9697,7 @@ proxy-groups:
       - "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd"
       - "🇺🇸 [VL] США #1002 | РосТуннель t.me/rjsxrd"
       - "🇺🇸 [BL] Сервер 34"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия #8"
       - "🇬🇧 [BL] Сервер 337"
       - "🌐 [BL] Сервер 25"
@@ -9645,7 +9722,7 @@ proxy-groups:
       - "🇳🇱 [BL] Сервер 127"
       - "🇺🇸 [BL] Сервер 227"
       - "🇩🇪 [BL] Сервер 359"
-      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "@LexaVercelbot C-1 #17"
       - "Бесплатный VPN tg:VLESSFORU 🇱🇹"
       - "🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd"
@@ -9678,8 +9755,11 @@ proxy-groups:
       - "Бесплатный VPN tg:VLESSFORU 🇱🇻"
       - "🇺🇸 [VL] США #1415 | РосТуннель t.me/rjsxrd"
       - "Бесплатный VPN tg:VLESSFORU 🇹🇼"
+      - "🇷🇺 Россия [#РКП]"
       - "@LexaVercelbot 🇫🇲 C-1 #100"
+      - "🇷🇺 Россия [#РКП] #2"
       - "@LexaVercelbot C-1 #1"
+      - "🇷🇺 Россия [#РКП] #3"
       - "Бесплатный VPN tg:VLESSFORU 🇸🇬"
       - "AetrisVPN White list ┃ ✅ SNI: www.vk.com ┃ 🇨🇦 Канада #3"
       - "Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]"
