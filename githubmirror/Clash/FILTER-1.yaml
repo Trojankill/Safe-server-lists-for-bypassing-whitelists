@@ -1,49 +1,35 @@
 # clash/mihomo subscription
-# 2026-12-18 02:46:14 UTC
+# 2026-12-18 03:01:16 UTC
 proxies:
-  - name: "🇷🇺 Россия [#РКП]"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
-    server: "153.76.169.245"
+    server: "155.212.131.25"
     port: 443
-    uuid: "0001b6f2-5000-c561-d95a-4ad2f1d24331"
-    udp: true
-    tls: true
-    servername: "severnayapaseka.com"
-    alpn:
-      - "h2"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "280756e13ab1329a4108"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "45.66.12.59"
-    port: 10001
-    uuid: "5b422ca3-79c1-489e-bf54-f9cfa937749d"
+    uuid: "1d1b8a96-6c4a-482a-a8e1-562680bdd963"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "de1.seliora.ru"
+    servername: "bwjhp.columbpal.ru"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8"
-      short-id: "7f3a9c1e5b8d2460"
+      public-key: "e7l3pSGpDItm7X8B22Cz_9dsJe_3Ari0zfBJa2-syho"
+      short-id: "5365e0742b59048d"
     network: "tcp"
-  - name: "🇹🇷 Турция | 🔗 Каскад [#РКП]"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
     type: "vless"
-    server: "136.234.21.171"
-    port: 58556
-    uuid: "6289c848-d920-4fc2-a965-756a988d1cf4"
+    server: "5.35.82.51"
+    port: 443
+    uuid: "1d1b8a96-6c4a-482a-a8e1-562680bdd963"
     udp: true
     tls: true
-    servername: "a13924t.de24.hopnode.icu"
+    flow: "xtls-rprx-vision"
+    servername: "xptnh.columbpal.ru"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "lvc69X0urp7tW9BnORBQpzYoQ5-xkjkUOVu3Eq7tUQM"
-      short-id: "2eb11e9d739cf7af"
+      public-key: "TypkMs7c5tM_U2TfWtY5ANuFcsr-82w_hS_xSXhzIEA"
+      short-id: "18a57b91fb795b36"
     network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -61,13 +47,75 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "82.202.180.130"
+    port: 443
+    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
+    udp: true
+    tls: true
+    servername: "api-05.maxcdn.lc"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
+      short-id: "316d0a3751f3122d"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "188.225.62.52"
+    port: 443
+    uuid: "b6db54cb-d339-48e4-ad8b-29939adb3222"
+    udp: true
+    tls: true
+    servername: "columbpal.ru"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/cloudplay/session/connect"
+      headers:
+        Host: "columbpal.ru"
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "vless"
+    server: "94.26.228.100"
+    port: 443
+    uuid: "faae864d-78a0-4b4e-a081-f33d84387715"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "s6.yastatic.sbs"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "x4zdsxwfI9DpYK90CIBLJCr1EL3dOOPioZG1leNpEU8"
+      short-id: "3e509156dbc29b82"
+    network: "tcp"
+  - name: "🇷🇺 Россия [#РКП] #2"
+    type: "trojan"
+    server: "185.86.145.142"
+    port: 10458
+    password: "7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr"
+    udp: true
+    sni: "ru1.quickgo.cc"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇷🇺 Россия [#РКП]"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-      - "🇹🇷 Турция | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+      - "🇷🇺 Россия [#РКП]"
+      - "🇷🇺 Россия [#РКП] #2"
 rules:
   - MATCH,PROXY
