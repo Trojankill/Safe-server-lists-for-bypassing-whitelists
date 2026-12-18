@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 04:45:57 UTC
+# 2026-12-18 05:00:58 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -25,7 +25,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -34,21 +34,6 @@ proxies:
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
   - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "entry17.hagrid-connected.com"
-    port: 443
-    uuid: "5ae2784f-faf8-2139-aadb-fce8f0a94f2a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "entry17.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇫🇮 Finland | 🌐 | [*CIDR]"
     type: "vless"
     server: "service.13sub.top"
     port: 2053
@@ -63,39 +48,7 @@ proxies:
       public-key: "Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ"
       short-id: "a552d938ab06951e"
     network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR]"
-    type: "vless"
-    server: "rusnano-edge.top"
-    port: 443
-    uuid: "b316d5e1-e72d-40a3-b76f-ed20ad6bdc1b"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api.kieselgarten.top"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇱 | [*CIDR]"
-    type: "vless"
-    server: "columbpal.ru"
-    port: 443
-    uuid: "b6db54cb-d339-48e4-ad8b-29939adb3222"
-    udp: true
-    tls: true
-    servername: "columbpal.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/cloudplay/session/connect"
-      headers:
-        Host: "columbpal.ru"
-  - name: "🇷🇺 Russia [*CIDR] VK"
+  - name: "🇷🇺 Russia | [*CIDR] VK"
     type: "trojan"
     server: "185.86.145.142"
     port: 10458
@@ -106,7 +59,7 @@ proxies:
       - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
-  - name: "🇷🇺 Russia [*CIDR] VK #2"
+  - name: "🇷🇺 Russia | [*CIDR] VK #2"
     type: "trojan"
     server: "suzdal-divan.xrent.cloud"
     port: 10458
@@ -115,7 +68,7 @@ proxies:
     sni: "ru1.quickgo.cc"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
 proxy-groups:
   - name: PROXY
@@ -124,10 +77,7 @@ proxy-groups:
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
       - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🇫🇮 Finland | 🌐 | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🌐 Anycast-IP | 🇩🇪 🇳🇱 | [*CIDR]"
-      - "🇷🇺 Russia [*CIDR] VK"
-      - "🇷🇺 Russia [*CIDR] VK #2"
+      - "🇷🇺 Russia | [*CIDR] VK"
+      - "🇷🇺 Russia | [*CIDR] VK #2"
 rules:
   - MATCH,PROXY
