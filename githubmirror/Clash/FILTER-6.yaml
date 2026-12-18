@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 14:01:06 UTC
+# 2026-12-18 14:15:35 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,22 +9,6 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
@@ -33,7 +17,23 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "94.141.162.76"
     port: 4443
@@ -42,29 +42,27 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "api-maps.yandex.ru"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE"
       short-id: "3f645109a2aeec5c"
     network: "tcp"
-  - name: "🇧🇬 Bulgaria [*CIDR]"
+  - name: "🇳🇱 The Netherlands [*CIDR] #2"
     type: "hysteria2"
-    server: "189.74.114.179"
+    server: "189.74.114.211"
     port: 54183
-    password: "c1189864-c27f-45d3-bbce-a8e9b4173b2e"
+    password: "989c4c82-9c3b-46e3-8317-dfbdf35124df"
     udp: true
     sni: "volgawavegrid.top"
-    alpn:
-      - "h3"
     skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR] #2"
 rules:
   - MATCH,PROXY

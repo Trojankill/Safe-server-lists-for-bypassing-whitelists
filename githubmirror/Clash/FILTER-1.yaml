@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 14:01:07 UTC
+# 2026-12-18 14:15:36 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -46,6 +46,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "glush.pl.wifi.v1"
+  - name: "🇷🇴 Румыния | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "45.90.247.247"
+    port: 8443
+    uuid: "fb3b675f-8b0a-4a94-8e86-00017585508b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fast-speed.online"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "qAdvhy4qsi8Puo9Usbo5ijLuBq3G0F0r6PsnNEh0S1g"
+      short-id: "7c3f9a21"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
@@ -53,5 +68,6 @@ proxy-groups:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+      - "🇷🇴 Румыния | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
