@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 00:45:36 UTC
+# 2026-12-18 01:01:07 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -17,7 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -25,7 +25,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -33,52 +33,52 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
     type: "vless"
-    server: "185.86.144.239"
+    server: "entry17.hagrid-connected.com"
     port: 443
-    uuid: "42d73cb9-aba1-480c-b2e0-240d99f30915"
+    uuid: "5ae2784f-faf8-2136-aadb-fce8f0a94f2a"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "media.saimaaframes.org"
+    servername: "entry17.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk"
-      short-id: "06ed416aa320c622"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK #2"
+  - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
     type: "vless"
-    server: "90.156.218.248"
+    server: "entry17.hagrid-connected.com"
     port: 443
-    uuid: "42d73cb9-aba1-480c-b2e0-240d99f30915"
+    uuid: "5ae2784f-faf8-2139-aadb-fce8f0a94f2a"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "prints.saimaaframes.org"
-    client-fingerprint: "android"
+    servername: "entry17.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "edge"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk"
-      short-id: "06ed416aa320c622"
     network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR] VK"
     type: "vless"
-    server: "45.66.12.59"
-    port: 10001
-    uuid: "5b422ca3-79c1-489e-bf54-f9cfa937749d"
+    server: "213.219.212.164"
+    port: 80
+    uuid: "ba7c789f-cb86-474a-a765-d3fc1465faf9"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "de1.seliora.ru"
-    client-fingerprint: "android"
+    servername: "de.drom-buy.help"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "edge"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8"
-      short-id: "7f3a9c1e5b8d2460"
     network: "tcp"
-  - name: "🇷🇺 Russia | [*CIDR] VK"
+  - name: "🇷🇺 Russia [*CIDR] VK"
     type: "trojan"
     server: "185.86.145.142"
     port: 10458
@@ -89,7 +89,7 @@ proxies:
       - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
-  - name: "🇷🇺 Russia | [*CIDR] VK #2"
+  - name: "🇷🇺 Russia | [*CIDR] VK"
     type: "trojan"
     server: "suzdal-divan.xrent.cloud"
     port: 10458
@@ -98,7 +98,7 @@ proxies:
     sni: "ru1.quickgo.cc"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "safari"
     skip-cert-verify: false
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "hysteria2"
@@ -110,17 +110,26 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
+  - name: "🇳🇱 The Netherlands [*CIDR] #2"
+    type: "hysteria2"
+    server: "189.74.114.211"
+    port: 54183
+    password: "018cf824-0dc2-4d93-90a4-9c1ae37004c0"
+    udp: true
+    sni: "volgawavegrid.top"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway | [*CIDR]"
-      - "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK #2"
-      - "🇩🇪 Germany | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
+      - "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR] VK"
+      - "🇷🇺 Russia [*CIDR] VK"
       - "🇷🇺 Russia | [*CIDR] VK"
-      - "🇷🇺 Russia | [*CIDR] VK #2"
       - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR] #2"
 rules:
   - MATCH,PROXY
