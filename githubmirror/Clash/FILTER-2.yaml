@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 21:15:39 UTC
+# 2026-12-18 21:30:52 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,7 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -25,7 +25,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -33,75 +33,27 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇵🇱 Poland | [*CIDR]"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
     type: "vless"
-    server: "37.143.15.213"
+    server: "176.108.241.207"
     port: 443
-    uuid: "719017e7-b6bd-4ee3-8639-a81214a300b7"
+    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
     udp: true
     tls: true
-    servername: "node107.rushtaxi.ru"
-    alpn:
-      - "h2"
-      - "http/1.1"
+    flow: "xtls-rprx-vision"
+    servername: "ae1.nfnpx.online"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
-    type: "vless"
-    server: "185.86.147.76"
-    port: 443
-    uuid: "9daf6e25-8a1c-4887-a69f-4d2b80e40e02"
-    udp: true
-    tls: true
-    servername: "node227.rushtaxi.ru"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇺🇸 United States | [*CIDR] VK"
-    type: "trojan"
-    server: "185.86.145.143"
-    port: 443
-    password: "Hqd3cnf0eEqUCa1tAfHtyNG_x0vfQD"
-    udp: true
-    sni: "node229.overgroup.cloud"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.179"
-    port: 54183
-    password: "1927605e-0956-4693-bab1-9f083afb8ee6"
-    udp: true
-    sni: "volgawavegrid.top"
-    skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR] #2"
-    type: "hysteria2"
-    server: "189.74.114.179"
-    port: 54183
-    password: "d8f09ff7-4b7e-40b7-b1ee-98a2200a1faa"
-    udp: true
-    sni: "volgawavegrid.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
+    reality-opts:
+      public-key: "dXE5v17-DZRQINbMF3MKScHYtw9HG6G6M8i2dvNp3g4"
+      short-id: "c913b4746db7a8e9"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇵🇱 Poland | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR] VK"
-      - "🇺🇸 United States | [*CIDR] VK"
-      - "🇧🇬 Bulgaria [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR] #2"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR]"
 rules:
   - MATCH,PROXY
