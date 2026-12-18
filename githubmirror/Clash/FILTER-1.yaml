@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-18 13:30:51 UTC
+# 2026-12-18 13:45:36 UTC
 proxies:
   - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -31,11 +31,27 @@ proxies:
       public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
       short-id: "8e9a2ce5d3aafcbd"
     network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "168.113.139.107"
+    port: 443
+    uuid: "d7bf61ac-7bef-452e-9359-c09cb53a25a4"
+    udp: true
+    tls: true
+    servername: "fenjournal.novacelestia.live"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "glush.pl.wifi.v1"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
 rules:
   - MATCH,PROXY
