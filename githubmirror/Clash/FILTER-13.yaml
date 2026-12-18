@@ -1,22 +1,24 @@
 # clash/mihomo subscription
-# 2026-12-18 23:01:14 UTC
+# 2026-12-18 23:15:53 UTC
 proxies:
-  - name: "🌐 [WL] Сервер 22"
+  - name: "🇷🇺 [WL] Сервер 76"
     type: "vless"
-    server: "159.194.229.179"
+    server: "cdn.dobrotogether.fun"
     port: 443
-    uuid: "110bbb92-bdb1-4970-8989-7b2c6e5a1762"
+    uuid: "00000000-0000-0001-0000-000000000000"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "static.rutube.ru"
-    client-fingerprint: "firefox"
+    servername: "cdn.dobrotogether.fun"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-      short-id: "00000000"
-    network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 12"
+    network: "ws"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
+  - name: "🇺🇸 [WL] Сервер 14"
     type: "vless"
     server: "185.95.231.156"
     port: 443
@@ -31,7 +33,22 @@ proxies:
       public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
       short-id: "a3a578ab"
     network: "tcp"
-  - name: "🇩🇪 [WL] Сервер 43"
+  - name: "🇩🇪 [WL] Сервер 82"
+    type: "vless"
+    server: "88.216.190.245"
+    port: 443
+    uuid: "1faf34a0-4182-73c4-9db7-545d5ed49723"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "usw.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ"
+      short-id: "3c49"
+    network: "tcp"
+  - name: "🇩🇪 [WL] Сервер 49"
     type: "vless"
     server: "157.22.192.233"
     port: 443
@@ -46,7 +63,7 @@ proxies:
       public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
       short-id: "843f1527bf032568"
     network: "tcp"
-  - name: "🇳🇱 [WL] Сервер 33"
+  - name: "🇳🇱 [WL] Сервер 39"
     type: "vless"
     server: "91.238.123.35"
     port: 443
@@ -60,52 +77,7 @@ proxies:
       public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
       short-id: "3c32e1d148f1b29c"
     network: "tcp"
-  - name: "🇳🇱 [WL] Сервер 8"
-    type: "vless"
-    server: "188.225.84.213"
-    port: 443
-    uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "dzen.ru"
-    client-fingerprint: "safari"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM"
-      short-id: "4e61dc657dc27e0a"
-    network: "tcp"
-  - name: "🇳🇱 [WL] Сервер 9"
-    type: "vless"
-    server: "188.225.84.213"
-    port: 443
-    uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "5post-gate.x5.ru"
-    client-fingerprint: "safari"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "gXCfP13vkFzfDigimQF9xmZWKFDXuJCyAZaBYbhyvT0"
-      short-id: "7ff3898f"
-    network: "tcp"
-  - name: "🇯🇵 [WL] Сервер 87"
-    type: "vless"
-    server: "188.120.225.85"
-    port: 41448
-    uuid: "3f65c8c2-43e1-4552-89f1-912fa683ad41"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.booking.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I"
-      short-id: "09f696119a54ea3c"
-    network: "tcp"
-  - name: "🇨🇭 [WL] Сервер 24"
+  - name: "🇨🇭 [WL] Сервер 30"
     type: "vless"
     server: "ch3.skskks.top"
     port: 8443
@@ -121,7 +93,24 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: ""
-  - name: "🇩🇪 [WL] Сервер 38"
+  - name: "🇩🇪 [WL] Сервер 7"
+    type: "vless"
+    server: "45.9.24.11"
+    port: 443
+    uuid: "60de66e0-c6e2-486a-9201-77e377a2818b"
+    udp: true
+    tls: true
+    servername: "rpc.vostok-erp.com"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/checkout/step/Et5l3j_oonLW"
+      headers:
+        Host: "rpc.vostok-erp.com"
+  - name: "🇩🇪 [WL] Сервер 44"
     type: "vless"
     server: "45.8.146.172"
     port: 443
@@ -136,7 +125,7 @@ proxies:
       public-key: "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg"
       short-id: "f78bf48629ccc913"
     network: "tcp"
-  - name: "🇳🇱 [WL] Сервер 11"
+  - name: "🇳🇱 [WL] Сервер 13"
     type: "vless"
     server: "94.141.162.76"
     port: 4443
@@ -151,7 +140,7 @@ proxies:
       public-key: "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE"
       short-id: "3f645109a2aeec5c"
     network: "tcp"
-  - name: "🇩🇪 [WL] Сервер 79"
+  - name: "🇩🇪 [WL] Сервер 92"
     type: "vless"
     server: "212.109.218.189"
     port: 443
@@ -160,13 +149,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.lenovo.com"
-    client-fingerprint: "safari"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE"
       short-id: "0c203e78519eb899"
     network: "tcp"
-  - name: "🇳🇱 [WL] Сервер 78"
+  - name: "🇳🇱 [WL] Сервер 88"
     type: "vless"
     server: "91.132.190.191"
     port: 443
@@ -181,7 +170,7 @@ proxies:
       public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
       short-id: "793396d68d218397"
     network: "tcp"
-  - name: "🇵🇱 [WL] Сервер 81"
+  - name: "🌐 [WL] Сервер 102"
     type: "vless"
     server: "188.130.233.23"
     port: 8506
@@ -196,7 +185,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇬🇧 [WL] Сервер 88"
+  - name: "🇬🇧 [WL] Сервер 112"
     type: "vless"
     server: "50.7.192.100"
     port: 443
@@ -211,7 +200,7 @@ proxies:
       public-key: "_3yUdYccu9XOJN0qBofCGJd8cx_2NPJaJs4cZSvwhnk"
       short-id: "938f1d68457893ec"
     network: "tcp"
-  - name: "🇩🇪 [WL] Сервер 82"
+  - name: "🇩🇪 [WL] Сервер 103"
     type: "vless"
     server: "64.188.83.213"
     port: 443
@@ -226,7 +215,22 @@ proxies:
       public-key: "XOqEvDIezC9Jgyz19k6UKAkGTrdPZXV6RSGuFCb4lwY"
       short-id: "940f44084d52df"
     network: "tcp"
-  - name: "🇫🇷 [WL] Сервер 7"
+  - name: "🇵🇱 [WL] Сервер 90"
+    type: "vless"
+    server: "87.242.127.51"
+    port: 12496
+    uuid: "a59b0fe9-0a8f-4582-89a1-acf4a5044dd7"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "pl29.static-s3.org"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
+      short-id: "8e9a2ce5d3aafcbd"
+    network: "tcp"
+  - name: "🇫🇷 [WL] Сервер 21"
     type: "vless"
     server: "82.202.180.130"
     port: 443
@@ -234,7 +238,7 @@ proxies:
     udp: true
     tls: true
     servername: "api-05.maxcdn.lc"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
@@ -242,7 +246,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇵🇱 [WL] Сервер 83"
+  - name: "🇵🇱 [WL] Сервер 89"
     type: "vless"
     server: "87.242.127.51"
     port: 12496
@@ -257,7 +261,7 @@ proxies:
       public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
       short-id: "8e9a2ce5d3aafcbd"
     network: "tcp"
-  - name: "🇱🇹 [WL] Сервер 36"
+  - name: "🇱🇹 [WL] Сервер 42"
     type: "vless"
     server: "157.22.192.234"
     port: 443
@@ -272,7 +276,22 @@ proxies:
       public-key: "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg"
       short-id: "14b06766e0c1d3b2"
     network: "tcp"
-  - name: "🇫🇷 [WL] Сервер 77"
+  - name: "🇨🇭 [WL] Сервер 5"
+    type: "vless"
+    server: "78.159.245.97"
+    port: 2096
+    uuid: "e03ff313-d29a-4fb2-8fae-4461617524f4"
+    udp: true
+    tls: true
+    servername: "id.vk.com"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇫🇷 [WL] Сервер 91"
     type: "vless"
     server: "45.8.147.155"
     port: 443
@@ -304,7 +323,7 @@ proxies:
       path: "/api/v2/events"
       headers:
         Host: "smallyak.com"
-  - name: "🇺🇸 [WL] Сервер 58"
+  - name: "🇺🇸 [WL] Сервер 65"
     type: "vmess"
     server: "185.215.133.15"
     port: 11371
@@ -316,7 +335,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 50"
+  - name: "🇵🇹 [WL] Сервер 60"
     type: "vmess"
     server: "185.222.203.6"
     port: 11371
@@ -328,7 +347,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 64"
+  - name: "🇵🇹 [WL] Сервер 69"
     type: "vmess"
     server: "185.222.203.8"
     port: 1270
@@ -340,7 +359,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 71"
+  - name: "🇺🇸 [WL] Сервер 79"
     type: "vmess"
     server: "185.242.5.122"
     port: 1270
@@ -352,7 +371,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇸🇰 [WL] Сервер 13"
+  - name: "🇸🇰 [WL] Сервер 15"
     type: "vmess"
     server: "217.79.119.67"
     port: 1270
@@ -364,7 +383,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 66"
+  - name: "🇮🇩 [WL] Сервер 73"
     type: "vmess"
     server: "87.229.48.6"
     port: 11371
@@ -376,7 +395,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 65"
+  - name: "🇮🇩 [WL] Сервер 72"
     type: "vmess"
     server: "87.229.48.6"
     port: 11371
@@ -388,36 +407,57 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
+  - name: "🇱🇹 [WL] Сервер 23"
+    type: "hysteria2"
+    server: "158.160.143.248"
+    port: 7777
+    password: "b332ac2f-9cf4-43ca-ad57-191c52b8ca5f"
+    udp: true
+    sni: "wl2.axiomahub.win"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇱🇹 [WL] Сервер 24"
+    type: "hysteria2"
+    server: "wl2.axiomahub.win"
+    port: 7777
+    password: "b332ac2f-9cf4-43ca-ad57-191c52b8ca5f"
+    udp: true
+    sni: "wl2.axiomahub.win"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 [WL] Сервер 22"
-      - "🇺🇸 [WL] Сервер 12"
-      - "🇩🇪 [WL] Сервер 43"
-      - "🇳🇱 [WL] Сервер 33"
-      - "🇳🇱 [WL] Сервер 8"
-      - "🇳🇱 [WL] Сервер 9"
-      - "🇯🇵 [WL] Сервер 87"
-      - "🇨🇭 [WL] Сервер 24"
-      - "🇩🇪 [WL] Сервер 38"
-      - "🇳🇱 [WL] Сервер 11"
-      - "🇩🇪 [WL] Сервер 79"
-      - "🇳🇱 [WL] Сервер 78"
-      - "🇵🇱 [WL] Сервер 81"
-      - "🇬🇧 [WL] Сервер 88"
+      - "🇷🇺 [WL] Сервер 76"
+      - "🇺🇸 [WL] Сервер 14"
       - "🇩🇪 [WL] Сервер 82"
-      - "🇫🇷 [WL] Сервер 7"
-      - "🇵🇱 [WL] Сервер 83"
-      - "🇱🇹 [WL] Сервер 36"
-      - "🇫🇷 [WL] Сервер 77"
+      - "🇩🇪 [WL] Сервер 49"
+      - "🇳🇱 [WL] Сервер 39"
+      - "🇨🇭 [WL] Сервер 30"
+      - "🇩🇪 [WL] Сервер 7"
+      - "🇩🇪 [WL] Сервер 44"
+      - "🇳🇱 [WL] Сервер 13"
+      - "🇩🇪 [WL] Сервер 92"
+      - "🇳🇱 [WL] Сервер 88"
+      - "🌐 [WL] Сервер 102"
+      - "🇬🇧 [WL] Сервер 112"
+      - "🇩🇪 [WL] Сервер 103"
+      - "🇵🇱 [WL] Сервер 90"
+      - "🇫🇷 [WL] Сервер 21"
+      - "🇵🇱 [WL] Сервер 89"
+      - "🇱🇹 [WL] Сервер 42"
+      - "🇨🇭 [WL] Сервер 5"
+      - "🇫🇷 [WL] Сервер 91"
       - "🇷🇺 [WL] Сервер 1"
-      - "🇺🇸 [WL] Сервер 58"
-      - "🇵🇹 [WL] Сервер 50"
-      - "🇵🇹 [WL] Сервер 64"
-      - "🇺🇸 [WL] Сервер 71"
-      - "🇸🇰 [WL] Сервер 13"
-      - "🇮🇩 [WL] Сервер 66"
-      - "🇮🇩 [WL] Сервер 65"
+      - "🇺🇸 [WL] Сервер 65"
+      - "🇵🇹 [WL] Сервер 60"
+      - "🇵🇹 [WL] Сервер 69"
+      - "🇺🇸 [WL] Сервер 79"
+      - "🇸🇰 [WL] Сервер 15"
+      - "🇮🇩 [WL] Сервер 73"
+      - "🇮🇩 [WL] Сервер 72"
+      - "🇱🇹 [WL] Сервер 23"
+      - "🇱🇹 [WL] Сервер 24"
 rules:
   - MATCH,PROXY
