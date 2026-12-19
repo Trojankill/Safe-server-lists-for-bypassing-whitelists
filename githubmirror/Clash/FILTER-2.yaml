@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-19 03:16:00 UTC
+# 2026-12-19 03:31:05 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,7 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -25,7 +25,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -33,27 +33,102 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR]"
     type: "vless"
-    server: "176.108.241.207"
-    port: 443
-    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
+    server: "213.171.26.214"
+    port: 80
+    uuid: "2b13caf5-073d-4e98-8026-0c613ad6324e"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "ae1.nfnpx.online"
+    servername: "de.drom-buy.help"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+    type: "vless"
+    server: "178.217.98.139"
+    port: 443
+    uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "dzen.ru"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "dXE5v17-DZRQINbMF3MKScHYtw9HG6G6M8i2dvNp3g4"
-      short-id: "c913b4746db7a8e9"
+      public-key: "1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0"
+      short-id: "4aedd39bbafa2957"
     network: "tcp"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "vless"
+    server: "194.135.23.156"
+    port: 3746
+    uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "e4.vertexcdn.top"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig"
+      short-id: "fc8ad4c8bcdf2be7"
+    network: "tcp"
+  - name: "🇷🇺 Russia | [*CIDR]"
+    type: "vless"
+    server: "az-ru.anti-zapret.com"
+    port: 443
+    uuid: "9d4683bb-2bf0-449e-a1c5-6eb6ccf9e061"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ru.srv.anti-zapret.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY"
+      short-id: "58fbcddfaae3ade9"
+    network: "tcp"
+  - name: "🇷🇺 Russia [*CIDR]"
+    type: "vless"
+    server: "az-ru.anti-zapret.com"
+    port: 443
+    uuid: "9d4683bb-2bf0-449e-a1c5-6eb6ccf9e061"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ru.srv.anti-zapret.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY"
+      short-id: "cbb0a5c1dc905505"
+    network: "tcp"
+  - name: "🇱🇹 Lithuania [*CIDR] YA"
+    type: "hysteria2"
+    server: "158.160.143.248"
+    port: 7777
+    password: "b332ac2f-9cf4-43ca-ad57-191c52b8ca5f"
+    udp: true
+    sni: "wl2.axiomahub.win"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR]"
       - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇷🇺 Russia | [*CIDR]"
+      - "🇷🇺 Russia [*CIDR]"
+      - "🇱🇹 Lithuania [*CIDR] YA"
 rules:
   - MATCH,PROXY
