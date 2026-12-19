@@ -1,98 +1,70 @@
 # clash/mihomo subscription
-# 2026-12-19 12:45:56 UTC
+# 2026-12-19 13:00:56 UTC
 proxies:
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "147.45.212.189"
-    port: 9471
-    uuid: "33483692-86f7-481d-9d2c-c7528fa584af"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    servername: "videostream.dotameridian.com"
-    alpn:
-      - "h2"
+    servername: "dl.google.com"
     client-fingerprint: "edge"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇰🇿 Kazakhstan [*CIDR]"
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway | [*CIDR]"
     type: "vless"
-    server: "82.202.157.252"
-    port: 443
-    uuid: "4c3cff55-ea35-487a-88de-074abff4b483"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "kz.greatecloud.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇰🇿 Kazakhstan [*CIDR] #2"
-    type: "vless"
-    server: "82.202.157.252"
-    port: 443
-    uuid: "69cfd1c8-4c62-4f97-85f7-877a63d5a6e4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "kz.greatecloud.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇩🇪 Germany | 🌐 [*CIDR]"
-    type: "vless"
-    server: "45.151.182.110"
-    port: 443
-    uuid: "89f9270f-e8c7-2135-a233-3057be690f15"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "entry16.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇧🇾 Belarus [*CIDR]"
-    type: "vless"
-    server: "176.109.108.159"
-    port: 443
-    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "by2.nfnpx.online"
+    servername: "dl.google.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8"
-      short-id: "105c8ced5e3ffd65"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇺🇸 United States | [*CIDR] VK"
+    type: "vless"
+    server: "185.130.114.37"
+    port: 443
+    uuid: "ea81b176-a5fa-46d2-886b-29122edf515c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "magnolia.gaznw.my"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU"
+      short-id: "46da9a2868751b85"
     network: "tcp"
   - name: "🇧🇬 Bulgaria [*CIDR]"
     type: "hysteria2"
     server: "189.74.114.179"
     port: 54183
-    password: "a53c42e5-6cce-4238-b894-bf6fa67a410c"
+    password: "76815030-7903-4d79-9c6d-aefb04ec6298"
     udp: true
     sni: "edge.rivenelo.top"
+    alpn:
+      - "h3"
     skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🇰🇿 Kazakhstan [*CIDR]"
-      - "🇰🇿 Kazakhstan [*CIDR] #2"
-      - "🇩🇪 Germany | 🌐 [*CIDR]"
-      - "🇧🇾 Belarus [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR] VK"
       - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
