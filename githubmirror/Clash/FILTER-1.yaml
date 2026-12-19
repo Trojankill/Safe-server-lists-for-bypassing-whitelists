@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-19 08:45:37 UTC
+# 2026-12-19 09:01:00 UTC
 proxies:
   - name: "🏴 Неизвестный [#РКП]"
     type: "vless"
@@ -15,6 +15,36 @@ proxies:
     reality-opts:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
       short-id: "00000000"
+    network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.130.231.151"
+    port: 443
+    uuid: "145099d6-7570-2139-bdc9-d9c384715a53"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "entry15.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.68.220.238"
+    port: 443
+    uuid: "188f83ee-2c07-410e-b4fa-186cd4e85c19"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "tea-notes.online"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do"
+      short-id: "9b4763fb945788d6"
     network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -122,6 +152,36 @@ proxies:
       public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
       short-id: "793396d68d218397"
     network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "188.130.139.13"
+    port: 8506
+    uuid: "878df5a3-3743-433b-b8cf-8120fc62000b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "figuno.karzino-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇦🇪 ОАЭ | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "176.108.241.207"
+    port: 443
+    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ae1.nfnpx.online"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "dXE5v17-DZRQINbMF3MKScHYtw9HG6G6M8i2dvNp3g4"
+      short-id: "c913b4746db7a8e9"
+    network: "tcp"
   - name: "🏴 Неизвестный [#РКП] #2"
     type: "vless"
     server: "87.242.127.51"
@@ -136,6 +196,21 @@ proxies:
     reality-opts:
       public-key: "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ"
       short-id: "8e9a2ce5d3aafcbd"
+    network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "188.130.231.151"
+    port: 443
+    uuid: "cf45fd21-ef73-2139-aa58-9b9fd17ed48c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "entry15.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
     network: "tcp"
   - name: "🇺🇸 США | 🔗 Каскад [#РКП] #2"
     type: "vless"
@@ -195,6 +270,8 @@ proxy-groups:
     type: select
     proxies:
       - "🏴 Неизвестный [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇯🇵 Япония | 🔗 Каскад [#РКП]"
@@ -202,7 +279,10 @@ proxy-groups:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
+      - "🇦🇪 ОАЭ | 🔗 Каскад [#РКП]"
       - "🏴 Неизвестный [#РКП] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
