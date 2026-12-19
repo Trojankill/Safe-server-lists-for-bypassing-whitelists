@@ -1,74 +1,42 @@
 # clash/mihomo subscription
-# 2026-12-19 08:30:51 UTC
+# 2026-12-19 08:45:36 UTC
 proxies:
-  - name: "🇺🇸 United States [*CIDR]"
-    type: "vless"
-    server: "136.234.21.166"
-    port: 22436
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "8cc3e3t.us14.garnetvale.icu"
-    client-fingerprint: "safari"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI"
-      short-id: "0fce982486ad9e62"
-    network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "136.234.21.166"
-    port: 22436
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    udp: true
-    tls: true
-    servername: "a67a39g.us14.garnetvale.icu"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs"
-      short-id: "28b99a1914c6d218"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "27275890f08a"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "176.108.248.3"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "ios"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇧🇾 Belarus [*CIDR]"
+    type: "vless"
+    server: "176.109.108.159"
     port: 443
     uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "no1.nfnpx.online"
-    client-fingerprint: "firefox"
+    servername: "by2.nfnpx.online"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
-      public-key: "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ"
-      short-id: "80658c8c412c90a1"
-    network: "tcp"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "213.171.31.35"
-    port: 443
-    uuid: "e8c85102-5378-47cd-bfa2-055e223879c7"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fl.greatecloud.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
+      public-key: "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8"
+      short-id: "105c8ced5e3ffd65"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇧🇾 Belarus [*CIDR]"
 rules:
   - MATCH,PROXY
