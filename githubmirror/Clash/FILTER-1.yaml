@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-19 15:30:48 UTC
+# 2026-12-19 15:45:37 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -196,6 +196,36 @@ proxies:
       public-key: "eWazTVmXS2SLTeMs_bfJdBVK5invWWS3V_aJy6ShhnU"
       short-id: "7b85f2b00fb5d216"
     network: "tcp"
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "37.9.4.238"
+    port: 8443
+    uuid: "e82ab72c-ba26-4da8-8824-0c956e83151b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ottera.icu"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "6NzW38186YTABSjxD7AZClyabHuDWeI4cdW2SYPqnRQ"
+      short-id: "e6a84729d3e06a2e"
+    network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
+    type: "vless"
+    server: "46.254.17.182"
+    port: 443
+    uuid: "e82ab72c-ba26-4da8-8824-0c956e83151b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "strogo.icu"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "pidTHXucHTes-xynkTwLAmXy-yZ6asEnlsWuS9V0WGU"
+      short-id: "e47b859b73501973"
+    network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "45.8.147.155"
@@ -219,6 +249,36 @@ proxies:
     udp: true
     sni: "8cc3e3t.us12.safetunn.shop"
     skip-cert-verify: false
+  - name: "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
+    type: "hysteria2"
+    server: "194.156.118.130"
+    port: 8443
+    password: "941930cb-fbc1-4f0e-8971-2f629d98f187"
+    udp: true
+    sni: "194-156-118-130.sslip.io"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇦🇲 Армения | 🔗 Каскад [#РКП]"
+    type: "hysteria2"
+    server: "84.54.57.213"
+    port: 24517
+    password: "941930cb-fbc1-4f0e-8971-2f629d98f187"
+    udp: true
+    sni: "84-54-57-213.sslip.io"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇸🇬 Сингапур | 🔗 Каскад [#РКП]"
+    type: "hysteria2"
+    server: "84.54.57.213"
+    port: 24520
+    password: "941930cb-fbc1-4f0e-8971-2f629d98f187"
+    udp: true
+    sni: "84-54-57-213.sslip.io"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -236,7 +296,12 @@ proxy-groups:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #4"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
+      - "🇵🇱 Польша | 🔗 Каскад [#РКП] #5"
+      - "🇦🇲 Армения | 🔗 Каскад [#РКП]"
+      - "🇸🇬 Сингапур | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
