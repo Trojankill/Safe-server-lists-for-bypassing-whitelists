@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-19 21:15:56 UTC
+# 2026-12-19 21:30:47 UTC
 proxies:
+  - name: "Russia | balancer.fast1984.io | GRPC | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "46.19.64.16"
+    port: 31444
+    uuid: "07a6d1d9-5bcd-4828-a8ff-74dd1a0e5aee"
+    udp: true
+    tls: true
+    servername: "balancer.fast1984.io"
+    alpn:
+      - "h2"
+    client-fingerprint: "ios"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "reserve-grpc"
   - name: "Russia | static.rutube.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "159.194.229.179"
@@ -137,7 +152,7 @@ proxies:
       public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
       short-id: "82ac653a007b1ae8"
     network: "tcp"
-  - name: "United States | www.ya.ru | TCP | [#LSO - #LinSpisokObhod]"
+  - name: "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod] #2"
     type: "vless"
     server: "5.161.18.186"
     port: 443
@@ -151,6 +166,21 @@ proxies:
     reality-opts:
       public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
       short-id: "82ac653a007b1ae8"
+    network: "tcp"
+  - name: "Russia | dev.max.ru | TCP | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "185.86.145.90"
+    port: 443
+    uuid: "4c4fe967-fe75-4345-aaef-1b43f21e0e7c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "dev.max.ru"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "T7gnx_q-1m5tXh0nNQrURbh_FYmlT4KtrB5uvSEJUBQ"
+      short-id: "a516a57806be5ca5"
     network: "tcp"
   - name: "The Netherlands | platform-api.max.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -166,36 +196,6 @@ proxies:
     reality-opts:
       public-key: "Gtz3xOdQdWSocdx4NNie6s-bsa9VDiG6thqanJ4h31s"
       short-id: "6f3332a09b0ab6d1"
-    network: "tcp"
-  - name: "Russia | www.samsung.com | unknown | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "5.45.82.232"
-    port: 8443
-    uuid: "70de51bd-7885-4713-bb7c-66dd3d86f0ad"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.samsung.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "cI2DaXzYswTm8NQVHgtzYgjMb7PHIvzTfE5Ac4UZkiA"
-      short-id: "3e49dc6578160e8d"
-    network: "tcp"
-  - name: "Austria | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "85.192.27.148"
-    port: 4443
-    uuid: "8182a5f5-f32c-47de-ac38-010e8681d7cb"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api-maps.yandex.ru"
-    client-fingerprint: "safari"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE"
-      short-id: "3f645109a2aeec5c"
     network: "tcp"
   - name: "Germany | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -257,21 +257,6 @@ proxies:
       public-key: "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE"
       short-id: "0c203e78519eb899"
     network: "tcp"
-  - name: "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod] #2"
-    type: "vless"
-    server: "91.132.190.191"
-    port: 443
-    uuid: "86fc90d5-67de-46cb-b1b9-c98067c80df9"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.wildberries.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
-      short-id: "793396d68d218397"
-    network: "tcp"
   - name: "Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod] #2"
     type: "vless"
     server: "91.132.190.191"
@@ -286,6 +271,36 @@ proxies:
     reality-opts:
       public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
       short-id: "793396d68d218397"
+    network: "tcp"
+  - name: "Russia | ligastavok.ru | RAW | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "185.86.145.174"
+    port: 20004
+    uuid: "a317d10c-936a-4179-a4b2-996d258d75aa"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ligastavok.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
+    network: "tcp"
+  - name: "Russia | ligastavok.ru | unknown | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "185.86.145.174"
+    port: 20004
+    uuid: "a317d10c-936a-4179-a4b2-996d258d75aa"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ligastavok.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
     network: "tcp"
   - name: "France | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -334,23 +349,6 @@ proxies:
       public-key: "vzamP-yXZ90g63ZB2Vz9q_N-vCPTKbK2wjgj4YTrMls"
       short-id: "96b03b7e42d070a0"
     network: "tcp"
-  - name: "Russia | trx.tools | WebSocket | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "185.178.208.167"
-    port: 443
-    uuid: "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497"
-    udp: true
-    tls: true
-    servername: "trx.tools"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/partner-ddg/"
-      headers:
-        Host: "s677777.autokupol.ru"
   - name: "Russia | smallyak.com | WebSocket | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "185.86.145.118"
@@ -376,7 +374,7 @@ proxies:
     udp: true
     sni: "trojan.lso"
     skip-cert-verify: false
-  - name: "🇺🇸 [WL] Сервер 53"
+  - name: "🇺🇸 [WL] Сервер 54"
     type: "vmess"
     server: "185.215.133.15"
     port: 11371
@@ -388,7 +386,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 49"
+  - name: "🇵🇹 [WL] Сервер 57"
     type: "vmess"
     server: "185.222.203.6"
     port: 11371
@@ -400,7 +398,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 59"
+  - name: "🇵🇹 [WL] Сервер 64"
     type: "vmess"
     server: "185.222.203.8"
     port: 1270
@@ -412,7 +410,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 66"
+  - name: "🇺🇸 [WL] Сервер 76"
     type: "vmess"
     server: "185.242.5.122"
     port: 1270
@@ -424,7 +422,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 93"
+  - name: "🇺🇸 [WL] Сервер 105"
     type: "vmess"
     server: "185.242.5.218"
     port: 1270
@@ -436,7 +434,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇸🇰 [WL] Сервер 60"
+  - name: "🇸🇰 [WL] Сервер 70"
     type: "vmess"
     server: "217.79.119.67"
     port: 1270
@@ -448,7 +446,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 91"
+  - name: "🇺🇸 [WL] Сервер 97"
     type: "vmess"
     server: "38.99.82.25"
     port: 11371
@@ -460,7 +458,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇭🇺 [WL] Сервер 97"
+  - name: "🇭🇺 [WL] Сервер 98"
     type: "vmess"
     server: "87.229.35.8"
     port: 1270
@@ -472,7 +470,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 98"
+  - name: "🇮🇩 [WL] Сервер 59"
     type: "vmess"
     server: "87.229.48.6"
     port: 11371
@@ -484,7 +482,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 90"
+  - name: "🇮🇩 [WL] Сервер 95"
     type: "vmess"
     server: "87.229.48.8"
     port: 1270
@@ -512,6 +510,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "Russia | balancer.fast1984.io | GRPC | [#LSO - #LinSpisokObhod]"
       - "Russia | static.rutube.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | storage.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | vk.ru | TCP | [#LSO - #LinSpisokObhod]"
@@ -521,32 +520,31 @@ proxy-groups:
       - "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Germany | 8d3887t.nl25.h1clayd.shop | TCP | [#LSO - #LinSpisokObhod]"
       - "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod]"
-      - "United States | www.ya.ru | TCP | [#LSO - #LinSpisokObhod]"
+      - "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod] #2"
+      - "Russia | dev.max.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | platform-api.max.ru | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | www.samsung.com | unknown | [#LSO - #LinSpisokObhod]"
-      - "Austria | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Germany | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Russia | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Russia | www.lenovo.com | unknown | [#LSO - #LinSpisokObhod]"
       - "Russia | www.lenovo.com | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod] #2"
       - "Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod] #2"
+      - "Russia | ligastavok.ru | RAW | [#LSO - #LinSpisokObhod]"
+      - "Russia | ligastavok.ru | unknown | [#LSO - #LinSpisokObhod]"
       - "France | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "France | passport.yandex.ru | unknown | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | stats.vk-portal.net | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | trx.tools | WebSocket | [#LSO - #LinSpisokObhod]"
       - "Russia | smallyak.com | WebSocket | [#LSO - #LinSpisokObhod]"
       - "Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]"
-      - "🇺🇸 [WL] Сервер 53"
-      - "🇵🇹 [WL] Сервер 49"
-      - "🇵🇹 [WL] Сервер 59"
-      - "🇺🇸 [WL] Сервер 66"
-      - "🇺🇸 [WL] Сервер 93"
-      - "🇸🇰 [WL] Сервер 60"
-      - "🇺🇸 [WL] Сервер 91"
-      - "🇭🇺 [WL] Сервер 97"
-      - "🇮🇩 [WL] Сервер 98"
-      - "🇮🇩 [WL] Сервер 90"
+      - "🇺🇸 [WL] Сервер 54"
+      - "🇵🇹 [WL] Сервер 57"
+      - "🇵🇹 [WL] Сервер 64"
+      - "🇺🇸 [WL] Сервер 76"
+      - "🇺🇸 [WL] Сервер 105"
+      - "🇸🇰 [WL] Сервер 70"
+      - "🇺🇸 [WL] Сервер 97"
+      - "🇭🇺 [WL] Сервер 98"
+      - "🇮🇩 [WL] Сервер 59"
+      - "🇮🇩 [WL] Сервер 95"
       - "Подписка #LSO© Hy2: 0 [#LSO - #LinSpisokObhod]"
 rules:
   - MATCH,PROXY
