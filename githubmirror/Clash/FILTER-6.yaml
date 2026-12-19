@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-19 21:00:58 UTC
+# 2026-12-19 21:15:56 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,85 +17,60 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇵🇱 Poland [*CIDR]"
+  - name: "🇷🇺 Russia [*CIDR]"
     type: "vless"
-    server: "185.4.67.82"
-    port: 8445
-    uuid: "6b5e3bd2-a92f-42db-a4dd-0a7c7c930cba"
+    server: "116.206.95.179"
+    port: 443
+    uuid: "611f7695-ade0-48e5-89ff-ba60e8c6f164"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "www.samsung.com"
+    servername: "archive.copperfield-notes.uk"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "-s2SHiKfXMJRYizNuu8URrx6MgyoQtBJ0QAj33qMog0"
-      short-id: "f04c762307c0ba04"
+      public-key: "0cGKKovIDRVL8qLQMLHUuaNXMtnwJ2EEsMG-klavxEU"
+      short-id: "af449e32"
     network: "tcp"
-  - name: "🇸🇪 Sweden [*CIDR]"
+  - name: "🇸🇪 Sweden | [*CIDR]"
     type: "vless"
-    server: "5.45.82.232"
-    port: 8443
-    uuid: "70de51bd-7885-4713-bb7c-66dd3d86f0ad"
+    server: "195.208.94.217"
+    port: 10443
+    uuid: "611f7695-ade0-48e5-89ff-ba60e8c6f164"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.samsung.com"
-    client-fingerprint: "edge"
+    servername: "editorial.northgate-ledger.fyi"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "cI2DaXzYswTm8NQVHgtzYgjMb7PHIvzTfE5Ac4UZkiA"
-      short-id: "3e49dc6578160e8d"
-    network: "tcp"
-  - name: "🇵🇱 Poland | [*CIDR]"
-    type: "vless"
-    server: "72.56.237.246"
-    port: 9470
-    uuid: "abe0ebb4-16af-4927-9ced-b975951f7390"
-    udp: true
-    tls: true
-    servername: "photos.dotameridian.com"
-    alpn:
-      - "h2"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
+      public-key: "JEKRBzonmMeQ7SsY3Pbb9aiXur6VB370TcTgtz-h3iQ"
+      short-id: "185bf879"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
+      grpc-service-name: "cas-se"
+  - name: "🇹🇷 Turkey | 🌐 | [*CIDR]"
     type: "vless"
-    server: "189.74.114.121"
-    port: 443
-    uuid: "dde7d804-9383-4945-a66f-cdec9738215d"
+    server: "195.208.94.217"
+    port: 11443
+    uuid: "611f7695-ade0-48e5-89ff-ba60e8c6f164"
     udp: true
     tls: true
-    servername: "portal.noordeno.space"
-    alpn:
-      - "h2"
+    servername: "editorial.northgate-ledger.fyi"
     client-fingerprint: "chrome"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "9CsOtDCfzoTXEl1IpsFgW0JCPLbbLj152nWuTY7iST8"
+      short-id: "afdee9e0"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "3e99d50d5740985d"
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.179"
-    port: 54183
-    password: "d7d97a0d-b1d9-4a40-b1a9-3d754bd13784"
-    udp: true
-    sni: "edge.rivenelo.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
+      grpc-service-name: "cas-tr"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇵🇱 Poland [*CIDR]"
-      - "🇸🇪 Sweden [*CIDR]"
-      - "🇵🇱 Poland | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR]"
+      - "🇷🇺 Russia [*CIDR]"
+      - "🇸🇪 Sweden | [*CIDR]"
+      - "🇹🇷 Turkey | 🌐 | [*CIDR]"
 rules:
   - MATCH,PROXY
