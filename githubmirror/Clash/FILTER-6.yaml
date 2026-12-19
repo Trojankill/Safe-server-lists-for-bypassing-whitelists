@@ -1,53 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-19 19:30:53 UTC
+# 2026-12-19 19:45:36 UTC
 proxies:
-  - name: "🇫🇮 Finland | [*CIDR]"
-    type: "vless"
-    server: "136.234.21.167"
-    port: 21430
-    uuid: "080df59d-ad6f-4379-b7c5-426ae88621a4"
-    udp: true
-    tls: true
-    servername: "3654ecg.fi7.lindqvist.icu"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "8x_fSaJJ8swtsnA_mE9hIkNDtKXwkjezZokIXQIuy1U"
-      short-id: "e9ee1fd56366a36f"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "540abbb76c85"
-  - name: "🇫🇮 Finland | [*CIDR] #2"
-    type: "vless"
-    server: "136.234.21.167"
-    port: 21430
-    uuid: "080df59d-ad6f-4379-b7c5-426ae88621a4"
-    udp: true
-    tls: true
-    servername: "6ff5f9t.fi7.lindqvist.icu"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ"
-      short-id: "057e3af4c6596d4b"
-    network: "tcp"
-  - name: "🇩🇪 Germany | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "87.228.33.73"
-    port: 443
-    uuid: "0c1b8195-4d52-45b5-88a7-542b6ad07c0b"
-    udp: true
-    tls: true
-    servername: "sel-edge.burn.best"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/client/events/eaa64d6c24f0/"
-      headers:
-        Host: "sel-edge.burn.best"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -56,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "qq"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -64,23 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇵🇱 Poland | [*CIDR]"
+  - name: "🇵🇱 Poland [*CIDR]"
     type: "vless"
     server: "185.4.67.82"
     port: 8445
@@ -89,13 +26,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.samsung.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "-s2SHiKfXMJRYizNuu8URrx6MgyoQtBJ0QAj33qMog0"
       short-id: "f04c762307c0ba04"
     network: "tcp"
-  - name: "🇸🇪 Sweden | [*CIDR]"
+  - name: "🇸🇪 Sweden [*CIDR]"
     type: "vless"
     server: "5.45.82.232"
     port: 8443
@@ -104,22 +41,61 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.samsung.com"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "cI2DaXzYswTm8NQVHgtzYgjMb7PHIvzTfE5Ac4UZkiA"
       short-id: "3e49dc6578160e8d"
     network: "tcp"
+  - name: "🇵🇱 Poland | [*CIDR]"
+    type: "vless"
+    server: "72.56.237.246"
+    port: 9470
+    uuid: "abe0ebb4-16af-4927-9ced-b975951f7390"
+    udp: true
+    tls: true
+    servername: "photos.dotameridian.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "189.74.114.121"
+    port: 443
+    uuid: "dde7d804-9383-4945-a66f-cdec9738215d"
+    udp: true
+    tls: true
+    servername: "portal.noordeno.space"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3e99d50d5740985d"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.179"
+    port: 54183
+    password: "d7d97a0d-b1d9-4a40-b1a9-3d754bd13784"
+    udp: true
+    sni: "edge.rivenelo.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇮 Finland | [*CIDR]"
-      - "🇫🇮 Finland | [*CIDR] #2"
-      - "🇩🇪 Germany | 🌐 | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇵🇱 Poland [*CIDR]"
+      - "🇸🇪 Sweden [*CIDR]"
       - "🇵🇱 Poland | [*CIDR]"
-      - "🇸🇪 Sweden | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
