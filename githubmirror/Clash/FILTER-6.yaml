@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-19 22:15:35 UTC
+# 2026-12-19 22:30:47 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,60 +17,43 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇷🇺 Russia [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
-    server: "116.206.95.179"
-    port: 443
-    uuid: "611f7695-ade0-48e5-89ff-ba60e8c6f164"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "archive.copperfield-notes.uk"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "0cGKKovIDRVL8qLQMLHUuaNXMtnwJ2EEsMG-klavxEU"
-      short-id: "af449e32"
-    network: "tcp"
-  - name: "🇸🇪 Sweden | [*CIDR]"
-    type: "vless"
-    server: "195.208.94.217"
-    port: 10443
-    uuid: "611f7695-ade0-48e5-89ff-ba60e8c6f164"
-    udp: true
-    tls: true
-    servername: "editorial.northgate-ledger.fyi"
+    servername: "dl.google.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "JEKRBzonmMeQ7SsY3Pbb9aiXur6VB370TcTgtz-h3iQ"
-      short-id: "185bf879"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "cas-se"
-  - name: "🇹🇷 Turkey | 🌐 | [*CIDR]"
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇵🇱 Poland | [*CIDR]"
     type: "vless"
-    server: "195.208.94.217"
-    port: 11443
-    uuid: "611f7695-ade0-48e5-89ff-ba60e8c6f164"
+    server: "72.56.237.246"
+    port: 9470
+    uuid: "82f56eac-5d96-4109-b507-c0d3dbb42d75"
     udp: true
     tls: true
-    servername: "editorial.northgate-ledger.fyi"
-    client-fingerprint: "chrome"
+    servername: "photos.dotameridian.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "9CsOtDCfzoTXEl1IpsFgW0JCPLbbLj152nWuTY7iST8"
-      short-id: "afdee9e0"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "cas-tr"
+      grpc-service-name: "grpc"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇷🇺 Russia [*CIDR]"
-      - "🇸🇪 Sweden | [*CIDR]"
-      - "🇹🇷 Turkey | 🌐 | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇵🇱 Poland | [*CIDR]"
 rules:
   - MATCH,PROXY
