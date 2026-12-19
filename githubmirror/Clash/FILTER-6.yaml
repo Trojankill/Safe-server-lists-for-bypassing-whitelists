@@ -1,22 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-19 04:30:45 UTC
+# 2026-12-19 04:45:35 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
   - name: "🇳🇴 Norway | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -25,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -33,11 +17,19 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "edge.rivenelo.top"
+    port: 54183
+    password: "1a0cb00d-d5fd-4df3-8529-c11937488ca7"
+    udp: true
+    sni: "edge.rivenelo.top"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway | [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
