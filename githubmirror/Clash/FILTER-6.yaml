@@ -1,6 +1,22 @@
 # clash/mihomo subscription
-# 2026-12-19 09:45:39 UTC
+# 2026-12-19 10:01:02 UTC
 proxies:
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -9,7 +25,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,26 +33,27 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇧🇾 Belarus [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
-    server: "176.109.108.159"
+    server: "176.108.248.3"
     port: 443
     uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "by2.nfnpx.online"
-    client-fingerprint: "qq"
+    servername: "no1.nfnpx.online"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8"
-      short-id: "105c8ced5e3ffd65"
+      public-key: "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ"
+      short-id: "80658c8c412c90a1"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇧🇾 Belarus [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
 rules:
   - MATCH,PROXY
