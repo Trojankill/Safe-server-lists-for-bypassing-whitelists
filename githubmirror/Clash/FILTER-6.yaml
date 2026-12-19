@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-19 14:00:55 UTC
+# 2026-12-19 14:15:35 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,54 +17,42 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States | [*CIDR] VK"
-    type: "vless"
-    server: "185.130.114.37"
+    server: "176.108.248.3"
     port: 443
-    uuid: "ea81b176-a5fa-46d2-886b-29122edf515c"
+    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "magnolia.gaznw.my"
-    client-fingerprint: "firefox"
+    servername: "no1.nfnpx.online"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU"
-      short-id: "46da9a2868751b85"
+      public-key: "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ"
+      short-id: "80658c8c412c90a1"
     network: "tcp"
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.179"
-    port: 54183
-    password: "76815030-7903-4d79-9c6d-aefb04ec6298"
+  - name: "🇧🇾 Belarus [*CIDR]"
+    type: "vless"
+    server: "176.109.108.159"
+    port: 443
+    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
     udp: true
-    sni: "edge.rivenelo.top"
-    alpn:
-      - "h3"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "by2.nfnpx.online"
+    client-fingerprint: "qq"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8"
+      short-id: "105c8ced5e3ffd65"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR] VK"
-      - "🇧🇬 Bulgaria [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇧🇾 Belarus [*CIDR]"
 rules:
   - MATCH,PROXY
