@@ -1,56 +1,54 @@
 # clash/mihomo subscription
-# 2026-12-19 16:45:38 UTC
+# 2026-12-19 17:00:58 UTC
 proxies:
-  - name: "🇸🇪 Sweden | [*CIDR]"
-    type: "vless"
-    server: "5.45.80.207"
-    port: 8443
-    uuid: "aa7b9de8-b5c7-4835-a382-ae3e44f788e9"
-    udp: true
-    tls: true
-    servername: "www.samsung.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "cI2DaXzYswTm8NQVHgtzYgjMb7PHIvzTfE5Ac4UZkiA"
-      short-id: "3e49dc6578160e8d"
-    network: "tcp"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "176.108.248.3"
-    port: 443
-    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "no1.nfnpx.online"
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ"
-      short-id: "80658c8c412c90a1"
-    network: "tcp"
-  - name: "🇧🇾 Belarus [*CIDR]"
-    type: "vless"
-    server: "176.109.108.159"
-    port: 443
-    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.179"
+    port: 54183
+    password: "61693a52-93c4-4e34-ab1f-d75094f5e36a"
     udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "by2.nfnpx.online"
-    client-fingerprint: "firefox"
+    sni: "edge.rivenelo.top"
+    alpn:
+      - "h3"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8"
-      short-id: "105c8ced5e3ffd65"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇸🇪 Sweden | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇧🇾 Belarus [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
