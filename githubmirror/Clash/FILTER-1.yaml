@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-19 14:45:34 UTC
+# 2026-12-19 15:01:02 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -16,6 +16,22 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "reserve-grpc"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "151.248.117.56"
+    port: 8445
+    uuid: "13cd4fcf-241c-4a71-8982-6b29e6e6d47c"
+    udp: true
+    tls: true
+    servername: "ru02.sipipro.su"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "rE9Pd3TXRjWfip-j1z38L6V654x-_g53ANTPArcrEls"
+      short-id: "79872e4753b393fc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc3a2d08e74254"
   - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "188.68.220.238"
@@ -91,7 +107,7 @@ proxies:
       public-key: "yujq7EJVVQzBRz4tmjU1Zjbp6z_bUUyQ4WEVq1ptcTg"
       short-id: "c1cdd38d06554f6d"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "212.109.218.189"
     port: 443
@@ -208,12 +224,13 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇦🇪 ОАЭ | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
