@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-20 01:15:36 UTC
+# 2026-12-20 01:30:51 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -33,37 +33,51 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇸🇪 Sweden | [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR]"
     type: "vless"
-    server: "87.242.87.42"
-    port: 443
-    uuid: "43b84e5f-41bc-49a5-b3ae-8816b9609634"
-    udp: true
-    tls: true
-    servername: "swed1.deeplcdn.com"
-    alpn:
-      - "h2"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "76f5982df652"
-  - name: "🇩🇪 Germany | [*CIDR] VK"
-    type: "vless"
-    server: "217.16.29.234"
-    port: 443
-    uuid: "56c8d94a-fdab-4082-8df7-5a9d069725a4"
+    server: "213.171.26.214"
+    port: 80
+    uuid: "2b13caf5-073d-4e98-8026-0c613ad6324e"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "wl.vk.selfsteal.com"
+    servername: "de.drom-buy.help"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇺🇸 United States [*CIDR]"
+    type: "vless"
+    server: "136.234.21.172"
+    port: 22260
+    uuid: "2fd63417-41cd-49a4-837f-19b897ac218f"
+    udp: true
+    tls: true
+    servername: "4cbbbbt.nl28.kettlemoor.icu"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ"
+      short-id: "fa70d1e471ada5da"
+    network: "tcp"
+  - name: "🇩🇪 Germany | [*CIDR] YA"
+    type: "vless"
+    server: "130.193.35.57"
+    port: 9098
+    uuid: "4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "promelec.ru"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "fBh5ODmhid6w6uItOd6STv762Aj_GVNzT17x8cqjACs"
-      short-id: "4423d84ee63c2f19"
+      public-key: "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA"
+      short-id: "34a4c32f"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "192.144.36.53"
     port: 443
@@ -78,46 +92,15 @@ proxies:
     client-fingerprint: "android"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇪🇪 Estonia | [*CIDR]"
-    type: "vless"
-    server: "95.174.93.249"
-    port: 12443
-    uuid: "fe256a15-9af9-4b00-85dc-d1523288d3da"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "95.174.93.249"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "I5KELk2Aw3Z-9bTrOTPwKWYoZjlQDVU0rTUd-Gtck1M"
-      short-id: "74712fc37c1992a4"
-    network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "95.174.93.249"
-    port: 6443
-    uuid: "fe256a15-9af9-4b00-85dc-d1523288d3da"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "95.174.93.249"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "cUr8gHOhrZ0OsqH3HNVXOEiDytxhlBDVviX5huoPyBs"
-      short-id: "4e800c6957841ca8"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
-      - "🇸🇪 Sweden | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
-      - "🇪🇪 Estonia | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
+      - "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR] YA"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
 rules:
   - MATCH,PROXY

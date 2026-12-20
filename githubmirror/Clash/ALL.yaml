@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-20 01:15:37 UTC
+# 2026-12-20 01:30:53 UTC
 proxies:
   - name: "🇷🇺 Россия БС #22 | TCP 74ms"
     type: "vless"
@@ -975,7 +975,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -1101,6 +1101,21 @@ proxies:
       public-key: "tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4"
       short-id: "99b8d353e73e0b27"
     network: "tcp"
+  - name: "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR]"
+    type: "vless"
+    server: "213.171.26.214"
+    port: 80
+    uuid: "2b13caf5-073d-4e98-8026-0c613ad6324e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "de.drom-buy.help"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "tcp"
   - name: "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇬🇧 Великобритания"
     type: "vless"
     server: "176.109.88.216"
@@ -1176,6 +1191,20 @@ proxies:
       short-id: "4ffc99daad0f261f"
     network: "tcp"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "136.234.21.172"
+    port: 22260
+    uuid: "2fd63417-41cd-49a4-837f-19b897ac218f"
+    udp: true
+    tls: true
+    servername: "4cbbbbt.nl28.kettlemoor.icu"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ"
+      short-id: "fa70d1e471ada5da"
+    network: "tcp"
+  - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "136.234.21.172"
     port: 22260
@@ -2005,6 +2034,21 @@ proxies:
     flow: "xtls-rprx-vision"
     servername: "promelec.ru"
     client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA"
+      short-id: "34a4c32f"
+    network: "tcp"
+  - name: "🇩🇪 Germany | [*CIDR] YA"
+    type: "vless"
+    server: "130.193.35.57"
+    port: 9098
+    uuid: "4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "promelec.ru"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA"
@@ -4191,7 +4235,7 @@ proxies:
       public-key: "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg"
       short-id: "14b06766e0c1d3b2"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "192.144.36.53"
     port: 443
@@ -11729,12 +11773,14 @@ proxy-groups:
       - "🇭🇰 Гонконг БС #7 | TCP 362ms"
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇸🇬 Сингапур"
       - "🇳🇱 [WL] Сервер 118"
+      - "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR]"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇬🇧 Великобритания"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇨🇦 Канада #4"
       - "AetrisVPN White list ┃ ✅ SNI: eh.vk.com ┃ 🇨🇦 Канада #5"
       - "🇩🇪 Германия БС #48 | TCP 250ms"
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇩🇪 Германия #4"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇺🇸 United States [*CIDR]"
       - "🇩🇪 Германия #40 | 180ms | 31.9 Mbps"
       - "AetrisVPN White list ┃ ✅ SNI: helper-test.x5.ru ┃ 🇷🇺 Россия"
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇺🇸 США"
@@ -11790,6 +11836,7 @@ proxy-groups:
       - "🇷🇺 Россия БС #42 | TCP 79ms"
       - "🇦🇪 ОАЭ БС #12 | TCP 313ms"
       - "🇩🇪 Germany — #20"
+      - "🇩🇪 Germany | [*CIDR] YA"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #6"
       - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #2"
       - "Russia | wl.vk.selfsteal.com | RAW | [#LSO - #LinSpisokObhod]"
@@ -11935,7 +11982,7 @@ proxy-groups:
       - "🇺🇸 США БС #185 | TCP 256ms"
       - "🇷🇺 Россия БС #10 | TCP 70ms"
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
-      - "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "🇷🇺 Россия БС #25 | TCP 75ms"
       - "🇮🇹 Italy — #32"
       - "🇷🇺 Россия БС #83 | TCP 135ms"
