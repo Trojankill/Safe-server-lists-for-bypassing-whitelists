@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-20 10:45:52 UTC
+# 2026-12-20 11:01:18 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -29,6 +29,20 @@ proxies:
     reality-opts:
       public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
       short-id: "843f1527bf032568"
+    network: "tcp"
+  - name: "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "109.172.31.255"
+    port: 443
+    uuid: "258d856d-97a1-4401-8ffd-50b1fa51f05e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "lv.myfreedom.rest"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
     network: "tcp"
   - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -88,6 +102,21 @@ proxies:
       public-key: "_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM"
       short-id: "4e61dc657dc27e0a"
     network: "tcp"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "72.56.237.246"
+    port: 8443
+    uuid: "3e5b7272-7e4a-4e8d-a389-c335c96c54f4"
+    udp: true
+    tls: true
+    servername: "static.dotameridian.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "32d105ea89c0"
   - name: "🇯🇵 Япония | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "188.120.225.85"
@@ -148,6 +177,21 @@ proxies:
       public-key: "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg"
       short-id: "f78bf48629ccc913"
     network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "185.86.145.83"
+    port: 10451
+    uuid: "79f52382-dacf-44a9-b82e-0fb995602efc"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk"
+      short-id: "5d83969d9d73dcbe"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "212.109.218.189"
@@ -163,7 +207,7 @@ proxies:
       public-key: "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE"
       short-id: "0c203e78519eb899"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
     type: "vless"
     server: "91.132.190.191"
     port: 443
@@ -297,7 +341,7 @@ proxies:
       public-key: "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA"
       short-id: "66b0cc1f14a27ff9"
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "168.113.187.116"
     port: 443
@@ -311,7 +355,7 @@ proxies:
     client-fingerprint: "edge"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
     type: "vless"
     server: "168.113.187.116"
     port: 443
@@ -331,16 +375,19 @@ proxy-groups:
     proxies:
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇱🇻 Латвия | 🔗 Каскад [#РКП]"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇯🇵 Япония | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇷🇺 Россия [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
@@ -349,7 +396,7 @@ proxy-groups:
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5"
 rules:
   - MATCH,PROXY
