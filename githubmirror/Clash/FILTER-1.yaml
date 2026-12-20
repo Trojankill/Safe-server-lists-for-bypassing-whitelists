@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-20 14:15:40 UTC
+# 2026-12-20 14:30:49 UTC
 proxies:
   - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -76,6 +76,22 @@ proxies:
       public-key: "kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg"
       short-id: "1b2a3f"
     network: "tcp"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "85.198.64.28"
+    port: 443
+    uuid: "5fef2cf9-85b0-44fb-a8bb-511700b18b04"
+    udp: true
+    tls: true
+    servername: "ee.edge.jettunnel.cc"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI"
+      short-id: "809632663635bb2c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "npam-ee-r2-d2acef55aa5b"
   - name: "🇷🇺 Россия [#РКП] #2"
     type: "vless"
     server: "5.188.224.192"
@@ -225,6 +241,51 @@ proxies:
       public-key: "3rdtWrn6qqw8eaugf2rIDv77o1VG7Kuq7S-bwSY83Fo"
       short-id: "520a5d213321e4b2"
     network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+    type: "vless"
+    server: "185.229.9.238"
+    port: 49000
+    uuid: "aae9008c-fb9d-4c1a-8985-5137858c3a83"
+    udp: true
+    tls: true
+    servername: "delpress.ru"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "RTGhqzswF8dM7bcApvmM3CvwgNWCU6RVLsImQ80iCzE"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "delivery.v1.Stream"
+  - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "185.229.9.238"
+    port: 49002
+    uuid: "aae9008c-fb9d-4c1a-8985-5137858c3a83"
+    udp: true
+    tls: true
+    servername: "delpress.ru"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "oHBzT8ArPYhF9V_WzHuXMQZsrSeNy1rTfmZLqPgELzw"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "delivery.v1.Stream"
+  - name: "🇷🇺 Россия [#РКП] #3"
+    type: "vless"
+    server: "185.229.9.238"
+    port: 49006
+    uuid: "aae9008c-fb9d-4c1a-8985-5137858c3a83"
+    udp: true
+    tls: true
+    servername: "delpress.ru"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "tD3dhZINjMyxfhYsgxIUw8WfiAxO-ue2Kn0fPXNjVy0"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "delivery.v1.Stream"
   - name: "🇦🇪 ОАЭ | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "176.108.241.207"
@@ -285,7 +346,7 @@ proxies:
       public-key: "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg"
       short-id: "14b06766e0c1d3b2"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
     type: "vless"
     server: "176.108.241.55"
     port: 443
@@ -299,6 +360,36 @@ proxies:
     reality-opts:
       public-key: "b4n1pcO8ST3JkGtj8YymXVrW17LEe2EHec5wY7hMMR4"
       short-id: "8e1f0a6b"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
+    type: "vless"
+    server: "72.56.238.135"
+    port: 443
+    uuid: "df2c6eba-a7d3-4c4c-8b35-468fdb82a64d"
+    udp: true
+    tls: true
+    servername: "cobblestone.merlano.monster"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "glush.de5.v1"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "80.93.187.21"
+    port: 443
+    uuid: "e8cb4eed-d16a-45b4-98a2-f93c9b1185be"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ru211cdn.videofinder.link"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "gXCfP13vkFzfDigimQF9xmZWKFDXuJCyAZaBYbhyvT0"
+      short-id: "7ff3898f"
     network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -324,6 +415,7 @@ proxy-groups:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇯🇵 Япония | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
@@ -334,11 +426,16 @@ proxy-groups:
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #6"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #7"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+      - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
+      - "🇷🇺 Россия [#РКП] #3"
       - "🇦🇪 ОАЭ | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #10"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
