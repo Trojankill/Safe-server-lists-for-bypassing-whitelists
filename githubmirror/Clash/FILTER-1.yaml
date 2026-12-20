@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-20 19:01:00 UTC
+# 2026-12-20 19:15:35 UTC
 proxies:
   - name: "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -181,6 +181,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
+  - name: "🇷🇺 Россия [#РКП] #2"
+    type: "vless"
+    server: "188.127.253.128"
+    port: 443
+    uuid: "58b74e23-013c-4fd2-add0-8a2a2e4283e4"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "storage.yandex.net"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "ev2-244UQ06MQurpRZ37TlyW9_u5vyQvMUW_KTqjyX0"
+      short-id: "08b73d8803f1517e"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "135.106.140.228"
@@ -391,6 +406,42 @@ proxies:
       path: "/api/cedar/c39-fi"
       headers:
         Host: "cedar39.northcreek.top"
+  - name: "🇷🇺 Россия [#РКП] #3"
+    type: "vless"
+    server: "78.159.250.200"
+    port: 40002
+    uuid: "f6eaca4f-23a2-4465-a4ee-3236a269331d"
+    udp: true
+    tls: true
+    servername: "ozon.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "YOLCFh1mmyy8FGYTG1zZp8iJy4G9P3AKALYEf-NSKg0"
+      short-id: "fa54af8a3dce1d5d"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇷🇺 Россия [#РКП] #4"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 14231
+    password: "f6eaca4f-23a2-4465-a4ee-3236a269331d"
+    udp: true
+    sni: "work.sywl2live.us"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇷🇺 Россия [#РКП] #5"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 18241
+    password: "f6eaca4f-23a2-4465-a4ee-3236a269331d"
+    udp: true
+    sni: "work.sywl2live.us"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -407,6 +458,7 @@ proxy-groups:
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #3"
       - "🇹🇷 Турция | 🔗 Каскад [#РКП]"
+      - "🇷🇺 Россия [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #4"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #5"
@@ -421,5 +473,8 @@ proxy-groups:
       - "🇱🇹 Литва | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #5"
+      - "🇷🇺 Россия [#РКП] #3"
+      - "🇷🇺 Россия [#РКП] #4"
+      - "🇷🇺 Россия [#РКП] #5"
 rules:
   - MATCH,PROXY
