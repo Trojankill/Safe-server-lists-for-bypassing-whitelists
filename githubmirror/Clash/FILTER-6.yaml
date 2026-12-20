@@ -1,18 +1,35 @@
 # clash/mihomo subscription
-# 2026-12-20 07:01:08 UTC
+# 2026-12-20 07:15:53 UTC
 proxies:
+  - name: "🇩🇪 Germany | 🌐 [*CIDR]"
+    type: "vless"
+    server: "87.228.33.73"
+    port: 443
+    uuid: "0c1b8195-4d52-45b5-88a7-542b6ad07c0b"
+    udp: true
+    tls: true
+    servername: "sel-edge.burn.best"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/client/events/eaa64d6c24f0/"
+      headers:
+        Host: "sel-edge.burn.best"
   - name: "🇪🇪 Estonia [*CIDR]"
     type: "vless"
     server: "153.76.172.114"
     port: 443
-    uuid: "00e4d25e-c1b8-4335-b1fc-674d778c786d"
+    uuid: "258d856d-97a1-4401-8ffd-50b1fa51f05e"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
     servername: "nl.myfreedom.rest"
     alpn:
       - "h2"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
   - name: "🇳🇴 Norway [*CIDR]"
@@ -23,7 +40,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -39,7 +56,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -47,43 +64,29 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "136.234.21.162"
-    port: 22981
-    uuid: "2fd63417-41cd-49a4-837f-19b897ac218f"
-    udp: true
-    tls: true
-    servername: "d3c3bdt.de38.lindqvist.icu"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg"
-      short-id: "9c2e0554927f104f"
-    network: "tcp"
-  - name: "🇰🇿 Kazakhstan [*CIDR]"
-    type: "vless"
-    server: "82.202.157.252"
+    server: "189.74.106.89"
     port: 443
-    uuid: "d314c3c7-b8a1-4353-8266-3f5396146e4f"
+    uuid: "5bd6186e-9b98-478b-b310-b8c3c16df49c"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "kz.greatecloud.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
+    servername: "api.kieselgarten.top"
     client-fingerprint: "firefox"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇩🇪 Germany | 🌐 [*CIDR]"
       - "🇪🇪 Estonia [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
-      - "🇺🇸 United States [*CIDR]"
-      - "🇰🇿 Kazakhstan [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
 rules:
   - MATCH,PROXY
