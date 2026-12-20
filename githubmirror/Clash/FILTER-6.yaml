@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-20 05:30:46 UTC
+# 2026-12-20 05:45:34 UTC
 proxies:
   - name: "🇪🇪 Estonia [*CIDR]"
     type: "vless"
@@ -12,24 +12,9 @@ proxies:
     servername: "nl.myfreedom.rest"
     alpn:
       - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "72.56.237.246"
-    port: 9474
-    uuid: "275b7b56-61f7-4810-b886-bbfaddbc706c"
-    udp: true
-    tls: true
-    servername: "photos.dotameridian.com"
-    alpn:
-      - "h2"
     client-fingerprint: "edge"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
+    network: "tcp"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -38,7 +23,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -54,7 +39,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -70,13 +55,13 @@ proxies:
     udp: true
     tls: true
     servername: "d3c3bdt.de38.lindqvist.icu"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg"
       short-id: "9c2e0554927f104f"
     network: "tcp"
-  - name: "🇰🇿 Kazakhstan | [*CIDR]"
+  - name: "🇰🇿 Kazakhstan [*CIDR]"
     type: "vless"
     server: "82.202.157.252"
     port: 443
@@ -88,108 +73,17 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "168.113.180.115"
-    port: 2096
-    uuid: "f3f81160-095b-4f80-9725-b6cbf75b2686"
-    udp: true
-    tls: true
-    servername: "id.vk.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-  - name: "🇫🇮 Finland | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "94.250.254.198"
-    port: 2096
-    uuid: "f3f81160-095b-4f80-9725-b6cbf75b2686"
-    udp: true
-    tls: true
-    servername: "id.vk.com"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.179"
-    port: 54183
-    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
-    udp: true
-    sni: "edge.rivenelo.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR] #2"
-    type: "hysteria2"
-    server: "189.74.114.179"
-    port: 54183
-    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
-    udp: true
-    sni: "edge.rivenelo.top"
-    skip-cert-verify: false
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.212"
-    port: 54183
-    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
-    udp: true
-    sni: "edge.rivenelo.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
-    type: "hysteria2"
-    server: "189.74.114.212"
-    port: 54183
-    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
-    udp: true
-    sni: "edge.rivenelo.top"
-    skip-cert-verify: false
-  - name: "🇳🇱 The Netherlands [*CIDR] #3"
-    type: "hysteria2"
-    server: "edge.rivenelo.top"
-    port: 54183
-    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
-    udp: true
-    sni: "edge.rivenelo.top"
-    skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR] #3"
-    type: "hysteria2"
-    server: "189.74.114.179"
-    port: 54183
-    password: "adf67c9f-f3cb-4b81-add5-0c4beff18550"
-    udp: true
-    sni: "edge.rivenelo.top"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇪🇪 Estonia [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
       - "🇺🇸 United States [*CIDR]"
-      - "🇰🇿 Kazakhstan | [*CIDR]"
-      - "🇺🇸 United States | 🌐 | [*CIDR]"
-      - "🇫🇮 Finland | 🌐 | [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR] #2"
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
-      - "🇳🇱 The Netherlands [*CIDR] #3"
-      - "🇧🇬 Bulgaria [*CIDR] #3"
+      - "🇰🇿 Kazakhstan [*CIDR]"
 rules:
   - MATCH,PROXY
