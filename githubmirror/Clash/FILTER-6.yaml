@@ -1,22 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-20 15:30:49 UTC
+# 2026-12-20 15:45:48 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
   - name: "🇳🇴 Norway | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -35,9 +19,69 @@ proxies:
       grpc-service-name: "grpc-tunnel"
   - name: "🇳🇱 The Netherlands | [*CIDR]"
     type: "vless"
+    server: "189.74.114.124"
+    port: 443
+    uuid: "7dc04a39-b907-43bd-b227-9c7de6a36407"
+    udp: true
+    tls: true
+    servername: "portal.noordeno.space"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3e99d50d5740985d"
+  - name: "🇩🇪 Germany | [*CIDR]"
+    type: "vless"
+    server: "185.229.9.238"
+    port: 49000
+    uuid: "aae9008c-fb9d-4c1a-8985-5137858c3a83"
+    udp: true
+    tls: true
+    servername: "delpress.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "RTGhqzswF8dM7bcApvmM3CvwgNWCU6RVLsImQ80iCzE"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "delivery.v1.Stream"
+  - name: "🇺🇸 United States | [*CIDR]"
+    type: "vless"
+    server: "185.229.9.238"
+    port: 49002
+    uuid: "aae9008c-fb9d-4c1a-8985-5137858c3a83"
+    udp: true
+    tls: true
+    servername: "delpress.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "oHBzT8ArPYhF9V_WzHuXMQZsrSeNy1rTfmZLqPgELzw"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "delivery.v1.Stream"
+  - name: "🇮🇪 Ireland | [*CIDR]"
+    type: "vless"
+    server: "185.229.9.238"
+    port: 49006
+    uuid: "aae9008c-fb9d-4c1a-8985-5137858c3a83"
+    udp: true
+    tls: true
+    servername: "delpress.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "tD3dhZINjMyxfhYsgxIUw8WfiAxO-ue2Kn0fPXNjVy0"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "delivery.v1.Stream"
+  - name: "🇳🇱 The Netherlands | [*CIDR] #2"
+    type: "vless"
     server: "80.93.187.21"
     port: 443
-    uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
+    uuid: "e8cb4eed-d16a-45b4-98a2-f93c9b1185be"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
@@ -48,12 +92,46 @@ proxies:
       public-key: "gXCfP13vkFzfDigimQF9xmZWKFDXuJCyAZaBYbhyvT0"
       short-id: "7ff3898f"
     network: "tcp"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.213"
+    port: 54183
+    password: "7dc04a39-b907-43bd-b227-9c7de6a36407"
+    udp: true
+    sni: "edge.rivenelo.top"
+    skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR]"
+    type: "hysteria2"
+    server: "77.73.70.123"
+    port: 443
+    password: "7f4686f2-2a5e-4eb7-971e-0b7404a742f1"
+    udp: true
+    sni: "ru5.rapiragroup.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.180"
+    port: 54183
+    password: "8c5dd536-dd90-40df-9d21-7011a2d5f041"
+    udp: true
+    sni: "edge.rivenelo.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway | [*CIDR]"
       - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
+      - "🇮🇪 Ireland | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR] #2"
+      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY

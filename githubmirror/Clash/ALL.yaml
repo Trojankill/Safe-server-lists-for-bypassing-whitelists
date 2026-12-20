@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-20 15:30:51 UTC
+# 2026-12-20 15:45:49 UTC
 proxies:
   - name: "🇷🇺 Россия БС #30 | TCP 74ms"
     type: "vless"
@@ -1211,7 +1211,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "AetrisVPN White list ┃ ✅ SNI: dl.google.com ┃ 🇬🇧 Великобритания t.me/rjsxrd"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -3581,6 +3581,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "vless-grpc-us"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "189.74.114.124"
+    port: 443
+    uuid: "7dc04a39-b907-43bd-b227-9c7de6a36407"
+    udp: true
+    tls: true
+    servername: "portal.noordeno.space"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3e99d50d5740985d"
   - name: "🇷🇺 Россия БС #150 | TCP 168ms"
     type: "vless"
     server: "5.129.253.99"
@@ -13516,6 +13531,14 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.213"
+    port: 54183
+    password: "7dc04a39-b907-43bd-b227-9c7de6a36407"
+    udp: true
+    sni: "edge.rivenelo.top"
+    skip-cert-verify: false
   - name: "🇫🇲 @LexaVercelbot 20 C-1"
     type: "hysteria2"
     server: "77.73.70.123"
@@ -13523,6 +13546,26 @@ proxies:
     password: "7f4686f2-2a5e-4eb7-971e-0b7404a742f1"
     udp: true
     sni: "ru5.rapiragroup.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR]"
+    type: "hysteria2"
+    server: "77.73.70.123"
+    port: 443
+    password: "7f4686f2-2a5e-4eb7-971e-0b7404a742f1"
+    udp: true
+    sni: "ru5.rapiragroup.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.180"
+    port: 54183
+    password: "8c5dd536-dd90-40df-9d21-7011a2d5f041"
+    udp: true
+    sni: "edge.rivenelo.top"
     alpn:
       - "h3"
     skip-cert-verify: false
@@ -13671,7 +13714,7 @@ proxy-groups:
       - "The Netherlands | cdn.bobrui.ca | TCP | [#LSO - #LinSpisokObhod]"
       - "🇷🇺 Россия БС #103 | TCP 95ms"
       - "🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd"
-      - "🇳🇴 Norway [*CIDR]"
+      - "AetrisVPN White list ┃ ✅ SNI: dl.google.com ┃ 🇬🇧 Великобритания t.me/rjsxrd"
       - "🇳🇱 @LexaVercelbot 157 C-1"
       - "🇺🇸 @LexaVercelbot 225 C-1"
       - "🇵🇱 @LexaVercelbot 146 C-1"
@@ -13829,6 +13872,7 @@ proxy-groups:
       - "🇹🇷 Турция БС #1 | TCP 183ms"
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇬🇧 Великобритания"
       - "🇺🇸 @LexaVercelbot 221 C-1"
+      - "🇳🇱 The Netherlands | [*CIDR]"
       - "🇷🇺 Россия БС #150 | TCP 168ms"
       - "🇷🇺 Россия БС #106 | TCP 97ms"
       - "🇫🇷 @LexaVercelbot 198 C-1"
@@ -14611,7 +14655,10 @@ proxy-groups:
       - "🌐 @LexaVercelbot C-2 45"
       - "🌐 @LexaVercelbot C-2 47"
       - "🇫🇲 @LexaVercelbot 23 C-1"
+      - "🇳🇱 The Netherlands [*CIDR]"
       - "🇫🇲 @LexaVercelbot 20 C-1"
+      - "🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR]"
       - "🌐 @LexaVercelbot C-2 96"
       - "🇩🇪 @LexaVercelbot C-2 95"
       - "🌐 @LexaVercelbot C-2 98"
