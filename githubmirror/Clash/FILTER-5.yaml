@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-20 04:45:38 UTC
+# 2026-12-20 05:01:13 UTC
 proxies:
-  - name: "Russia | static.rutube.ru | unknown | [#LSO - #LinSpisokObhod]"
+  - name: "Russia | static.rutube.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "159.194.229.179"
     port: 443
@@ -16,25 +16,10 @@ proxies:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
       short-id: "00000000"
     network: "tcp"
-  - name: "Russia | static.rutube.ru | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "159.194.229.179"
-    port: 443
-    uuid: "110bbb92-bdb1-4970-8989-7b2c6e5a1762"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "static.rutube.ru"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-      short-id: "00000000"
-    network: "tcp"
   - name: "The Netherlands | storage.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "5.231.240.131"
-    port: 8443
+    port: 2087
     uuid: "11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf"
     udp: true
     tls: true
@@ -72,6 +57,21 @@ proxies:
     servername: "www.apple.com"
     alpn:
       - "h3"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
+      short-id: "a3a578ab"
+    network: "tcp"
+  - name: "United States | www.apple.com | TCP | [#LSO - #LinSpisokObhod] #2"
+    type: "vless"
+    server: "185.95.231.156"
+    port: 443
+    uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
@@ -123,6 +123,21 @@ proxies:
       public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
       short-id: "843f1527bf032568"
     network: "tcp"
+  - name: "The Netherlands | cdn.bobrui.ca | unknown | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "185.62.58.37"
+    port: 8443
+    uuid: "2749132b-3eaf-4c64-8795-44596ce73782"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cdn.bobrui.ca"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "XwaezAKw_APVi8TnZZK5awWzIQolSuXU_lChaXdY1yQ"
+      short-id: "fa4d4384c8965775"
+    network: "tcp"
   - name: "Germany | 8d3887t.nl25.h1clayd.shop | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "91.238.123.35"
@@ -152,7 +167,7 @@ proxies:
       public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
       short-id: "82ac653a007b1ae8"
     network: "tcp"
-  - name: "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod] #2"
+  - name: "United States | www.ya.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "5.161.18.186"
     port: 443
@@ -167,51 +182,23 @@ proxies:
       public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
       short-id: "82ac653a007b1ae8"
     network: "tcp"
-  - name: "Germany | de.rugate.org | unknown | [#LSO - #LinSpisokObhod]"
+  - name: "Germany | tobsec.pro | WebSocket | [#LSO - #LinSpisokObhod]"
     type: "vless"
-    server: "88.218.43.22"
+    server: "185.249.153.251"
     port: 443
-    uuid: "3f820282-756c-464d-92d3-c9c278f96575"
+    uuid: "3dbd2e43-dd29-40ba-aead-3ed188c8406c"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "de.rugate.org"
+    servername: "tobsec.pro"
+    alpn:
+      - "http/1.1"
     client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "-uIEyNp9q7yJLKP8d-qRclbPQYNIHH5LDcfrfP1NyU4"
-      short-id: "9c2378562188c3cb"
-    network: "tcp"
-  - name: "Russia | wl.vk.selfsteal.com | RAW | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "217.16.29.234"
-    port: 443
-    uuid: "56c8d94a-fdab-4082-8df7-5a9d069725a4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "wl.vk.selfsteal.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "fBh5ODmhid6w6uItOd6STv762Aj_GVNzT17x8cqjACs"
-      short-id: "4423d84ee63c2f19"
-    network: "tcp"
-  - name: "Russia | wl.vk.selfsteal.com | unknown | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "217.16.29.234"
-    port: 443
-    uuid: "56c8d94a-fdab-4082-8df7-5a9d069725a4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "wl.vk.selfsteal.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "fBh5ODmhid6w6uItOd6STv762Aj_GVNzT17x8cqjACs"
-      short-id: "4423d84ee63c2f19"
-    network: "tcp"
+    network: "ws"
+    ws-opts:
+      path: "/vless-ws"
+      headers:
+        Host: "tobsec.pro"
   - name: "Russia | balancer.fast1984.io | GRPC | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "46.19.64.16"
@@ -227,66 +214,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "reserve-grpc"
-  - name: "Sweden | se.nosok-top.com | unknown | [#LSO - #LinSpisokObhod]"
+  - name: "Russia | balancer.fast1984.io | GRPC | [#LSO - #LinSpisokObhod] #2"
     type: "vless"
-    server: "88.216.189.230"
-    port: 443
-    uuid: "7d3aa784-fea1-4de5-b21b-b9035d040518"
+    server: "46.19.64.16"
+    port: 31444
+    uuid: "6eb762c0-c9b7-4d89-8e57-d575ec1ccee8"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "se.nosok-top.com"
-    client-fingerprint: "firefox"
+    servername: "balancer.fast1984.io"
+    alpn:
+      - "h2"
+    client-fingerprint: "ios"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "qR4AuNiWRXOMdzZY-v3KJwpS27LU3T62UhDjxhVqfH0"
-      short-id: "9c2378562188c3cb"
-    network: "tcp"
-  - name: "Russia | tarli.rullerofthework.tattoo | unknown | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "185.86.145.183"
-    port: 45479
-    uuid: "7f212c61-2491-48c8-84dd-535313a24c2f"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "tarli.rullerofthework.tattoo"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "oQ4VetV3pgfwN_t__qRTqOa2vcSptfQNe3yYkVJ3_0w"
-      short-id: "8ce1c15ffbdbecf5"
-    network: "tcp"
-  - name: "Germany | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "92.246.136.21"
-    port: 4443
-    uuid: "8182a5f5-f32c-47de-ac38-010e8681d7cb"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api-maps.yandex.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE"
-      short-id: "3f645109a2aeec5c"
-    network: "tcp"
-  - name: "Russia | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "94.141.162.76"
-    port: 4443
-    uuid: "8182a5f5-f32c-47de-ac38-010e8681d7cb"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api-maps.yandex.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE"
-      short-id: "3f645109a2aeec5c"
-    network: "tcp"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "reserve-grpc"
   - name: "Russia | www.lenovo.com | unknown | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "212.109.218.189"
@@ -317,7 +259,21 @@ proxies:
       public-key: "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE"
       short-id: "0c203e78519eb899"
     network: "tcp"
-  - name: "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod] #2"
+  - name: "Sweden | sech1.motherstifler.ru | unknown | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "88.216.129.235"
+    port: 443
+    uuid: "86639f16-0e97-4750-931e-1ce422b8d03c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "sech1.motherstifler.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "WvP18I78JOkxpchDrGoDTLiNcg0E77zdyj_U67OkVUc"
+    network: "tcp"
+  - name: "Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod] #2"
     type: "vless"
     server: "91.132.190.191"
     port: 443
@@ -332,7 +288,7 @@ proxies:
       public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
       short-id: "793396d68d218397"
     network: "tcp"
-  - name: "Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod] #2"
+  - name: "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod] #2"
     type: "vless"
     server: "91.132.190.191"
     port: 443
@@ -364,35 +320,22 @@ proxies:
       public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
       short-id: "e6"
     network: "tcp"
-  - name: "France | passport.yandex.ru | unknown | [#LSO - #LinSpisokObhod]"
+  - name: "The Netherlands | api-maps.yandex.ru | GRPC | [#LSO - #LinSpisokObhod]"
     type: "vless"
-    server: "161.97.160.224"
-    port: 443
-    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
+    server: "94.183.208.171"
+    port: 2053
+    uuid: "cd1229ad-e1e5-4c79-99ac-613094428227"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "passport.yandex.ru"
+    servername: "api-maps.yandex.ru"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
-      short-id: "e6"
-    network: "tcp"
-  - name: "Sweden | sech1.motherstifler.ru | unknown | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "88.216.129.235"
-    port: 443
-    uuid: "cb744079-f5c0-4593-9a89-830c076c575e"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "sech1.motherstifler.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "WvP18I78JOkxpchDrGoDTLiNcg0E77zdyj_U67OkVUc"
-    network: "tcp"
+      public-key: "FtdsU_DLWDJ1Fk7NESJAy_S0ezFFL_gaslsFDF23KCw"
+      short-id: "7fe0c1c54e89aaae"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "ApiMapsYandex"
   - name: "Latvia | m.vk.com | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "45.38.143.210"
@@ -401,7 +344,7 @@ proxies:
     udp: true
     tls: true
     servername: "m.vk.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y"
@@ -422,69 +365,6 @@ proxies:
       public-key: "vzamP-yXZ90g63ZB2Vz9q_N-vCPTKbK2wjgj4YTrMls"
       short-id: "96b03b7e42d070a0"
     network: "tcp"
-  - name: "Russia | balancer.fast1984.io | GRPC | [#LSO - #LinSpisokObhod] #2"
-    type: "vless"
-    server: "46.19.64.16"
-    port: 31446
-    uuid: "dc4e89e0-ea9b-4805-87ca-28bb5aca48ab"
-    udp: true
-    tls: true
-    servername: "balancer.fast1984.io"
-    alpn:
-      - "h2"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "reserve-grpc"
-  - name: "Russia | trx.tools | WebSocket | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "185.178.208.167"
-    port: 443
-    uuid: "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497"
-    udp: true
-    tls: true
-    servername: "trx.tools"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/partner-ddg/"
-      headers:
-        Host: "s677777.autokupol.ru"
-  - name: "Sweden | sech1.motherstifler.ru | unknown | [#LSO - #LinSpisokObhod] #2"
-    type: "vless"
-    server: "88.216.129.235"
-    port: 443
-    uuid: "e880ff22-7bfc-4cc0-b009-1f4789cad4f0"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "sech1.motherstifler.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "WvP18I78JOkxpchDrGoDTLiNcg0E77zdyj_U67OkVUc"
-    network: "tcp"
-  - name: "Russia | smallyak.com | WebSocket | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "185.86.145.118"
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    udp: true
-    tls: true
-    servername: "smallyak.com"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
   - name: "Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]"
     type: "trojan"
     server: "trojan.about.lso"
@@ -493,19 +373,7 @@ proxies:
     udp: true
     sni: "trojan.lso"
     skip-cert-verify: false
-  - name: "185.215.132.17:1270"
-    type: "vmess"
-    server: "185.215.132.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 53"
+  - name: "🇺🇸 [WL] Сервер 65"
     type: "vmess"
     server: "185.215.133.15"
     port: 11371
@@ -517,7 +385,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 56"
+  - name: "🇵🇹 [WL] Сервер 69"
     type: "vmess"
     server: "185.222.203.6"
     port: 11371
@@ -529,7 +397,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 63"
+  - name: "🇵🇹 [WL] Сервер 81"
     type: "vmess"
     server: "185.222.203.8"
     port: 1270
@@ -541,7 +409,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 75"
+  - name: "🇺🇸 [WL] Сервер 88"
     type: "vmess"
     server: "185.242.5.122"
     port: 1270
@@ -553,7 +421,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 99"
+  - name: "🇺🇸 [WL] Сервер 137"
     type: "vmess"
     server: "185.242.5.218"
     port: 1270
@@ -565,7 +433,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇸🇰 [WL] Сервер 69"
+  - name: "🇸🇰 [WL] Сервер 45"
     type: "vmess"
     server: "217.79.119.67"
     port: 1270
@@ -577,7 +445,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 100"
+  - name: "38.99.82.25:11371"
     type: "vmess"
     server: "38.99.82.25"
     port: 11371
@@ -589,7 +457,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇭🇺 [WL] Сервер 102"
+  - name: "🇭🇺 [WL] Сервер 111"
     type: "vmess"
     server: "87.229.35.8"
     port: 1270
@@ -601,7 +469,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 58"
+  - name: "🇮🇩 [WL] Сервер 76"
     type: "vmess"
     server: "87.229.48.6"
     port: 11371
@@ -613,7 +481,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 98"
+  - name: "🇮🇩 [WL] Сервер 108"
     type: "vmess"
     server: "87.229.48.8"
     port: 1270
@@ -626,7 +494,305 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "Подписка #LSO© Hy2: 0 [#LSO - #LinSpisokObhod]"
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod]"
+    type: "hysteria2"
+    server: "88.216.182.14"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #2"
+    type: "hysteria2"
+    server: "88.216.182.24"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #3"
+    type: "hysteria2"
+    server: "88.216.182.24"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #4"
+    type: "hysteria2"
+    server: "88.216.182.32"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #5"
+    type: "hysteria2"
+    server: "88.216.182.3"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #6"
+    type: "hysteria2"
+    server: "88.216.182.3"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #7"
+    type: "hysteria2"
+    server: "88.216.182.91"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #8"
+    type: "hysteria2"
+    server: "88.216.182.92"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #9"
+    type: "hysteria2"
+    server: "88.216.182.93"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #10"
+    type: "hysteria2"
+    server: "88.216.182.94"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #11"
+    type: "hysteria2"
+    server: "88.216.182.95"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod]"
+    type: "hysteria2"
+    server: "88.216.57.129"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-us-102-154.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #2"
+    type: "hysteria2"
+    server: "88.216.57.136"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-us-102-154.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #3"
+    type: "hysteria2"
+    server: "88.216.57.137"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-us-102-154.w-mebel.pro"
+    skip-cert-verify: false
+  - name: "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #4"
+    type: "hysteria2"
+    server: "88.216.57.137"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-us-102-154.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #5"
+    type: "hysteria2"
+    server: "88.216.57.177"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-us-102-154.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #6"
+    type: "hysteria2"
+    server: "88.216.57.183"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-us-102-154.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #7"
+    type: "hysteria2"
+    server: "88.216.57.191"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-us-102-154.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #8"
+    type: "hysteria2"
+    server: "88.216.57.204"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-us-102-154.w-mebel.pro"
+    skip-cert-verify: false
+  - name: "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #9"
+    type: "hysteria2"
+    server: "88.216.57.204"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-us-102-154.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod]"
+    type: "hysteria2"
+    server: "88.216.63.92"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "nl-vlh.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #2"
+    type: "hysteria2"
+    server: "88.216.63.93"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "nl-vlh.w-mebel.pro"
+    skip-cert-verify: false
+  - name: "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #3"
+    type: "hysteria2"
+    server: "88.216.63.93"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "nl-vlh.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #4"
+    type: "hysteria2"
+    server: "88.216.63.95"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "nl-vlh.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #5"
+    type: "hysteria2"
+    server: "88.216.63.96"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "nl-vlh.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #12"
+    type: "hysteria2"
+    server: "88.216.70.2"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #13"
+    type: "hysteria2"
+    server: "88.216.70.54"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #14"
+    type: "hysteria2"
+    server: "88.216.70.81"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #15"
+    type: "hysteria2"
+    server: "88.216.70.91"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #16"
+    type: "hysteria2"
+    server: "88.216.70.91"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #17"
+    type: "hysteria2"
+    server: "88.216.70.97"
+    port: 443
+    password: "432a6c28-d3f3-4738-9324-a94141ae01f4"
+    udp: true
+    sni: "hy-direct-de.w-mebel.pro"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "Подписка #LSO© Hy2: 31 [#LSO - #LinSpisokObhod]"
     type: "hysteria2"
     server: "hy2.about.lso"
     port: 443
@@ -641,50 +807,72 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "Russia | static.rutube.ru | unknown | [#LSO - #LinSpisokObhod]"
       - "Russia | static.rutube.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | storage.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | vk.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "United States | www.apple.com | TCP | [#LSO - #LinSpisokObhod]"
+      - "United States | www.apple.com | TCP | [#LSO - #LinSpisokObhod] #2"
       - "Germany | usw.org | TCP | [#LSO - #LinSpisokObhod]"
       - "Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod]"
       - "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod]"
+      - "The Netherlands | cdn.bobrui.ca | unknown | [#LSO - #LinSpisokObhod]"
       - "Germany | 8d3887t.nl25.h1clayd.shop | TCP | [#LSO - #LinSpisokObhod]"
       - "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod]"
-      - "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod] #2"
-      - "Germany | de.rugate.org | unknown | [#LSO - #LinSpisokObhod]"
-      - "Russia | wl.vk.selfsteal.com | RAW | [#LSO - #LinSpisokObhod]"
-      - "Russia | wl.vk.selfsteal.com | unknown | [#LSO - #LinSpisokObhod]"
+      - "United States | www.ya.ru | TCP | [#LSO - #LinSpisokObhod]"
+      - "Germany | tobsec.pro | WebSocket | [#LSO - #LinSpisokObhod]"
       - "Russia | balancer.fast1984.io | GRPC | [#LSO - #LinSpisokObhod]"
-      - "Sweden | se.nosok-top.com | unknown | [#LSO - #LinSpisokObhod]"
-      - "Russia | tarli.rullerofthework.tattoo | unknown | [#LSO - #LinSpisokObhod]"
-      - "Germany | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
+      - "Russia | balancer.fast1984.io | GRPC | [#LSO - #LinSpisokObhod] #2"
       - "Russia | www.lenovo.com | unknown | [#LSO - #LinSpisokObhod]"
       - "Russia | www.lenovo.com | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod] #2"
-      - "Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod] #2"
-      - "France | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
-      - "France | passport.yandex.ru | unknown | [#LSO - #LinSpisokObhod]"
       - "Sweden | sech1.motherstifler.ru | unknown | [#LSO - #LinSpisokObhod]"
+      - "Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod] #2"
+      - "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod] #2"
+      - "France | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
+      - "The Netherlands | api-maps.yandex.ru | GRPC | [#LSO - #LinSpisokObhod]"
       - "Latvia | m.vk.com | TCP | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | stats.vk-portal.net | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | balancer.fast1984.io | GRPC | [#LSO - #LinSpisokObhod] #2"
-      - "Russia | trx.tools | WebSocket | [#LSO - #LinSpisokObhod]"
-      - "Sweden | sech1.motherstifler.ru | unknown | [#LSO - #LinSpisokObhod] #2"
-      - "Russia | smallyak.com | WebSocket | [#LSO - #LinSpisokObhod]"
       - "Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]"
-      - "185.215.132.17:1270"
-      - "🇺🇸 [WL] Сервер 53"
-      - "🇵🇹 [WL] Сервер 56"
-      - "🇵🇹 [WL] Сервер 63"
-      - "🇺🇸 [WL] Сервер 75"
-      - "🇺🇸 [WL] Сервер 99"
-      - "🇸🇰 [WL] Сервер 69"
-      - "🇺🇸 [WL] Сервер 100"
-      - "🇭🇺 [WL] Сервер 102"
-      - "🇮🇩 [WL] Сервер 58"
-      - "🇮🇩 [WL] Сервер 98"
-      - "Подписка #LSO© Hy2: 0 [#LSO - #LinSpisokObhod]"
+      - "🇺🇸 [WL] Сервер 65"
+      - "🇵🇹 [WL] Сервер 69"
+      - "🇵🇹 [WL] Сервер 81"
+      - "🇺🇸 [WL] Сервер 88"
+      - "🇺🇸 [WL] Сервер 137"
+      - "🇸🇰 [WL] Сервер 45"
+      - "38.99.82.25:11371"
+      - "🇭🇺 [WL] Сервер 111"
+      - "🇮🇩 [WL] Сервер 76"
+      - "🇮🇩 [WL] Сервер 108"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod]"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #2"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #3"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #4"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #5"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #6"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #7"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #8"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #9"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #10"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #11"
+      - "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod]"
+      - "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #2"
+      - "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #3"
+      - "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #4"
+      - "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #5"
+      - "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #6"
+      - "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #7"
+      - "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #8"
+      - "United States | hy-us-102-154.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #9"
+      - "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod]"
+      - "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #2"
+      - "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #3"
+      - "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #4"
+      - "The Netherlands | nl-vlh.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #5"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #12"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #13"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #14"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #15"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #16"
+      - "Germany | hy-direct-de.w-mebel.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod] #17"
+      - "Подписка #LSO© Hy2: 31 [#LSO - #LinSpisokObhod]"
 rules:
   - MATCH,PROXY
