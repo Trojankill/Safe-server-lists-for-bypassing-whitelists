@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-20 08:30:51 UTC
+# 2026-12-20 08:45:35 UTC
 proxies:
-  - name: "🇩🇪 Germany | 🌐 [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
     server: "87.228.33.73"
     port: 443
@@ -11,82 +11,17 @@ proxies:
     servername: "sel-edge.burn.best"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/client/events/eaa64d6c24f0/"
       headers:
         Host: "sel-edge.burn.best"
-  - name: "🇪🇪 Estonia [*CIDR]"
-    type: "vless"
-    server: "153.76.172.114"
-    port: 443
-    uuid: "258d856d-97a1-4401-8ffd-50b1fa51f05e"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "nl.myfreedom.rest"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇩🇪 Germany | [*CIDR]"
-    type: "vless"
-    server: "189.74.106.89"
-    port: 443
-    uuid: "5bd6186e-9b98-478b-b310-b8c3c16df49c"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api.kieselgarten.top"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany | 🌐 [*CIDR]"
-      - "🇪🇪 Estonia [*CIDR]"
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇩🇪 Germany | [*CIDR]"
+      - "🇩🇪 Germany [*CIDR]"
 rules:
   - MATCH,PROXY
