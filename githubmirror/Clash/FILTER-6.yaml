@@ -1,43 +1,26 @@
 # clash/mihomo subscription
-# 2026-12-20 19:45:38 UTC
+# 2026-12-20 20:01:02 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "147.45.212.189"
+    port: 9455
+    uuid: "078a882c-8d77-417c-8a91-bb91e6c3557e"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
+    servername: "cdnapi.dotameridian.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "edge"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+      grpc-service-name: "grpc"
   - name: "🇳🇱 The Netherlands | [*CIDR]"
     type: "vless"
     server: "189.74.114.124"
     port: 443
-    uuid: "3118312f-91a7-4d61-88bb-3d357cd7c70a"
+    uuid: "202cabf5-3b83-4a32-8d8a-c675f63d5037"
     udp: true
     tls: true
     servername: "portal.noordeno.space"
@@ -48,6 +31,52 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "3e99d50d5740985d"
+  - name: "🇳🇴 Norway [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "155.212.168.220"
+    port: 2096
+    uuid: "4e71e8df-c8af-41bb-9c75-b6c85b881a4b"
+    udp: true
+    tls: true
+    servername: "id.vk.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇫🇮 Finland | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "92.63.102.160"
+    port: 2096
+    uuid: "4e71e8df-c8af-41bb-9c75-b6c85b881a4b"
+    udp: true
+    tls: true
+    servername: "id.vk.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
   - name: "🇹🇷 Turkey | [*CIDR]"
     type: "vless"
     server: "194.87.118.215"
@@ -63,28 +92,63 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
+  - name: "🇳🇱 The Netherlands | [*CIDR] #2"
     type: "vless"
-    server: "sub-edge-07-1g.whitenw.net"
-    port: 20004
-    uuid: "ab7b79b4-b95a-444d-b04e-aa7afb59fbdd"
+    server: "189.74.114.124"
+    port: 443
+    uuid: "81f35560-22db-41b7-b3c8-cdeaea71ae6a"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ligastavok.ru"
+    servername: "portal.noordeno.space"
+    alpn:
+      - "h2"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
-    network: "tcp"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3e99d50d5740985d"
+  - name: "🇫🇮 Finland | [*CIDR]"
+    type: "vless"
+    server: "5.188.118.39"
+    port: 443
+    uuid: "ef15ab7f-fda3-4831-88ec-718e3e127e93"
+    udp: true
+    tls: true
+    servername: "cedar39.northcreek.top"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/api/cedar/c39-fi"
+      headers:
+        Host: "cedar39.northcreek.top"
   - name: "🇧🇬 Bulgaria [*CIDR]"
     type: "hysteria2"
     server: "189.74.114.180"
     port: 54183
-    password: "3118312f-91a7-4d61-88bb-3d357cd7c70a"
+    password: "202cabf5-3b83-4a32-8d8a-c675f63d5037"
     udp: true
     sni: "edge.rivenelo.top"
+    skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇫🇷 🇬🇧 🇳🇱 🇵🇱 [*CIDR]"
+    type: "hysteria2"
+    server: "85.192.30.117"
+    port: 8451
+    password: "64408419-5547-4e86-a5f9-0a7348e7ca79"
+    udp: true
+    sni: "rus.crovani.com"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 🇵🇱 [*CIDR]"
+    type: "hysteria2"
+    server: "85.192.30.117"
+    port: 8451
+    password: "8f8924c7-62b9-466c-83ce-7612e1a88470"
+    udp: true
+    sni: "rus.crovani.com"
     alpn:
       - "h3"
     skip-cert-verify: false
@@ -92,11 +156,16 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇩🇪 Germany | [*CIDR]"
       - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇺🇸 United States | 🌐 | [*CIDR]"
+      - "🇫🇮 Finland | 🌐 | [*CIDR]"
       - "🇹🇷 Turkey | [*CIDR]"
-      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
+      - "🇳🇱 The Netherlands | [*CIDR] #2"
+      - "🇫🇮 Finland | [*CIDR]"
       - "🇧🇬 Bulgaria [*CIDR]"
+      - "🌐 Anycast-IP | 🇫🇷 🇬🇧 🇳🇱 🇵🇱 [*CIDR]"
+      - "🌐 Anycast-IP | 🇫🇮 🇬🇧 🇵🇱 [*CIDR]"
 rules:
   - MATCH,PROXY
