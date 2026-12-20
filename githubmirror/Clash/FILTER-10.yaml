@@ -1,6 +1,23 @@
 # clash/mihomo subscription
-# 2026-12-20 03:30:49 UTC
+# 2026-12-20 03:45:35 UTC
 proxies:
+  - name: "LTE/5G Все операторы 🇪🇺"
+    type: "vless"
+    server: "cdn.playremote.stream"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    servername: "cdn.playremote.stream"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺"
     type: "vless"
     server: "171.22.130.16"
@@ -32,34 +49,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇨🇿"
-    type: "vless"
-    server: "45.129.142.94"
-    port: 443
-    uuid: "085c77f2-6e31-4f6f-9226-c809525690f4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.dn.se"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI"
-    network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #2"
-    type: "vless"
-    server: "5.23.54.154"
-    port: 9447
-    uuid: "085c77f2-6e31-4f6f-9226-c809525690f4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.swiggy.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI"
-    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #2"
     type: "vless"
     server: "5.231.240.131"
@@ -90,22 +79,7 @@ proxies:
       public-key: "3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4"
       short-id: "9f3c71a2b8d4e5f6"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪"
-    type: "vless"
-    server: "2.26.252.224"
-    port: 443
-    uuid: "1808214d-234a-4200-be79-177b44ce66dc"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cdn.ge1.video-hub.cloud"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "xgjh4INLejIsR8DCnlOOKV9nK6fKIg1TtB5hhYfahhs"
-      short-id: "81ea"
-    network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇸🇪"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #2"
     type: "vless"
     server: "188.68.220.238"
     port: 443
@@ -178,21 +152,6 @@ proxies:
       public-key: "gNIk9M0_JAgXNkEoWxPFBkZYyLBSbXEyRgpTg63W8xE"
       short-id: "19aa25f681923dc8"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #5"
-    type: "vless"
-    server: "157.22.192.233"
-    port: 443
-    uuid: "235235d8-698d-4d1e-8174-f81d8ec0991d"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.wildberries.ru"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
-      short-id: "843f1527bf032568"
-    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #5"
     type: "vless"
     server: "694331t.pl9.pellwick.top"
@@ -221,23 +180,36 @@ proxies:
       public-key: "C90opmMUMenRE7ZCwZag-c8VqbW-hC7F1WToxWsBins"
       short-id: "4bda0c0b9e54b8ee"
     network: "tcp"
-  - name: "tg:VLESSFORU 🇷🇺"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #7"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "165.231.99.26"
+    port: 8443
+    uuid: "291716cb-28cc-4259-8245-931628407981"
     udp: true
     tls: true
-    servername: "dl.google.com"
+    flow: "xtls-rprx-vision"
+    servername: "admin.adhara.gripe"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #8"
+    type: "vless"
+    server: "46.149.76.251"
+    port: 443
+    uuid: "2a4f9963-d5a9-455b-b351-cf34e7e70757"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.blokker.nl"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #7"
+      public-key: "tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4"
+      short-id: "99b8d353e73e0b27"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #9"
     type: "vless"
     server: "109.121.44.141"
     port: 443
@@ -252,22 +224,7 @@ proxies:
       public-key: "AtXqS-L1r3dSuJJnrsChZ9owoREXOUEp5OtKx_5pA3E"
       short-id: "da6e2825797e4402"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇺🇸"
-    type: "vless"
-    server: "212.189.23.6"
-    port: 5457
-    uuid: "32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api.adidas.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw"
-      short-id: "9da3779ceafd"
-    network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #6"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #5"
     type: "vless"
     server: "48.102.217.196"
     port: 443
@@ -282,7 +239,7 @@ proxies:
       public-key: "QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I"
       short-id: "197e9c7abe"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #7"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #6"
     type: "vless"
     server: "95.81.123.150"
     port: 8443
@@ -296,65 +253,20 @@ proxies:
       public-key: "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs"
       short-id: "11fabcaec9235f38"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇪🇪"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇭🇰"
     type: "vless"
-    server: "79.98.37.72"
-    port: 443
-    uuid: "40beb96b-af33-4fa6-ab7b-70e41b48eb7d"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ee.nnj.moscow"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "iwqDw8bgai9eNlQ8eWuxSfzCp7dgoqGiPrrKJq90vEQ"
-      short-id: "0ff6fd2afb7d9f40"
-    network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇺🇸 #2"
-    type: "vless"
-    server: "84.32.61.208"
-    port: 443
-    uuid: "40beb96b-af33-4fa6-ab7b-70e41b48eb7d"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "usa.nnj.moscow"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "6mNRUuunYECt_QsFBdKj99qm7HlovtyyRJkT-nYARDE"
-      short-id: "b08492d53d11cb85"
-    network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #2"
-    type: "vless"
-    server: "95.85.232.109"
-    port: 443
-    uuid: "40beb96b-af33-4fa6-ab7b-70e41b48eb7d"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "de2.nnj.moscow"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r8dVoVHAAezmqVYJ2zHBWVGO6hVmejys0K5K1mm5ES4"
-      short-id: "bf080c5838e18997"
-    network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #8"
-    type: "vless"
-    server: "84.75.64.108"
+    server: "82.24.145.119"
     port: 443
     uuid: "45e66283-51ea-4184-8104-bef27b73b989"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "bcd707t.es21.hopnode.icu"
+    servername: "8cc3e3t.us14.garnetvale.icu"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY"
-      short-id: "44c5c40fa91e2b97"
+      public-key: "7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI"
+      short-id: "0fce982486ad9e62"
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇫🇮"
     type: "vless"
@@ -371,7 +283,7 @@ proxies:
       public-key: "AEPyRVLJtp3jfiGx-pSBtFE7qcM7QNYepSTSEDsybWw"
       short-id: "3267035d8d775dbd"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #8"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #7"
     type: "vless"
     server: "147.45.97.130"
     port: 2066
@@ -386,7 +298,21 @@ proxies:
       public-key: "kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg"
       short-id: "1b2a3f"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #9"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #10"
+    type: "vless"
+    server: "13.143.141.142"
+    port: 15443
+    uuid: "514ece91-3091-4b6a-b2be-344276bc57c1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "pine-cabinet-l26.river-fishing.org"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #11"
     type: "vless"
     server: "212.46.33.88"
     port: 443
@@ -401,7 +327,37 @@ proxies:
       public-key: "z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo"
       short-id: "9c2378562188c3cb"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #10"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇵🇱"
+    type: "vless"
+    server: "178.236.240.252"
+    port: 443
+    uuid: "55431673-e483-4515-b2c5-fec561b0b6a7"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "uni-pl.wgcsrv.stream"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "CKvI4MjnmZe3Dk4rPmLkaacfqSEfA_64TbveU9SH9Rs"
+      short-id: "b12dd60b9ce55810"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇮🇱"
+    type: "vless"
+    server: "33999at.de22.hopnode.icu"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "33999at.de22.hopnode.icu"
+    client-fingerprint: "random"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q"
+      short-id: "217d9020b82aa769"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇸🇪"
     type: "vless"
     server: "a108bdg.ee2.dunmore.icu"
     port: 443
@@ -417,7 +373,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "28931f595cd0"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #11"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇸🇪 #2"
     type: "vless"
     server: "e04d99t.ee2.dunmore.icu"
     port: 443
@@ -431,6 +387,21 @@ proxies:
       public-key: "kqvuwZ1_sVO9Ga7XRcb6F04zDRX85JjHUdMTnDzr4CE"
       short-id: "1d65d7fe60cb2933"
     network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #8"
+    type: "vless"
+    server: "147.45.221.88"
+    port: 443
+    uuid: "59069caf-4a9e-40af-8c1b-38a3ebc1199d"
+    udp: true
+    tls: true
+    servername: "nd2.efv.me"
+    alpn:
+      - "h2"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "media.60d44c201fc77d48.SessionGateway"
   - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #12"
     type: "vless"
     server: "103.118.210.17"
@@ -476,20 +447,6 @@ proxies:
       public-key: "ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE"
       short-id: "d81829213f791f06"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #14"
-    type: "vless"
-    server: "196.240.125.198"
-    port: 8443
-    uuid: "5e491620-2c31-4b1e-81c7-f3e8bf2d557e"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "admin.adhara.gripe"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #9"
     type: "vless"
     server: "37.139.33.70"
@@ -504,7 +461,7 @@ proxies:
     reality-opts:
       public-key: "z-TKWOWgZLfzQ-wNdwXQqVwaUgCmbchM2Xtrk1NGynU"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇭🇰"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇭🇰 #2"
     type: "vless"
     server: "187.54.52.254"
     port: 15670
@@ -518,6 +475,20 @@ proxies:
     reality-opts:
       public-key: "V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q"
       short-id: "d405e0cb146f67f2"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇪🇪"
+    type: "vless"
+    server: "4d4f0et.ee5.tidalnest.shop"
+    port: 443
+    uuid: "63752397-93b6-4508-960e-d02af372e220"
+    udp: true
+    tls: true
+    servername: "4d4f0et.ee5.tidalnest.shop"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
+      short-id: "e8295d03424ff37a"
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇸🇬"
     type: "vless"
@@ -534,7 +505,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #15"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #14"
     type: "vless"
     server: "167.71.75.187"
     port: 8443
@@ -564,7 +535,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇭🇰 #2"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇭🇰 #3"
     type: "vless"
     server: "139.28.169.103"
     port: 443
@@ -580,6 +551,21 @@ proxies:
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #10"
     type: "vless"
+    server: "46.19.64.16"
+    port: 31444
+    uuid: "6eb762c0-c9b7-4d89-8e57-d575ec1ccee8"
+    udp: true
+    tls: true
+    servername: "balancer.fast1984.io"
+    alpn:
+      - "h2"
+    client-fingerprint: "ios"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "reserve-grpc"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #11"
+    type: "vless"
     server: "russia-tcp.h1.vpnprime.ru"
     port: 443
     uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
@@ -592,7 +578,7 @@ proxies:
       public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
       short-id: "ec25ece1e3a2ca63"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #11"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #12"
     type: "vless"
     server: "45.8.146.172"
     port: 443
@@ -607,22 +593,53 @@ proxies:
       public-key: "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg"
       short-id: "f78bf48629ccc913"
     network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇵🇱 #2"
+    type: "vless"
+    server: "80.47.20.12"
+    port: 443
+    uuid: "7719e0a6-0308-4b56-a41e-0d38fe94b920"
+    udp: true
+    tls: true
+    servername: "rpc.happylumenplot.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "kfJ2VbSF9OylqDaPu3ZN3_36JSdaMdPFYHG5EWl7shY"
+      short-id: "99afe86e8a866dba"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "hub.v1.ApiService"
   - name: "Бесплатный VPN tg:VLESSFORU 🇨🇭"
     type: "vless"
-    server: "cli3211.ch2-dlw31.wcloud.su"
+    server: "179.236.128.67"
     port: 443
     uuid: "78a6a052-b09d-4004-b6f0-0afcf6dba8cd"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
     servername: "cli3211.ch2-dlw31.wcloud.su"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "qpjKZU9NAc8OQPtoi7bHOZ5hbTi0x9enWL1K2Wo4lwU"
       short-id: "5e482e2e95764cee"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #12"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪"
+    type: "vless"
+    server: "185.125.50.3"
+    port: 443
+    uuid: "7a62ec9a-03fc-49ad-a8a5-da4484ffb5c5"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "gr4.yndx-game.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #13"
     type: "vless"
     server: "177.1.183.248"
     port: 443
@@ -637,23 +654,7 @@ proxies:
       public-key: "e0XN30P1ZG-DhBC7IZsrkXOuEnI9dgOOurKdptQKt1Q"
       short-id: "fff3b566e03082ee"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇺🇸 #3"
-    type: "vless"
-    server: "172.64.80.1"
-    port: 443
-    uuid: "8344360f-0349-4784-a19f-33fd92e89389"
-    udp: true
-    tls: true
-    servername: "sync.2ml.bid"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "v3-direct"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #13"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #14"
     type: "vless"
     server: "212.109.218.189"
     port: 443
@@ -668,7 +669,21 @@ proxies:
       public-key: "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE"
       short-id: "0c203e78519eb899"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #14"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇸🇪 #3"
+    type: "vless"
+    server: "88.216.129.235"
+    port: 443
+    uuid: "86639f16-0e97-4750-931e-1ce422b8d03c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "sech1.motherstifler.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "WvP18I78JOkxpchDrGoDTLiNcg0E77zdyj_U67OkVUc"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #15"
     type: "vless"
     server: "91.132.190.191"
     port: 443
@@ -677,13 +692,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.wildberries.ru"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
       short-id: "793396d68d218397"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇵🇱"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇵🇱 #3"
     type: "vless"
     server: "135.126.119.47"
     port: 443
@@ -698,7 +713,7 @@ proxies:
       public-key: "Uj--lu_WVQ5fSRfJ3LjE-7nhnbdC3B2mgsnhTepXt3w"
       short-id: "7ed9232f"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇵🇱 #2"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇵🇱 #4"
     type: "vless"
     server: "ger2.fghy27.top"
     port: 443
@@ -712,6 +727,51 @@ proxies:
     reality-opts:
       public-key: "Uj--lu_WVQ5fSRfJ3LjE-7nhnbdC3B2mgsnhTepXt3w"
       short-id: "7ed9232f"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #2"
+    type: "vless"
+    server: "48.102.36.78"
+    port: 443
+    uuid: "8a6251d2-bfeb-4482-a9d5-f37aa80f8ed9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "48.102.36.78"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "HX80ZWmaQY2-9ISbSSH1mZ4vFHyz65CJQB5psBIeyg4"
+      short-id: "2c06284a7c7c25e4"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇵🇱 #5"
+    type: "vless"
+    server: "77.83.246.88"
+    port: 443
+    uuid: "8a6251d2-bfeb-4482-a9d5-f37aa80f8ed9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "77.83.246.88"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "DS9mX6cMb5wvwFzga8yN2NLbs7soXM7038_P23yPKwk"
+      short-id: "8ffa160e608bf539"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #15"
+    type: "vless"
+    server: "94.183.229.87"
+    port: 443
+    uuid: "8a6251d2-bfeb-4482-a9d5-f37aa80f8ed9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "94.183.229.87"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "HX80ZWmaQY2-9ISbSSH1mZ4vFHyz65CJQB5psBIeyg4"
+      short-id: "2c06284a7c7c25e4"
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #16"
     type: "vless"
@@ -729,7 +789,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "stats"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #15"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #16"
     type: "vless"
     server: "185.12.127.163"
     port: 443
@@ -744,7 +804,7 @@ proxies:
       public-key: "1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI"
       short-id: "e6ceaacce552a2fc"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #16"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #17"
     type: "vless"
     server: "orbit884.quorven.org"
     port: 443
@@ -775,21 +835,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "stats"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #17"
-    type: "vless"
-    server: "135.106.140.229"
-    port: 443
-    uuid: "9e329339-2977-000a-a8ae-de205b008eb1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "spirit.quietfield.tv"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "aTnPQZUMeZzQq7ztmiy55iOWVoydZSaS68WGITFSyzI"
-      short-id: "a443c3ca7bb5d14f"
-    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #18"
     type: "vless"
     server: "77.246.158.225"
@@ -807,18 +852,18 @@ proxies:
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #19"
     type: "vless"
-    server: "129.101.103.13"
+    server: "135.106.140.229"
     port: 443
-    uuid: "9e329339-2977-000d-a8ae-de205b008eb1"
+    uuid: "9e329339-2977-000b-a8ae-de205b008eb1"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "time.quietfield.tv"
+    servername: "spirit.quietfield.tv"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "9-Pa007M4tuYOkli_KW_--ToteyS1zFh214G9ARcilY"
-      short-id: "ae3bcdd54ac7cf36"
+      public-key: "aTnPQZUMeZzQq7ztmiy55iOWVoydZSaS68WGITFSyzI"
+      short-id: "a443c3ca7bb5d14f"
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #20"
     type: "vless"
@@ -849,6 +894,21 @@ proxies:
     reality-opts:
       public-key: "FIdlnSZJaD127JUFoLncD3775SYvRYoLgjLQcPjBGwg"
     network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #22"
+    type: "vless"
+    server: "85.198.81.121"
+    port: 8443
+    uuid: "9e329339-2977-4de0-a8ae-de205b008eb1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "face3d.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1ZQka3h5mp7s4tiOKPPKcTzjCjSJYombFHCbKXbkbGY"
+      short-id: "1e046240e98b5a3a"
+    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇫🇮 #2"
     type: "vless"
     server: "144.31.7.224"
@@ -864,22 +924,6 @@ proxies:
       public-key: "R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg"
       short-id: "4ea7e74904da4c0f"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇵🇱 #3"
-    type: "vless"
-    server: "212.127.91.20"
-    port: 443
-    uuid: "9f626c29-4a65-4603-908c-36479272f988"
-    udp: true
-    tls: true
-    servername: "media-6ce2.darklinesrv.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "mobile.api.Event"
   - name: "Бесплатный VPN tg:VLESSFORU 🇬🇧 #2"
     type: "vless"
     server: "79.176.49.105"
@@ -895,7 +939,7 @@ proxies:
       public-key: "dqeXwnfBrE5wuuKtEGWLYW0a7l9HpPm-CA2Jtmgwo1k"
       short-id: "20e4764022d5c054"
     network: "tcp"
-  - name: "LTE/5G Все операторы 🇪🇺"
+  - name: "LTE/5G Все операторы 🇪🇺 #2"
     type: "vless"
     server: "87.242.95.122"
     port: 443
@@ -911,7 +955,23 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "/v1/segment/9f3c1a7be04d2856/Tun|Fetch"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #22"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇱🇹"
+    type: "vless"
+    server: "89.106.4.35"
+    port: 443
+    uuid: "abd77544-5413-40a2-a66d-c95de47cd2eb"
+    udp: true
+    tls: true
+    servername: "us.afrolitva.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "app.v1.SyncService"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #23"
     type: "vless"
     server: "176.108.241.207"
     port: 443
@@ -920,13 +980,28 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "ae1.nfnpx.online"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "dXE5v17-DZRQINbMF3MKScHYtw9HG6G6M8i2dvNp3g4"
       short-id: "c913b4746db7a8e9"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #23"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #24"
+    type: "vless"
+    server: "176.109.108.159"
+    port: 443
+    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "by2.nfnpx.online"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8"
+      short-id: "105c8ced5e3ffd65"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #25"
     type: "vless"
     server: "136.234.21.165"
     port: 57133
@@ -940,7 +1015,7 @@ proxies:
       public-key: "C90opmMUMenRE7ZCwZag-c8VqbW-hC7F1WToxWsBins"
       short-id: "4bda0c0b9e54b8ee"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇺🇸 #4"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇺🇸"
     type: "vless"
     server: "176.126.122.121"
     port: 443
@@ -956,20 +1031,34 @@ proxies:
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #18"
     type: "vless"
-    server: "94.183.208.171"
-    port: 2053
-    uuid: "cd1229ad-e1e5-4c79-99ac-613094428227"
+    server: "45.141.131.28"
+    port: 443
+    uuid: "d2dcaa3d-be05-4520-92bb-c51305d8e7c0"
     udp: true
     tls: true
-    servername: "api-maps.yandex.ru"
+    flow: "xtls-rprx-vision"
+    servername: "cdn.nl2.video-hub.cloud"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "FtdsU_DLWDJ1Fk7NESJAy_S0ezFFL_gaslsFDF23KCw"
-      short-id: "7fe0c1c54e89aaae"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "ApiMapsYandex"
+      public-key: "xgjh4INLejIsR8DCnlOOKV9nK6fKIg1TtB5hhYfahhs"
+      short-id: "81ea"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #26"
+    type: "vless"
+    server: "82.202.157.252"
+    port: 443
+    uuid: "d314c3c7-b8a1-4353-8266-3f5396146e4f"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "kz.greatecloud.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇰🇿 #2"
     type: "vless"
     server: "82.41.30.154"
@@ -985,7 +1074,7 @@ proxies:
       public-key: "1p10oE7CA9kF1GfVojXL-dFEZcLWOUe_o3kzZ7wkMh0"
       short-id: "2ba424279b"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #24"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #27"
     type: "vless"
     server: "157.22.192.234"
     port: 443
@@ -1000,22 +1089,7 @@ proxies:
       public-key: "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg"
       short-id: "14b06766e0c1d3b2"
     network: "tcp"
-  - name: "tg:VLESSFORU 🇷🇺 #2"
-    type: "vless"
-    server: "192.144.36.53"
-    port: 443
-    uuid: "d97468ca-8815-2139-9a20-ce4c75ee9844"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "entry18.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "safari"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "LTE/5G Все операторы 🇪🇺 #2"
+  - name: "LTE/5G Все операторы 🇪🇺 #3"
     type: "vless"
     server: "trx.tools"
     port: 443
@@ -1032,21 +1106,6 @@ proxies:
       path: "/api/v2/partner-ddg/"
       headers:
         Host: "s677777.autokupol.ru"
-  - name: "LTE/5G Все операторы 🇪🇺 #3"
-    type: "vless"
-    server: "185.86.145.52"
-    port: 11488
-    uuid: "e27ae355-8d9d-4618-bfd8-d34ca8d74c2a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "wn-se39.static-s3.org"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "QY9wsAApM1701hwITPvpYgO6rivYa8hs46OEz6krNjQ"
-      short-id: "5dd0808a325f6362"
-    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #3"
     type: "vless"
     server: "31.56.214.112"
@@ -1061,6 +1120,21 @@ proxies:
     reality-opts:
       public-key: "f25sygANXTpzdc9YPCwkggwSmm3piA3BluSeHdfG-hg"
       short-id: "036411ca32369f4e"
+    network: "tcp"
+  - name: "LTE/5G Все операторы 🇪🇺 #4"
+    type: "vless"
+    server: "171.22.74.79"
+    port: 443
+    uuid: "e5536a2d-8f2a-4f05-aa5b-dad45fad7a0a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "mirror.ifixlab.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0D01nocZcygRdRYxappT_jS_0y7pDIjlWkkOrfe2-jI"
+      short-id: "cce8423452ad07d5"
     network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #19"
     type: "vless"
@@ -1107,7 +1181,7 @@ proxies:
       public-key: "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA"
       short-id: "66b0cc1f14a27ff9"
     network: "tcp"
-  - name: "LTE/5G Все операторы 🇪🇺 #4"
+  - name: "LTE/5G Все операторы 🇪🇺 #5"
     type: "vless"
     server: "185.86.145.118"
     port: 2053
@@ -1124,22 +1198,82 @@ proxies:
       path: "/api/v2/events"
       headers:
         Host: "smallyak.com"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇳🇱 #20"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇸🇪 #4"
     type: "vless"
-    server: "2.27.21.205"
-    port: 8443
-    uuid: "f1e25731-9a46-4945-a39d-ded9089a2bdd"
+    server: "84.32.154.99"
+    port: 443
+    uuid: "f0b8f9dd-7573-4e89-9183-69b737181386"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "s3-nl2.ms7pc.shop"
+    servername: "nordway.superbuba.top"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "CN6-L2XxNEobgfqVYNYAi7ZJ3ogpgrqOUs8r11JRVls"
-      short-id: "b3c9d1e5f7a2b4c6"
+      public-key: "aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q"
+      short-id: "4fa44664f6a566d3"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #25"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #28"
+    type: "vless"
+    server: "153.76.171.86"
+    port: 2096
+    uuid: "f3f81160-095b-4f80-9725-b6cbf75b2686"
+    udp: true
+    tls: true
+    servername: "id.vk.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #29"
+    type: "vless"
+    server: "168.113.180.115"
+    port: 2096
+    uuid: "f3f81160-095b-4f80-9725-b6cbf75b2686"
+    udp: true
+    tls: true
+    servername: "id.vk.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇵🇱 #6"
+    type: "vless"
+    server: "89.125.234.59"
+    port: 443
+    uuid: "f4b0b933-7162-456c-a5bc-f0158f0b84d3"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "dobzhe.online"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "sQzmwbj2F5yqsC8lQcVCRbJphuSGbPhi1aWxfbE8rV0"
+      short-id: "5f58b1f13148f906"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇬🇧 #3"
+    type: "vless"
+    server: "179.236.128.135"
+    port: 8443
+    uuid: "fcba1a88-fb48-4a23-83db-6885f1cd024d"
+    udp: true
+    tls: true
+    servername: "cli3032.gb2-dkads.wcloud.su"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #30"
     type: "vless"
     server: "194.55.245.93"
     port: 443
@@ -1154,7 +1288,7 @@ proxies:
       public-key: "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI"
       short-id: "14cb261561314187"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #26"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #31"
     type: "vless"
     server: "lve.chick-chirik.com"
     port: 443
@@ -1169,48 +1303,6 @@ proxies:
       public-key: "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI"
       short-id: "14cb261561314187"
     network: "tcp"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇺🇸 #5"
-    type: "trojan"
-    server: "108.62.160.192"
-    port: 8443
-    password: "790c6741-ea40-4af2-99e5-8eaf193d8acc"
-    udp: true
-    sni: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/tr/xgIpW572ghv1vWk0aW9?ed=2560"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇮🇱"
-    type: "trojan"
-    server: "185.239.48.154"
-    port: 8443
-    password: "790c6741-ea40-4af2-99e5-8eaf193d8acc"
-    udp: true
-    sni: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/tr/xgIpW572ghv1vWk0aW9"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇰🇿 #3"
-    type: "trojan"
-    server: "80.90.182.102"
-    port: 443
-    password: "790c6741-ea40-4af2-99e5-8eaf193d8acc"
-    udp: true
-    sni: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/tr/xgIpW572ghv1vWk0aW9"
   - name: "Бесплатный VPN tg:VLESSFORU 🇸🇬 #2"
     type: "trojan"
     server: "45.129.228.124"
@@ -1219,51 +1311,31 @@ proxies:
     udp: true
     sni: "hk.catxstar.com"
     skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇹🇷"
+  - name: "tg:VLESSFORU 🇳🇱 ⚡"
     type: "hysteria2"
-    server: "153.56.248.73"
-    port: 443
-    password: "50e5a764-4a91-477a-b7be-79a75a63feeb"
+    server: "189.74.114.179"
+    port: 54183
+    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
     udp: true
-    sni: "www.paperandpaths.eu"
+    sni: "edge.rivenelo.top"
+    skip-cert-verify: false
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺 #32"
+    type: "hysteria2"
+    server: "189.74.114.212"
+    port: 54183
+    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
+    udp: true
+    sni: "edge.rivenelo.top"
+    skip-cert-verify: false
+  - name: "tg:VLESSFORU top ping 🇳🇱"
+    type: "hysteria2"
+    server: "edge.rivenelo.top"
+    port: 54183
+    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
+    udp: true
+    sni: "edge.rivenelo.top"
     skip-cert-verify: false
   - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #5"
-    type: "hysteria2"
-    server: "5.175.138.200"
-    port: 443
-    password: "50e5a764-4a91-477a-b7be-79a75a63feeb"
-    udp: true
-    sni: "www.kanatetrad.com"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #6"
-    type: "hysteria2"
-    server: "5.175.138.220"
-    port: 443
-    password: "50e5a764-4a91-477a-b7be-79a75a63feeb"
-    udp: true
-    sni: "www.skynotebook.org"
-    skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #7"
-    type: "hysteria2"
-    server: "5.175.138.225"
-    port: 443
-    password: "50e5a764-4a91-477a-b7be-79a75a63feeb"
-    udp: true
-    sni: "www.braziltoday.net"
-    skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #8"
-    type: "hysteria2"
-    server: "93.123.85.133"
-    port: 443
-    password: "50e5a764-4a91-477a-b7be-79a75a63feeb"
-    udp: true
-    sni: "www.mowimy.net"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #9"
     type: "hysteria2"
     server: "94.249.177.44"
     port: 443
@@ -1271,15 +1343,7 @@ proxies:
     udp: true
     sni: "suboard.net"
     skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #10"
-    type: "hysteria2"
-    server: "94.249.189.254"
-    port: 443
-    password: "50e5a764-4a91-477a-b7be-79a75a63feeb"
-    udp: true
-    sni: "podcasts.radiopult.net"
-    skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇹🇷 #2"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇹🇷"
     type: "hysteria2"
     server: "194.146.47.110"
     port: 443
@@ -1287,7 +1351,7 @@ proxies:
     udp: true
     sni: "decoderkernel.newbuzideas.org"
     skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇹🇷 #3"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇹🇷 #2"
     type: "hysteria2"
     server: "5.175.136.248"
     port: 443
@@ -1295,7 +1359,7 @@ proxies:
     udp: true
     sni: "parcelgamma.ratethatrestaurant.org"
     skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #11"
+  - name: "tg:VLESSFORU top speed 🇩🇪"
     type: "hysteria2"
     server: "179.236.128.5"
     port: 443
@@ -1303,7 +1367,7 @@ proxies:
     udp: true
     sni: "cli3495.de2-vk6.wcloud.su"
     skip-cert-verify: false
-  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #12"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇩🇪 #6"
     type: "hysteria2"
     server: "cli3495.de2-vk6.wcloud.su"
     port: 443
@@ -1315,98 +1379,101 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "LTE/5G Все операторы 🇪🇺"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱"
-      - "Бесплатный VPN tg:VLESSFORU 🇨🇿"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #2"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #2"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #3"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪"
-      - "Бесплатный VPN tg:VLESSFORU 🇸🇪"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #2"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #3"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #4"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #4"
       - "Бесплатный VPN tg:VLESSFORU 🇰🇿"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #5"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #5"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #6"
-      - "tg:VLESSFORU 🇷🇺"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #7"
-      - "Бесплатный VPN tg:VLESSFORU 🇺🇸"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #6"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #7"
-      - "Бесплатный VPN tg:VLESSFORU 🇪🇪"
-      - "Бесплатный VPN tg:VLESSFORU 🇺🇸 #2"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #2"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #8"
-      - "Бесплатный VPN tg:VLESSFORU 🇫🇮"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #8"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #9"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #5"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #6"
+      - "Бесплатный VPN tg:VLESSFORU 🇭🇰"
+      - "Бесплатный VPN tg:VLESSFORU 🇫🇮"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #7"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #10"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #11"
+      - "Бесплатный VPN tg:VLESSFORU 🇵🇱"
+      - "Бесплатный VPN tg:VLESSFORU 🇮🇱"
+      - "Бесплатный VPN tg:VLESSFORU 🇸🇪"
+      - "Бесплатный VPN tg:VLESSFORU 🇸🇪 #2"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #8"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #12"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #13"
       - "Бесплатный VPN tg:VLESSFORU 🇬🇧"
-      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #14"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #9"
-      - "Бесплатный VPN tg:VLESSFORU 🇭🇰"
-      - "Бесплатный VPN tg:VLESSFORU 🇸🇬"
-      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #15"
-      - "Бесплатный VPN tg:VLESSFORU 🇫🇷"
       - "Бесплатный VPN tg:VLESSFORU 🇭🇰 #2"
+      - "Бесплатный VPN tg:VLESSFORU 🇪🇪"
+      - "Бесплатный VPN tg:VLESSFORU 🇸🇬"
+      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #14"
+      - "Бесплатный VPN tg:VLESSFORU 🇫🇷"
+      - "Бесплатный VPN tg:VLESSFORU 🇭🇰 #3"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #10"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #11"
-      - "Бесплатный VPN tg:VLESSFORU 🇨🇭"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #12"
-      - "Бесплатный VPN tg:VLESSFORU 🇺🇸 #3"
+      - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #2"
+      - "Бесплатный VPN tg:VLESSFORU 🇨🇭"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #13"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #14"
-      - "Бесплатный VPN tg:VLESSFORU 🇵🇱"
-      - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #2"
-      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #16"
+      - "Бесплатный VPN tg:VLESSFORU 🇸🇪 #3"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #15"
+      - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #3"
+      - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #4"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #2"
+      - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #5"
+      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #15"
+      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #16"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #16"
-      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #17"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #17"
+      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #17"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #18"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #19"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #20"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #21"
-      - "Бесплатный VPN tg:VLESSFORU 🇫🇮 #2"
-      - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #3"
-      - "Бесплатный VPN tg:VLESSFORU 🇬🇧 #2"
-      - "LTE/5G Все операторы 🇪🇺"
       - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #22"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #23"
-      - "Бесплатный VPN tg:VLESSFORU 🇺🇸 #4"
-      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #18"
-      - "Бесплатный VPN tg:VLESSFORU 🇰🇿 #2"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #24"
-      - "tg:VLESSFORU 🇷🇺 #2"
+      - "Бесплатный VPN tg:VLESSFORU 🇫🇮 #2"
+      - "Бесплатный VPN tg:VLESSFORU 🇬🇧 #2"
       - "LTE/5G Все операторы 🇪🇺 #2"
+      - "Бесплатный VPN tg:VLESSFORU 🇱🇹"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #23"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #24"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #25"
+      - "Бесплатный VPN tg:VLESSFORU 🇺🇸"
+      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #18"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #26"
+      - "Бесплатный VPN tg:VLESSFORU 🇰🇿 #2"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #27"
       - "LTE/5G Все операторы 🇪🇺 #3"
       - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #3"
+      - "LTE/5G Все операторы 🇪🇺 #4"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #19"
       - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #4"
       - "Бесплатный VPN tg:VLESSFORU 🇧🇦"
-      - "LTE/5G Все операторы 🇪🇺 #4"
-      - "Бесплатный VPN tg:VLESSFORU 🇳🇱 #20"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #25"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #26"
-      - "Бесплатный VPN tg:VLESSFORU 🇺🇸 #5"
-      - "Бесплатный VPN tg:VLESSFORU 🇮🇱"
-      - "Бесплатный VPN tg:VLESSFORU 🇰🇿 #3"
+      - "LTE/5G Все операторы 🇪🇺 #5"
+      - "Бесплатный VPN tg:VLESSFORU 🇸🇪 #4"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #28"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #29"
+      - "Бесплатный VPN tg:VLESSFORU 🇵🇱 #6"
+      - "Бесплатный VPN tg:VLESSFORU 🇬🇧 #3"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #30"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #31"
       - "Бесплатный VPN tg:VLESSFORU 🇸🇬 #2"
-      - "Бесплатный VPN tg:VLESSFORU 🇹🇷"
+      - "tg:VLESSFORU 🇳🇱 ⚡"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺 #32"
+      - "tg:VLESSFORU top ping 🇳🇱"
       - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #5"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #6"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #7"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #8"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #9"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #10"
+      - "Бесплатный VPN tg:VLESSFORU 🇹🇷"
       - "Бесплатный VPN tg:VLESSFORU 🇹🇷 #2"
-      - "Бесплатный VPN tg:VLESSFORU 🇹🇷 #3"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #11"
-      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #12"
+      - "tg:VLESSFORU top speed 🇩🇪"
+      - "Бесплатный VPN tg:VLESSFORU 🇩🇪 #6"
 rules:
   - MATCH,PROXY
