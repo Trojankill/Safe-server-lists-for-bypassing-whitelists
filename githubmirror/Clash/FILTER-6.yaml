@@ -1,34 +1,35 @@
 # clash/mihomo subscription
-# 2026-12-20 04:15:34 UTC
+# 2026-12-20 04:30:47 UTC
 proxies:
-  - name: "🇷🇺 Russia | [*CIDR]"
+  - name: "🇪🇪 Estonia [*CIDR]"
     type: "vless"
-    server: "194.87.148.98"
-    port: 8443
-    uuid: "085c77f2-6e31-4f6f-9226-c809525690f4"
+    server: "153.76.172.114"
+    port: 443
+    uuid: "00e4d25e-c1b8-4335-b1fc-674d778c786d"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "github.com"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI"
-    network: "tcp"
-  - name: "🇮🇳 India | [*CIDR]"
-    type: "vless"
-    server: "5.23.54.154"
-    port: 9447
-    uuid: "085c77f2-6e31-4f6f-9226-c809525690f4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.swiggy.com"
+    servername: "nl.myfreedom.rest"
+    alpn:
+      - "h2"
     client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI"
     network: "tcp"
+  - name: "🇺🇸 United States | [*CIDR]"
+    type: "vless"
+    server: "72.56.237.246"
+    port: 9474
+    uuid: "275b7b56-61f7-4810-b886-bbfaddbc706c"
+    udp: true
+    tls: true
+    servername: "photos.dotameridian.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -37,7 +38,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -61,36 +62,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
+  - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
-    server: "196.240.125.198"
-    port: 8443
-    uuid: "5e491620-2c31-4b1e-81c7-f3e8bf2d557e"
+    server: "136.234.21.162"
+    port: 22981
+    uuid: "2fd63417-41cd-49a4-837f-19b897ac218f"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "admin.adhara.gripe"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
-    type: "vless"
-    server: "171.22.134.252"
-    port: 443
-    uuid: "c963cc37-904e-4db9-8b9c-52f3872495c0"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "amam.granula74.ru"
+    servername: "d3c3bdt.de38.lindqvist.icu"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "p0M6RumtfcATPNPUIFnFcgWy2rzk2gGVWx21sql1hV0"
-      short-id: "8238d76df92c2560"
+      public-key: "OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg"
+      short-id: "9c2e0554927f104f"
     network: "tcp"
-  - name: "🇰🇿 Kazakhstan [*CIDR]"
+  - name: "🇰🇿 Kazakhstan | [*CIDR]"
     type: "vless"
     server: "82.202.157.252"
     port: 443
@@ -102,27 +88,60 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 United States [*CIDR]"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
     type: "vless"
-    server: "192.144.36.53"
-    port: 443
-    uuid: "d97468ca-8815-2139-9a20-ce4c75ee9844"
+    server: "168.113.180.115"
+    port: 2096
+    uuid: "f3f81160-095b-4f80-9725-b6cbf75b2686"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "entry18.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
+    servername: "id.vk.com"
+    client-fingerprint: "android"
     skip-cert-verify: false
-    network: "tcp"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇫🇮 Finland | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "94.250.254.198"
+    port: 2096
+    uuid: "f3f81160-095b-4f80-9725-b6cbf75b2686"
+    udp: true
+    tls: true
+    servername: "id.vk.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
   - name: "🇧🇬 Bulgaria [*CIDR]"
     type: "hysteria2"
     server: "189.74.114.179"
+    port: 54183
+    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
+    udp: true
+    sni: "edge.rivenelo.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR] #2"
+    type: "hysteria2"
+    server: "189.74.114.179"
+    port: 54183
+    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
+    udp: true
+    sni: "edge.rivenelo.top"
+    skip-cert-verify: false
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.212"
     port: 54183
     password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
     udp: true
@@ -137,10 +156,16 @@ proxies:
     password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
     udp: true
     sni: "edge.rivenelo.top"
-    alpn:
-      - "h3"
     skip-cert-verify: false
-  - name: "🇧🇬 Bulgaria [*CIDR] #2"
+  - name: "🇳🇱 The Netherlands [*CIDR] #3"
+    type: "hysteria2"
+    server: "edge.rivenelo.top"
+    port: 54183
+    password: "184b710d-9dff-46f7-8d9e-8d9969412d17"
+    udp: true
+    sni: "edge.rivenelo.top"
+    skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR] #3"
     type: "hysteria2"
     server: "189.74.114.179"
     port: 54183
@@ -152,16 +177,19 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇷🇺 Russia | [*CIDR]"
-      - "🇮🇳 India | [*CIDR]"
+      - "🇪🇪 Estonia [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🇰🇿 Kazakhstan [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
+      - "🇰🇿 Kazakhstan | [*CIDR]"
+      - "🇺🇸 United States | 🌐 | [*CIDR]"
+      - "🇫🇮 Finland | 🌐 | [*CIDR]"
       - "🇧🇬 Bulgaria [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
       - "🇧🇬 Bulgaria [*CIDR] #2"
+      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR] #2"
+      - "🇳🇱 The Netherlands [*CIDR] #3"
+      - "🇧🇬 Bulgaria [*CIDR] #3"
 rules:
   - MATCH,PROXY
