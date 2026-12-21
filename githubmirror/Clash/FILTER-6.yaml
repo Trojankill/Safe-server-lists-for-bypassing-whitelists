@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-21 16:30:50 UTC
+# 2026-12-21 16:45:38 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -17,40 +17,22 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
+  - name: "🇺🇸 United States | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇩🇪 Germany [*CIDR]"
-    type: "vless"
-    server: "81.163.23.130"
+    server: "176.108.244.50"
     port: 443
-    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
+    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
     udp: true
     tls: true
-    servername: "spb1.tffee.com"
-    alpn:
-      - "http/1.1"
+    flow: "xtls-rprx-vision"
+    servername: "usa1.nfnpx.online"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/cdn/chunks/9SkueXpRPtSP"
-      headers:
-        Host: "spb1.tffee.com"
-  - name: "🇫🇷 France | [*CIDR]"
+    reality-opts:
+      public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
+      short-id: "c47eebaddf019503"
+    network: "tcp"
+  - name: "🇫🇷 France [*CIDR]"
     type: "vless"
     server: "109.71.245.128"
     port: 41013
@@ -59,19 +41,27 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "109.71.245.128"
-    client-fingerprint: "android"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "Zl0QDdEV_vEzfFQMYD5tADiY5T16C09vLk8TAira8wU"
       short-id: "8d499825cfd1bfe3"
     network: "tcp"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.182"
+    port: 54183
+    password: "6e9ff4e1-89f4-4b9d-882b-bc01b164e8b6"
+    udp: true
+    sni: "edge.rivenelo.top"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇩🇪 Germany [*CIDR]"
-      - "🇫🇷 France | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
+      - "🇫🇷 France [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY

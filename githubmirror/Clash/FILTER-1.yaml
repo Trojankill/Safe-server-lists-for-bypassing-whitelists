@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-21 16:30:51 UTC
+# 2026-12-21 16:45:39 UTC
 proxies:
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "vless"
+    server: "159.194.229.179"
+    port: 443
+    uuid: "110bbb92-bdb1-4970-8989-7b2c6e5a1762"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "static.rutube.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
+      short-id: "00000000"
+    network: "tcp"
   - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "45.131.41.209"
@@ -137,7 +152,7 @@ proxies:
       public-key: "EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I"
       short-id: "09f696119a54ea3c"
     network: "tcp"
-  - name: "🇷🇺 Россия [#РКП]"
+  - name: "🇷🇺 Россия [#РКП] #2"
     type: "vless"
     server: "5.188.224.193"
     port: 52014
@@ -152,7 +167,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
-  - name: "🇷🇺 Россия [#РКП] #2"
+  - name: "🇷🇺 Россия [#РКП] #3"
     type: "vless"
     server: "5.188.224.194"
     port: 52014
@@ -167,7 +182,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
-  - name: "🇷🇺 Россия [#РКП] #3"
+  - name: "🇷🇺 Россия [#РКП] #4"
     type: "vless"
     server: "91.243.86.168"
     port: 8443
@@ -477,6 +492,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇷🇺 Россия [#РКП]"
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇹🇷 Турция | 🔗 Каскад [#РКП]"
@@ -486,9 +502,9 @@ proxy-groups:
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇯🇵 Япония | 🔗 Каскад [#РКП]"
-      - "🇷🇺 Россия [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇷🇺 Россия [#РКП] #3"
+      - "🇷🇺 Россия [#РКП] #4"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП] #2"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🏴 Неизвестный [#РКП]"
