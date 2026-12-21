@@ -1,99 +1,43 @@
 # clash/mihomo subscription
-# 2026-12-21 14:01:04 UTC
+# 2026-12-21 14:15:41 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
-    server: "153.79.180.173"
+    server: "81.163.23.130"
     port: 443
-    uuid: "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf"
+    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "entry20.hagrid-connected.com"
+    servername: "spb1.tffee.com"
     alpn:
-      - "h2"
       - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "tcp"
-  - name: "🇳🇴 Norway [*CIDR]"
+    network: "ws"
+    ws-opts:
+      path: "/cdn/chunks/9SkueXpRPtSP"
+      headers:
+        Host: "spb1.tffee.com"
+  - name: "🇸🇬 Singapore | [*CIDR] VK"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇵🇱 Poland | [*CIDR]"
-    type: "vless"
-    server: "189.74.116.80"
+    server: "89.208.84.48"
     port: 443
-    uuid: "3cff2c98-2206-4ff6-8750-35b49f01e922"
+    uuid: "50957a74-9a09-472a-bb65-44a15e25c7e6"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "vistulacdn.top"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "45.128.131.21"
-    port: 443
-    uuid: "3cff2c98-2206-4ff6-8750-35b49f01e922"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "blueridgelink.top"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
-    type: "vless"
-    server: "201.34.149.2"
-    port: 443
-    uuid: "f0797a52-285f-4ef0-98fe-4f24da9cd2d4"
-    udp: true
-    tls: true
-    servername: "renderer-bridge-1-707.mirra.now"
-    alpn:
-      - "h2"
+    servername: "fi.plenka-archive.com"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "VideoRenderer"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.215"
-    port: 54183
-    password: "3cff2c98-2206-4ff6-8750-35b49f01e922"
-    udp: true
-    sni: "edge.rivenelo.top"
-    skip-cert-verify: false
+    reality-opts:
+      public-key: "sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE"
+      short-id: "d9acffe686dcc63c"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇵🇱 Poland | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇩🇪 Germany [*CIDR]"
+      - "🇸🇬 Singapore | [*CIDR] VK"
 rules:
   - MATCH,PROXY
