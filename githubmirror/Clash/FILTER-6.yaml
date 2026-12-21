@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-21 11:30:49 UTC
+# 2026-12-21 11:45:36 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,44 +17,44 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
+  - name: "🇺🇸 United States | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "81.163.23.130"
+    port: 443
+    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "edge"
+    servername: "spb1.tffee.com"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇵🇱 Poland [*CIDR]"
+    network: "ws"
+    ws-opts:
+      path: "/cdn/chunks/9SkueXpRPtSP"
+      headers:
+        Host: "spb1.tffee.com"
+  - name: "🇺🇸 United States | [*CIDR] #2"
     type: "vless"
-    server: "153.80.254.19"
-    port: 60943
-    uuid: "5a193882-3672-41cc-aef9-bb69bf6fa353"
+    server: "lists.soloramtin.cyou"
+    port: 443
+    uuid: "67eb6b17-7797-4ded-bf52-423c4c5f6cbd"
     udp: true
     tls: true
-    servername: "5f3c83g.pl14.hopnode.icu"
-    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    servername: "www.foxsports.com"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI"
-      short-id: "b1f3c52ec06c575a"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "a3f57891e6a5"
+      public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
+      short-id: "91af08b1ce1f"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇵🇱 Poland [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR] #2"
 rules:
   - MATCH,PROXY
