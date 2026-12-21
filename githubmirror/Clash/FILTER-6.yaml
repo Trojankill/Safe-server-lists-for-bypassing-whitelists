@@ -1,25 +1,10 @@
 # clash/mihomo subscription
-# 2026-12-21 06:30:55 UTC
+# 2026-12-21 06:45:35 UTC
 proxies:
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+  - name: "🇧🇷 Brazil | [*CIDR] VK"
     type: "vless"
-    server: "153.79.180.173"
-    port: 443
-    uuid: "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "entry20.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
-    type: "vless"
-    server: "31.177.111.138"
-    port: 16333
+    server: "cdn38992.whitenw.net"
+    port: 16667
     uuid: "7915d574-e8c1-4ad0-94b4-e334d971e056"
     udp: true
     tls: true
@@ -28,25 +13,10 @@ proxies:
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "LXCBJtIzau0jkBwdMViUIi6srAbiCCwx_OgaDR3sbiU"
-      short-id: "7eda5792fea66625"
+      public-key: "zVr5EvZqBKj7Zkerqpz03onhCH0Txk9xxK_mrZg_3H8"
+      short-id: "2fb04bfd9451330c"
     network: "tcp"
-  - name: "🇧🇷 Brazil | 🌐 [*CIDR]"
-    type: "vless"
-    server: "87.242.94.230"
-    port: 15866
-    uuid: "7915d574-e8c1-4ad0-94b4-e334d971e056"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "passport.yandex.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "ZBILf5Uq9qDROP6EtgXwEgnOE34L3yBw_90qh92V6Vg"
-      short-id: "3edc77e63fb20fcf"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇧🇷 🇸🇪 | [*CIDR]"
+  - name: "🇧🇷 Brazil | [*CIDR]"
     type: "vless"
     server: "hostes-vifiar.whitenw.net"
     port: 15866
@@ -55,13 +25,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "passport.yandex.ru"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "ZBILf5Uq9qDROP6EtgXwEgnOE34L3yBw_90qh92V6Vg"
       short-id: "3edc77e63fb20fcf"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 14231
@@ -73,10 +43,8 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
-      - "🇧🇷 Brazil | 🌐 [*CIDR]"
-      - "🌐 Anycast-IP | 🇧🇷 🇸🇪 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+      - "🇧🇷 Brazil | [*CIDR] VK"
+      - "🇧🇷 Brazil | [*CIDR]"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
 rules:
   - MATCH,PROXY
