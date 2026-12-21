@@ -1,23 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-21 23:15:36 UTC
+# 2026-12-21 23:30:51 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -33,37 +17,40 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
-    server: "95.143.190.197"
-    port: 3443
-    uuid: "2c81667e-4b11-4c88-a2e0-de9a9d980abe"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "kz.storage-f4a1.com"
-    client-fingerprint: "chrome"
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "blH4fDaWCW6N3_MvX7E3RVWkt4WrSdLINElXXwsgalc"
-      short-id: "b6fe5c3622ae3b69"
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands | [*CIDR] #2"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "95.143.190.197"
-    port: 3443
-    uuid: "61a7b248-69a1-4aba-90c5-340d4809d09a"
+    server: "rmjadz.tffee.com"
+    port: 443
+    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "kz.storage-f4a1.com"
-    client-fingerprint: "chrome"
+    servername: "rmjadz.tffee.com"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "blH4fDaWCW6N3_MvX7E3RVWkt4WrSdLINElXXwsgalc"
-      short-id: "b6fe5c3622ae3b69"
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands | [*CIDR] #3"
+    network: "ws"
+    ws-opts:
+      path: "/cdn/chunks/9SkueXpRPtSP"
+      headers:
+        Host: "rmjadz.tffee.com"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "189.74.114.126"
     port: 443
@@ -73,11 +60,27 @@ proxies:
     servername: "portal.noordeno.space"
     alpn:
       - "h2"
-    client-fingerprint: "android"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
       grpc-service-name: "3e99d50d5740985d"
+  - name: "🇸🇬 Singapore | [*CIDR]"
+    type: "vless"
+    server: "87.228.92.111"
+    port: 50475
+    uuid: "9c4a26fc-cacb-4beb-a13a-9d4df0916277"
+    udp: true
+    tls: true
+    servername: "29d511g.nl22.marrowby.pics"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
+      short-id: "bd4132f278ebe5e1"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3ed14bc3ade6"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "176.108.244.50"
@@ -87,7 +90,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "usa1.nfnpx.online"
-    client-fingerprint: "qq"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
@@ -104,31 +107,7 @@ proxies:
   - name: "🇷🇺 Russia [*CIDR] #2"
     type: "hysteria2"
     server: "153.51.175.226"
-    port: 9452
-    password: "22baafcf-bdb3-40f7-a2c1-ccacd5ca372f"
-    udp: true
-    sni: "sub.mogg-vpn.ru"
-    skip-cert-verify: false
-  - name: "🇷🇺 Russia [*CIDR] #3"
-    type: "hysteria2"
-    server: "153.51.175.226"
-    port: 9453
-    password: "22baafcf-bdb3-40f7-a2c1-ccacd5ca372f"
-    udp: true
-    sni: "sub.mogg-vpn.ru"
-    skip-cert-verify: false
-  - name: "🇷🇺 Russia [*CIDR] #4"
-    type: "hysteria2"
-    server: "153.51.175.226"
     port: 9454
-    password: "22baafcf-bdb3-40f7-a2c1-ccacd5ca372f"
-    udp: true
-    sni: "sub.mogg-vpn.ru"
-    skip-cert-verify: false
-  - name: "🇷🇺 Russia [*CIDR] #5"
-    type: "hysteria2"
-    server: "153.51.175.226"
-    port: 9455
     password: "22baafcf-bdb3-40f7-a2c1-ccacd5ca372f"
     udp: true
     sni: "sub.mogg-vpn.ru"
@@ -138,15 +117,12 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR] #2"
-      - "🇳🇱 The Netherlands | [*CIDR] #3"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇩🇪 Germany | [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇸🇬 Singapore | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
       - "🇷🇺 Russia [*CIDR]"
       - "🇷🇺 Russia [*CIDR] #2"
-      - "🇷🇺 Russia [*CIDR] #3"
-      - "🇷🇺 Russia [*CIDR] #4"
-      - "🇷🇺 Russia [*CIDR] #5"
 rules:
   - MATCH,PROXY
