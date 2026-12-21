@@ -1,50 +1,60 @@
 # clash/mihomo subscription
-# 2026-12-21 09:01:05 UTC
+# 2026-12-21 09:15:40 UTC
 proxies:
-  - name: "🇩🇪 Germany | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "189.74.106.151"
-    port: 443
-    uuid: "0fabfc74-db36-490e-bc23-cf4356ebb2dc"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api.kieselgarten.top"
-    client-fingerprint: "chrome"
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR] #2"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
-    server: "189.74.106.235"
-    port: 443
-    uuid: "0fabfc74-db36-490e-bc23-cf4356ebb2dc"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api.kieselgarten.top"
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇮🇱 Israel | [*CIDR]"
+    type: "vless"
+    server: "153.80.254.19"
+    port: 60943
+    uuid: "5a193882-3672-41cc-aef9-bb69bf6fa353"
+    udp: true
+    tls: true
+    servername: "5f3c83g.pl14.hopnode.icu"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
-    type: "hysteria2"
-    server: "46.8.210.117"
-    port: 14231
-    password: "77998cc6-8a4d-4251-b974-ebff48a84c4d"
-    udp: true
-    sni: "work.sywl2live.us"
-    skip-cert-verify: false
+      public-key: "ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI"
+      short-id: "b1f3c52ec06c575a"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "a3f57891e6a5"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR] #2"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇮🇱 Israel | [*CIDR]"
 rules:
   - MATCH,PROXY
