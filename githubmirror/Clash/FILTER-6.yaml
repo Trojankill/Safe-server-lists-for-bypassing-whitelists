@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-21 18:45:38 UTC
+# 2026-12-21 19:01:00 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,22 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇫🇮 Finland | [*CIDR]"
-    type: "vless"
-    server: "185.244.163.19"
-    port: 443
-    uuid: "2c6a3a26-6971-4011-8f09-3caa3338d775"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "assets-ss-4.worlds-aii-agents.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc"
-      short-id: "1cbed99e4d3aec06"
-    network: "tcp"
-  - name: "🇫🇮 Finland | [*CIDR] #2"
+  - name: "🇫🇮 Finland [*CIDR]"
     type: "vless"
     server: "app-ss-4.worlds-aii-agents.com"
     port: 443
@@ -47,39 +32,28 @@ proxies:
       public-key: "3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc"
       short-id: "1cbed99e4d3aec06"
     network: "tcp"
-  - name: "🇪🇪 Estonia | [*CIDR]"
+  - name: "🇸🇬 Singapore | [*CIDR]"
     type: "vless"
-    server: "91.215.41.126"
-    port: 443
-    uuid: "f09a79bf-d2f0-4f0e-b566-bd7366c40947"
+    server: "153.80.254.6"
+    port: 50475
+    uuid: "9c4a26fc-cacb-4beb-a13a-9d4df0916277"
     udp: true
     tls: true
-    servername: "www.bluecanyongear.com"
-    alpn:
-      - "http/1.1"
+    servername: "29d511g.nl22.marrowby.pics"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v3/basket/events?u=_gdUkD5m8w-8hPO8"
-      headers:
-        Host: "www.bluecanyongear.com"
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.182"
-    port: 54183
-    password: "6e9ff4e1-89f4-4b9d-882b-bc01b164e8b6"
-    udp: true
-    sni: "edge.rivenelo.top"
-    skip-cert-verify: false
+    reality-opts:
+      public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
+      short-id: "bd4132f278ebe5e1"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3ed14bc3ade6"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇫🇮 Finland | [*CIDR]"
-      - "🇫🇮 Finland | [*CIDR] #2"
-      - "🇪🇪 Estonia | [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR]"
+      - "🇫🇮 Finland [*CIDR]"
+      - "🇸🇬 Singapore | [*CIDR]"
 rules:
   - MATCH,PROXY
