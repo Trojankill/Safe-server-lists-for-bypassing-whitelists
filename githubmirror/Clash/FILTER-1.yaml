@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-22 09:15:59 UTC
+# 2026-12-22 09:30:49 UTC
 proxies:
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "217.149.29.62"
+    port: 2056
+    uuid: "ac165de6-5c2b-4da9-83a2-c11c935dbe01"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "static.storagebiz.lat"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SBL5y6Tk_6_VGKiGiR301epcnHBw5MsA_YIoZUK3BXw"
+      short-id: "e3dc61f3fbe84d6f"
+    network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "hysteria2"
     server: "84.38.185.57"
@@ -39,6 +54,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
