@@ -1,27 +1,25 @@
 # clash/mihomo subscription
-# 2026-12-22 11:30:51 UTC
+# 2026-12-22 11:45:39 UTC
 proxies:
-  - name: "🇩🇪 Germany [*CIDR]"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
-    server: "87.228.33.106"
+    server: "renderer-bridge-1-707.mirra.now"
     port: 443
-    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
+    uuid: "f0797a52-285f-4ef0-98fe-4f24da9cd2d4"
     udp: true
     tls: true
-    servername: "rmjadz.tffee.com"
+    servername: "renderer-bridge-1-707.mirra.now"
     alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
+      - "h2"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/cdn/chunks/9SkueXpRPtSP"
-      headers:
-        Host: "rmjadz.tffee.com"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "VideoRenderer"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY

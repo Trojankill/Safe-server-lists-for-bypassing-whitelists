@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-22 11:30:53 UTC
+# 2026-12-22 11:45:40 UTC
 proxies:
   - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -30,6 +30,36 @@ proxies:
       public-key: "zK2JZcQzhmFu0KV5MKqqPlYmjBqCweDtAgcVbOYl31c"
       short-id: "19eac5c2"
     network: "tcp"
+  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "2.56.178.236"
+    port: 443
+    uuid: "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e"
+    udp: true
+    tls: true
+    servername: "coveo.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "mlguasfrierTwG3SeIz6Jnn9FR78FxFEJI_3GGlxQQ4"
+      short-id: "c14c927f"
+    network: "tcp"
+  - name: "🇺🇸 США | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "45.9.14.149"
+    port: 443
+    uuid: "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e"
+    udp: true
+    tls: true
+    servername: "usa28.tcpnet.fun"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Gnw_P9g5I5CB_B1lyNla2n3DY3RzIz826DSWIK_bkDw"
+      short-id: "d9a5ad41"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "hysteria2"
     server: "84.38.185.57"
@@ -42,7 +72,7 @@ proxies:
     obfs: "salamander"
     obfs-password: "2e97d5ef5c82bba8fb4bfdfd7c6d1cd9d0e662845a4bad65"
     skip-cert-verify: false
-  - name: "🇺🇸 США | 🔗 Каскад [#РКП] #2"
+  - name: "🇺🇸 США | 🔗 Каскад [#РКП] #3"
     type: "hysteria2"
     server: "185.137.233.132"
     port: 36112
@@ -52,7 +82,7 @@ proxies:
     obfs: "salamander"
     obfs-password: "1340d5a417ab755ba7296541c62ec631192bfaefa6ff06b3"
     skip-cert-verify: false
-  - name: "🇺🇸 США | 🔗 Каскад [#РКП] #3"
+  - name: "🇺🇸 США | 🔗 Каскад [#РКП] #4"
     type: "hysteria2"
     server: "84.38.185.57"
     port: 36117
@@ -70,8 +100,10 @@ proxy-groups:
     proxies:
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
-      - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #3"
+      - "🇺🇸 США | 🔗 Каскад [#РКП] #4"
 rules:
   - MATCH,PROXY
