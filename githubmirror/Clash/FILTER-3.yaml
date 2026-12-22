@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-22 12:45:35 UTC
+# 2026-12-22 13:01:22 UTC
 proxies:
-  - name: "🇺🇸 United States — #43"
+  - name: "🇺🇸 United States — #29"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #47"
+  - name: "🇺🇸 United States — #33"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -30,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #31"
+  - name: "🇳🇱 The Netherlands — #22"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #30"
+  - name: "🇳🇱 The Netherlands — #21"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -60,7 +60,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇩🇪 Germany — #23"
+  - name: "🇩🇪 Germany — #12"
     type: "vless"
     server: "185.86.145.43"
     port: 7443
@@ -75,7 +75,22 @@ proxies:
       public-key: "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To"
       short-id: "190c27ae5f2e4d2c"
     network: "tcp"
-  - name: "🇺🇸 United States — #48"
+  - name: "🇩🇪 Germany — #15"
+    type: "vless"
+    server: "37.9.4.23"
+    port: 443
+    uuid: "8022215b-a883-4ecd-a991-bcaa53b409a9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "speed-test.onlinespeedlab.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "ephz6k2bPy2H0bMldXSOyqV9u50lR-NQRT2G6LEkHy8"
+      short-id: "8afa16eef2fc1e92"
+    network: "tcp"
+  - name: "🇺🇸 United States — #34"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -90,7 +105,23 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
-  - name: "🇨🇦 Canada — #14"
+  - name: "🇩🇪 Germany — #14"
+    type: "vless"
+    server: "37.18.15.91"
+    port: 10018
+    uuid: "a544783d-a95e-2329-9c56-5ab42cac5820"
+    udp: true
+    tls: true
+    servername: "6b9iw.guardora.pro"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "D0FqzTuVSzCF8IcFo64SFIpMsaGV47LW3el2GCCVoFY"
+      short-id: "c1a7e9b4711d5f60"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇨🇦 Canada — #1"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -105,24 +136,7 @@ proxies:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
     network: "tcp"
-  - name: "🇷🇺 VK — #1"
-    type: "vless"
-    server: "185.86.145.118"
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    udp: true
-    tls: true
-    servername: "smallyak.com"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
-  - name: "🇫🇷 France — #27"
+  - name: "🇫🇷 France — #18"
     type: "vless"
     server: "145.223.68.58"
     port: 443
@@ -141,14 +155,15 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #43"
-      - "🇺🇸 United States — #47"
-      - "🇳🇱 The Netherlands — #31"
-      - "🇳🇱 The Netherlands — #30"
-      - "🇩🇪 Germany — #23"
-      - "🇺🇸 United States — #48"
-      - "🇨🇦 Canada — #14"
-      - "🇷🇺 VK — #1"
-      - "🇫🇷 France — #27"
+      - "🇺🇸 United States — #29"
+      - "🇺🇸 United States — #33"
+      - "🇳🇱 The Netherlands — #22"
+      - "🇳🇱 The Netherlands — #21"
+      - "🇩🇪 Germany — #12"
+      - "🇩🇪 Germany — #15"
+      - "🇺🇸 United States — #34"
+      - "🇩🇪 Germany — #14"
+      - "🇨🇦 Canada — #1"
+      - "🇫🇷 France — #18"
 rules:
   - MATCH,PROXY
