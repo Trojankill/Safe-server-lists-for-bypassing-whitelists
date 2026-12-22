@@ -1,7 +1,85 @@
 # clash/mihomo subscription
-# 2026-12-22 19:16:02 UTC
+# 2026-12-22 19:30:58 UTC
 proxies:
+  - name: "🏴 Неизвестный [#РКП]"
+    type: "vless"
+    server: "85.198.64.28"
+    port: 443
+    uuid: "5fef2cf9-85b0-44fb-a8bb-511700b18b04"
+    udp: true
+    tls: true
+    servername: "ee.edge.jettunnel.cc"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI"
+      short-id: "809632663635bb2c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "npam-ee-r2-d2acef55aa5b"
+  - name: "🏴 Неизвестный [#РКП] #2"
+    type: "vless"
+    server: "85.198.64.28"
+    port: 443
+    uuid: "5fef2cf9-85b0-44fb-a8bb-511700b18b04"
+    udp: true
+    tls: true
+    servername: "ee.edge.jettunnel.cc"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI"
+      short-id: "809632663635bb2c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "npam-ee-r2-d2acef55aa5b"
+  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "82.202.178.131"
+    port: 443
+    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
+    udp: true
+    tls: true
+    servername: "api-06.maxcdn.cx"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
+      short-id: "316d0a3751f3122d"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "82.202.181.13"
+    port: 443
+    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
+    udp: true
+    tls: true
+    servername: "api-24.maxcdn.cx"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw"
+      short-id: "70c20a2f5a7d542e"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "2.56.178.236"
+    port: 443
+    uuid: "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e"
+    udp: true
+    tls: true
+    servername: "coveo.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "mlguasfrierTwG3SeIz6Jnn9FR78FxFEJI_3GGlxQQ4"
+      short-id: "c14c927f"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "155.212.215.147"
     port: 18443
@@ -32,7 +110,12 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🏴 Неизвестный [#РКП]"
+      - "🏴 Неизвестный [#РКП] #2"
+      - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
