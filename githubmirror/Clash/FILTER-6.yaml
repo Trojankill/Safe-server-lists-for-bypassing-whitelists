@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-22 02:15:39 UTC
+# 2026-12-22 02:31:07 UTC
 proxies:
   - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
@@ -13,22 +13,8 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "edge"
+    client-fingerprint: "safari"
     skip-cert-verify: false
-    network: "tcp"
-  - name: "🇦🇹 Austria | [*CIDR]"
-    type: "vless"
-    server: "159.194.202.218"
-    port: 443
-    uuid: "12e533e2-acac-43f8-98b5-6e34bba02754"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "node3.stopstars.sbs"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "YtyQhU1Eb6cKRO52glMLVIchpUTVfQvZqQ2z48-0pFM"
     network: "tcp"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -38,22 +24,6 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
@@ -62,7 +32,23 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇷🇺 Russia | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇷🇺 Russia [*CIDR]"
     type: "vless"
     server: "176.108.249.160"
     port: 9443
@@ -71,11 +57,28 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "io.ozone.ru"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4"
     network: "tcp"
+  - name: "🇩🇪 Germany | [*CIDR]"
+    type: "vless"
+    server: "87.228.33.106"
+    port: 443
+    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
+    udp: true
+    tls: true
+    servername: "rmjadz.tffee.com"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/cdn/chunks/9SkueXpRPtSP"
+      headers:
+        Host: "rmjadz.tffee.com"
   - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
     server: "rmjadz.tffee.com"
@@ -86,59 +89,13 @@ proxies:
     servername: "rmjadz.tffee.com"
     alpn:
       - "http/1.1"
-    client-fingerprint: "ios"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/cdn/chunks/9SkueXpRPtSP"
       headers:
         Host: "rmjadz.tffee.com"
-  - name: "🇩🇪 Germany | [*CIDR] YA"
-    type: "vless"
-    server: "130.193.35.57"
-    port: 9098
-    uuid: "4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "promelec.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA"
-      short-id: "34a4c32f"
-    network: "tcp"
-  - name: "🇸🇬 Singapore | [*CIDR]"
-    type: "vless"
-    server: "87.228.92.111"
-    port: 50475
-    uuid: "9c4a26fc-cacb-4beb-a13a-9d4df0916277"
-    udp: true
-    tls: true
-    servername: "29d511g.nl22.marrowby.pics"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
-      short-id: "bd4132f278ebe5e1"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "3ed14bc3ade6"
-  - name: "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR] VK"
-    type: "vless"
-    server: "213.219.212.164"
-    port: 80
-    uuid: "ba7c789f-cb86-474a-a765-d3fc1465faf9"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "de.drom-buy.help"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "tcp"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "176.108.244.50"
@@ -148,25 +105,38 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "usa1.nfnpx.online"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
       short-id: "c47eebaddf019503"
+    network: "tcp"
+  - name: "🇨🇿 Czechia | 🌐 [*CIDR]"
+    type: "vless"
+    server: "168.113.252.189"
+    port: 443
+    uuid: "de31cdec-e392-0003-a174-c505666a587a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "stream.comp-mir.party"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
+      short-id: "0d44312db16a14db"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🇦🇹 Austria | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
-      - "🇷🇺 Russia | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇷🇺 Russia [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
       - "🇩🇪 Germany [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR] YA"
-      - "🇸🇬 Singapore | [*CIDR]"
-      - "🌐 Anycast-IP | 🇧🇩 🇩🇪 [*CIDR] VK"
       - "🇺🇸 United States [*CIDR]"
+      - "🇨🇿 Czechia | 🌐 [*CIDR]"
 rules:
   - MATCH,PROXY
