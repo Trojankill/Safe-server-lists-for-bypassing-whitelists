@@ -1,22 +1,38 @@
 # clash/mihomo subscription
-# 2026-12-22 22:00:59 UTC
+# 2026-12-22 22:15:38 UTC
 proxies:
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "153.79.180.173"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "194.26.138.79"
     port: 443
-    uuid: "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf"
+    uuid: "2c6a3a26-6971-4011-8f09-3caa3338d775"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "entry20.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
+    servername: "assets-twr-3.worlds-aii-agents.com"
     client-fingerprint: "android"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "HdjNyCnXrZ0Pq5NcYV8x0cQ_U8HnsqwKQpEffTCvQ1E"
+      short-id: "84b8d62df36ecf7a"
     network: "tcp"
-  - name: "🇦🇹 Austria | [*CIDR]"
+  - name: "🇦🇹 Austria [*CIDR]"
     type: "vless"
     server: "189.74.115.10"
     port: 443
@@ -25,13 +41,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "api.erlenwiese.top"
-    client-fingerprint: "android"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
       short-id: "a8"
     network: "tcp"
-  - name: "🇫🇷 France | [*CIDR]"
+  - name: "🇫🇷 France [*CIDR]"
     type: "vless"
     server: "189.74.117.42"
     port: 443
@@ -46,7 +62,7 @@ proxies:
       public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
       short-id: "a8"
     network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
+  - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "45.128.131.24"
     port: 443
@@ -55,7 +71,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "blueridgelink.top"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
@@ -80,10 +96,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🇦🇹 Austria | [*CIDR]"
-      - "🇫🇷 France | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇦🇹 Austria [*CIDR]"
+      - "🇫🇷 France [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
