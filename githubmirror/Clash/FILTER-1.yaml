@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-22 21:15:38 UTC
+# 2026-12-22 21:30:52 UTC
 proxies:
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -16,38 +16,6 @@ proxies:
       public-key: "HdjNyCnXrZ0Pq5NcYV8x0cQ_U8HnsqwKQpEffTCvQ1E"
       short-id: "84b8d62df36ecf7a"
     network: "tcp"
-  - name: "🏴 Неизвестный [#РКП]"
-    type: "vless"
-    server: "85.198.64.28"
-    port: 443
-    uuid: "5fef2cf9-85b0-44fb-a8bb-511700b18b04"
-    udp: true
-    tls: true
-    servername: "ee.edge.jettunnel.cc"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI"
-      short-id: "809632663635bb2c"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "npam-ee-r2-d2acef55aa5b"
-  - name: "🏴 Неизвестный [#РКП] #2"
-    type: "vless"
-    server: "85.198.64.28"
-    port: 443
-    uuid: "5fef2cf9-85b0-44fb-a8bb-511700b18b04"
-    udp: true
-    tls: true
-    servername: "ee.edge.jettunnel.cc"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI"
-      short-id: "809632663635bb2c"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "npam-ee-r2-d2acef55aa5b"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "82.202.178.131"
@@ -61,22 +29,6 @@ proxies:
     reality-opts:
       public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
       short-id: "316d0a3751f3122d"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "82.202.181.13"
-    port: 443
-    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
-    udp: true
-    tls: true
-    servername: "api-24.maxcdn.cx"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw"
-      short-id: "70c20a2f5a7d542e"
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
@@ -94,7 +46,7 @@ proxies:
       public-key: "mlguasfrierTwG3SeIz6Jnn9FR78FxFEJI_3GGlxQQ4"
       short-id: "c14c927f"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "155.212.215.147"
     port: 18443
@@ -126,12 +78,9 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
-      - "🏴 Неизвестный [#РКП]"
-      - "🏴 Неизвестный [#РКП] #2"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
