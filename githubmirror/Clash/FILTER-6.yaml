@@ -1,22 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-22 20:00:58 UTC
+# 2026-12-22 20:15:38 UTC
 proxies:
-  - name: "🇳🇴 Norway | [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "renderer-bridge-1-707.mirra.now"
@@ -27,7 +11,7 @@ proxies:
     servername: "renderer-bridge-1-707.mirra.now"
     alpn:
       - "h2"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
@@ -36,7 +20,6 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
