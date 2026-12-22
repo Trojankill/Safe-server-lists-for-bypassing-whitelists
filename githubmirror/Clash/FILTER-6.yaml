@@ -1,36 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-22 16:15:35 UTC
+# 2026-12-22 16:30:55 UTC
 proxies:
-  - name: "🇫🇷 France | [*CIDR]"
-    type: "vless"
-    server: "189.74.117.42"
-    port: 443
-    uuid: "910f9c9d-a631-4227-bfca-f5cb65501c48"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "riveloire.top"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "45.128.131.24"
-    port: 443
-    uuid: "910f9c9d-a631-4227-bfca-f5cb65501c48"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "blueridgelink.top"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
   - name: "🇷🇺 Russia [*CIDR]"
     type: "vless"
     server: "9ac4c071.msk4.silvermoss.top"
@@ -39,43 +9,16 @@ proxies:
     udp: true
     tls: true
     servername: "9ac4c071.msk4.silvermoss.top"
-    client-fingerprint: "ios"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
       public-key: "DuMJ_cgIZvbv-CU7LQY-BmT5beV72A0d6LZ22UhKxxw"
       short-id: "73ab552cac9140e2"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "vless"
-    server: "renderer-bridge-1-707.mirra.now"
-    port: 443
-    uuid: "f0797a52-285f-4ef0-98fe-4f24da9cd2d4"
-    udp: true
-    tls: true
-    servername: "renderer-bridge-1-707.mirra.now"
-    alpn:
-      - "h2"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "VideoRenderer"
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
-    type: "hysteria2"
-    server: "189.74.114.215"
-    port: 54183
-    password: "910f9c9d-a631-4227-bfca-f5cb65501c48"
-    udp: true
-    sni: "edge.rivenelo.top"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇷 France | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
       - "🇷🇺 Russia [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
 rules:
   - MATCH,PROXY
