@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-22 16:45:36 UTC
+# 2026-12-22 17:01:05 UTC
 proxies:
-  - name: "🇺🇸 United States — #31"
+  - name: "🇺🇸 United States — #29"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #35"
+  - name: "🇺🇸 United States — #33"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -30,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #19"
+  - name: "🇳🇱 The Netherlands — #18"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #18"
+  - name: "🇳🇱 The Netherlands — #17"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -60,7 +60,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇩🇪 Germany — #11"
+  - name: "🇩🇪 Germany — #8"
     type: "vless"
     server: "185.86.145.43"
     port: 7443
@@ -75,7 +75,7 @@ proxies:
       public-key: "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To"
       short-id: "190c27ae5f2e4d2c"
     network: "tcp"
-  - name: "🇺🇸 United States — #36"
+  - name: "🇺🇸 United States — #34"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -90,7 +90,23 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
-  - name: "🇨🇦 Canada — #2"
+  - name: "🇫🇷 France — #16"
+    type: "vless"
+    server: "82.202.178.131"
+    port: 443
+    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
+    udp: true
+    tls: true
+    servername: "api-06.maxcdn.cx"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
+      short-id: "316d0a3751f3122d"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇨🇦 Canada — #1"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -105,7 +121,7 @@ proxies:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
     network: "tcp"
-  - name: "🇫🇷 France — #15"
+  - name: "🇫🇷 France — #13"
     type: "vless"
     server: "145.223.68.58"
     port: 443
@@ -124,13 +140,14 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #31"
-      - "🇺🇸 United States — #35"
-      - "🇳🇱 The Netherlands — #19"
+      - "🇺🇸 United States — #29"
+      - "🇺🇸 United States — #33"
       - "🇳🇱 The Netherlands — #18"
-      - "🇩🇪 Germany — #11"
-      - "🇺🇸 United States — #36"
-      - "🇨🇦 Canada — #2"
-      - "🇫🇷 France — #15"
+      - "🇳🇱 The Netherlands — #17"
+      - "🇩🇪 Germany — #8"
+      - "🇺🇸 United States — #34"
+      - "🇫🇷 France — #16"
+      - "🇨🇦 Canada — #1"
+      - "🇫🇷 France — #13"
 rules:
   - MATCH,PROXY
