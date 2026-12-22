@@ -1,6 +1,82 @@
 # clash/mihomo subscription
-# 2026-12-22 12:01:06 UTC
+# 2026-12-22 12:15:46 UTC
 proxies:
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "185.86.145.50"
+    port: 7443
+    uuid: "0008318d-f4e8-45d0-ad86-c66bd84bd0e5"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "s1.cdnguard.org"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
+      short-id: "f7d9e9a2e78e9a17"
+    network: "tcp"
+  - name: "🇧🇬 Болгария | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "186.243.218.199"
+    port: 443
+    uuid: "0c89122e-8757-4e76-bae2-c3b47d581b53"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "bg-adapt.static-s3.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "LhcTGnqGTs7rJgD52NUKBWH3-mPJBdkMJKLmz-M4jnk"
+      short-id: "486a1a9c7288b70e"
+    network: "tcp"
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "72.56.241.26"
+    port: 8457
+    uuid: "0c89122e-8757-4e76-bae2-c3b47d581b53"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "se01.static-s3.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw"
+      short-id: "4ed692757445e6ab"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "37.9.4.23"
+    port: 443
+    uuid: "8022215b-a883-4ecd-a991-bcaa53b409a9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "speed-test.onlinespeedlab.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "ephz6k2bPy2H0bMldXSOyqV9u50lR-NQRT2G6LEkHy8"
+      short-id: "8afa16eef2fc1e92"
+    network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "136.234.9.18"
+    port: 50475
+    uuid: "9c4a26fc-cacb-4beb-a13a-9d4df0916277"
+    udp: true
+    tls: true
+    servername: "29d511g.nl22.marrowby.pics"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
+      short-id: "bd4132f278ebe5e1"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3ed14bc3ade6"
   - name: "🇷🇺 Россия [#РКП]"
     type: "vless"
     server: "141.98.189.25"
@@ -45,6 +121,35 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "89.208.223.159"
+    port: 443
+    uuid: "faa08ae9-7317-4558-9ecd-b86d4226bb5e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "de08d.kubservice.icu"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "M8pkA5ZTtjfFKemlz2taGbEVJfx5ZAZseRFk2yfcwXA"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
+    type: "vless"
+    server: "155.212.215.147"
+    port: 18443
+    uuid: "fbd2f0a8-de6f-4ec5-8aa0-8baccfb5f040"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "wf8.sondore.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY"
+      short-id: "911debda80e7b51b"
+    network: "tcp"
   - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
     type: "hysteria2"
     server: "84.38.185.57"
@@ -83,9 +188,16 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇧🇬 Болгария | 🔗 Каскад [#РКП]"
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #3"
