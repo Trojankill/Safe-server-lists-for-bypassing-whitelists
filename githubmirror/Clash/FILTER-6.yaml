@@ -1,23 +1,22 @@
 # clash/mihomo subscription
-# 2026-12-22 13:45:41 UTC
+# 2026-12-22 14:01:03 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇷🇺 Russia | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "app-ss-3.worlds-aii-agents.com"
+    port: 443
+    uuid: "2c6a3a26-6971-4011-8f09-3caa3338d775"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    servername: "assets-ss-3.worlds-aii-agents.com"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇷🇺 Russia | 🌐 [*CIDR]"
+      public-key: "LhKS3mPfUMgwP5xsYtZ_zTkVkHZ590R4z0Mp1_T6X1E"
+      short-id: "0a18b647265ec2ed"
+    network: "tcp"
+  - name: "🇷🇺 Russia [*CIDR]"
     type: "vless"
     server: "9ac4c071.msk4.silvermoss.top"
     port: 443
@@ -25,25 +24,41 @@ proxies:
     udp: true
     tls: true
     servername: "9ac4c071.msk4.silvermoss.top"
-    client-fingerprint: "edge"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "DuMJ_cgIZvbv-CU7LQY-BmT5beV72A0d6LZ22UhKxxw"
       short-id: "73ab552cac9140e2"
     network: "tcp"
-  - name: "🇵🇱 Poland | 🌐 [*CIDR]"
+  - name: "🇸🇬 Singapore | [*CIDR]"
     type: "vless"
-    server: "193.233.91.18"
+    server: "136.234.9.18"
+    port: 50475
+    uuid: "9c4a26fc-cacb-4beb-a13a-9d4df0916277"
+    udp: true
+    tls: true
+    servername: "29d511g.nl22.marrowby.pics"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
+      short-id: "bd4132f278ebe5e1"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3ed14bc3ade6"
+  - name: "🇩🇪 Germany | 🌐 [*CIDR]"
+    type: "vless"
+    server: "193.233.91.139"
     port: 443
     uuid: "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e"
     udp: true
     tls: true
-    servername: "amazon.com"
+    servername: "www.samsung.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "4VCLDvtPCVNJZTN8iTIs-bBe9RoeSJmzTR0NNgMdDgo"
-      short-id: "897c81de"
+      public-key: "-JJACyhJWMa7HIkszUB4yvwX_4CW-WsMrOZgnX6A1xE"
+      short-id: "8e6af4aa"
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
@@ -66,9 +81,10 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇷🇺 Russia | 🌐 [*CIDR]"
-      - "🇵🇱 Poland | 🌐 [*CIDR]"
+      - "🇷🇺 Russia | [*CIDR]"
+      - "🇷🇺 Russia [*CIDR]"
+      - "🇸🇬 Singapore | [*CIDR]"
+      - "🇩🇪 Germany | 🌐 [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
