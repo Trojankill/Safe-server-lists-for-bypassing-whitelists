@@ -1,24 +1,41 @@
 # clash/mihomo subscription
-# 2026-12-22 17:30:54 UTC
+# 2026-12-22 17:45:39 UTC
 proxies:
-  - name: "🇷🇺 Russia [*CIDR]"
+  - name: "🇫🇷 France | [*CIDR]"
     type: "vless"
-    server: "9ac4c071.msk4.silvermoss.top"
+    server: "189.74.117.42"
     port: 443
-    uuid: "93ebf3f5-fb2b-4b02-9d09-c1e74fd3595d"
+    uuid: "281844a4-96f5-4f1d-ba29-60928417bd07"
     udp: true
     tls: true
-    servername: "9ac4c071.msk4.silvermoss.top"
-    client-fingerprint: "qq"
+    flow: "xtls-rprx-vision"
+    servername: "riveloire.top"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "DuMJ_cgIZvbv-CU7LQY-BmT5beV72A0d6LZ22UhKxxw"
-      short-id: "73ab552cac9140e2"
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
     network: "tcp"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "vless"
+    server: "renderer-bridge-1-707.mirra.now"
+    port: 443
+    uuid: "f0797a52-285f-4ef0-98fe-4f24da9cd2d4"
+    udp: true
+    tls: true
+    servername: "renderer-bridge-1-707.mirra.now"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "VideoRenderer"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇷🇺 Russia [*CIDR]"
+      - "🇫🇷 France | [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY

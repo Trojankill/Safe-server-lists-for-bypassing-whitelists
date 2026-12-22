@@ -1,49 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-22 17:30:55 UTC
+# 2026-12-22 17:45:40 UTC
 proxies:
-  - name: "🏴 Неизвестный [#РКП]"
-    type: "vless"
-    server: "5.59.205.115"
-    port: 443
-    uuid: "7cd4f1f1-92ae-4ca4-a1b2-605d052e1a4c"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "connect2.chaihonasup.top"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "e0XN30P1ZG-DhBC7IZsrkXOuEnI9dgOOurKdptQKt1Q"
-      short-id: "fff3b566e03082ee"
-    network: "tcp"
-  - name: "🇷🇺 Россия [#РКП]"
-    type: "vless"
-    server: "141.98.189.25"
-    port: 443
-    uuid: "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e"
-    udp: true
-    tls: true
-    servername: "boosty.to"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "zK2JZcQzhmFu0KV5MKqqPlYmjBqCweDtAgcVbOYl31c"
-      short-id: "19eac5c2"
-    network: "tcp"
-  - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "2.56.178.236"
-    port: 443
-    uuid: "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e"
-    udp: true
-    tls: true
-    servername: "coveo.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "mlguasfrierTwG3SeIz6Jnn9FR78FxFEJI_3GGlxQQ4"
-      short-id: "c14c927f"
-    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "155.212.215.147"
@@ -59,18 +16,6 @@ proxies:
       public-key: "6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY"
       short-id: "911debda80e7b51b"
     network: "tcp"
-  - name: "🇫🇷 Франция | 🔗 Каскад [#РКП]"
-    type: "hysteria2"
-    server: "84.38.185.57"
-    port: 36111
-    password: "1798449136:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:SDVsCzn7Sbj0BdTtjc-6RIiXo4ceGFepXEbbqnGMYDU"
-    udp: true
-    sni: "fr3.lumacache.com"
-    alpn:
-      - "h3"
-    obfs: "salamander"
-    obfs-password: "2e97d5ef5c82bba8fb4bfdfd7c6d1cd9d0e662845a4bad65"
-    skip-cert-verify: false
   - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
     type: "hysteria2"
     server: "84.38.185.57"
@@ -87,11 +32,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🏴 Неизвестный [#РКП]"
-      - "🇷🇺 Россия [#РКП]"
-      - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-      - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
 rules:
   - MATCH,PROXY
