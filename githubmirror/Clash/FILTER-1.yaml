@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-22 10:45:39 UTC
+# 2026-12-22 11:01:04 UTC
 proxies:
+  - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "178.72.132.239"
+    port: 443
+    uuid: "da1e5609-02a2-416d-a141-2a4efc6132e0"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "178.72.132.239"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "4hFe_qdR6TFkaoTbupiPmUT2fk5Co4Kbo8zdhAHgtmI"
+      short-id: "6ba85179e30d4fc2"
+    network: "tcp"
   - name: "🇷🇺 Россия [#РКП]"
     type: "vless"
     server: "141.98.189.25"
@@ -27,7 +42,7 @@ proxies:
     obfs: "salamander"
     obfs-password: "2e97d5ef5c82bba8fb4bfdfd7c6d1cd9d0e662845a4bad65"
     skip-cert-verify: false
-  - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
+  - name: "🇺🇸 США | 🔗 Каскад [#РКП] #2"
     type: "hysteria2"
     server: "185.137.233.132"
     port: 36112
@@ -37,7 +52,7 @@ proxies:
     obfs: "salamander"
     obfs-password: "1340d5a417ab755ba7296541c62ec631192bfaefa6ff06b3"
     skip-cert-verify: false
-  - name: "🇺🇸 США | 🔗 Каскад [#РКП] #2"
+  - name: "🇺🇸 США | 🔗 Каскад [#РКП] #3"
     type: "hysteria2"
     server: "84.38.185.57"
     port: 36117
@@ -53,9 +68,10 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
-      - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
+      - "🇺🇸 США | 🔗 Каскад [#РКП] #3"
 rules:
   - MATCH,PROXY
