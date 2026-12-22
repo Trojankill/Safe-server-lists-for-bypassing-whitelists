@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-22 09:01:01 UTC
+# 2026-12-22 09:15:59 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -17,22 +17,23 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway | [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "87.228.33.106"
+    port: 443
+    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    servername: "rmjadz.tffee.com"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+    network: "ws"
+    ws-opts:
+      path: "%2Fcdn%2Fchunks%2F9SkueXpRPtSP"
+      headers:
+        Host: "rmjadz.tffee.com"
   - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
     server: "87.228.33.106"
@@ -67,6 +68,81 @@ proxies:
       path: "/cdn/chunks/9SkueXpRPtSP"
       headers:
         Host: "rmjadz.tffee.com"
+  - name: "🇷🇺 Russia | [*CIDR]"
+    type: "vless"
+    server: "9ac4c071.msk4.silvermoss.top"
+    port: 443
+    uuid: "93ebf3f5-fb2b-4b02-9d09-c1e74fd3595d"
+    udp: true
+    tls: true
+    servername: "9ac4c071.msk4.silvermoss.top"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "DuMJ_cgIZvbv-CU7LQY-BmT5beV72A0d6LZ22UhKxxw"
+      short-id: "73ab552cac9140e2"
+    network: "tcp"
+  - name: "🇸🇬 Singapore | [*CIDR]"
+    type: "vless"
+    server: "136.234.20.132"
+    port: 50475
+    uuid: "9c4a26fc-cacb-4beb-a13a-9d4df0916277"
+    udp: true
+    tls: true
+    servername: "29d511g.nl22.marrowby.pics"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
+      short-id: "bd4132f278ebe5e1"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3ed14bc3ade6"
+  - name: "🇺🇸 United States [*CIDR]"
+    type: "vless"
+    server: "176.108.244.50"
+    port: 443
+    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "usa1.nfnpx.online"
+    client-fingerprint: "ios"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
+      short-id: "c47eebaddf019503"
+    network: "tcp"
+  - name: "🇫🇷 France | [*CIDR]"
+    type: "vless"
+    server: "189.74.117.41"
+    port: 443
+    uuid: "c9228c00-7c85-43f6-b20e-35cbfdc414a9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "riveloire.top"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
+  - name: "🇺🇸 United States | [*CIDR]"
+    type: "vless"
+    server: "45.128.131.23"
+    port: 443
+    uuid: "c9228c00-7c85-43f6-b20e-35cbfdc414a9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "blueridgelink.top"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "renderer-bridge-1-707.mirra.now"
@@ -77,19 +153,33 @@ proxies:
     servername: "renderer-bridge-1-707.mirra.now"
     alpn:
       - "h2"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
       grpc-service-name: "VideoRenderer"
+  - name: "🇳🇱 The Netherlands [*CIDR] #2"
+    type: "hysteria2"
+    server: "189.74.114.215"
+    port: 54183
+    password: "c9228c00-7c85-43f6-b20e-35cbfdc414a9"
+    udp: true
+    sni: "edge.rivenelo.top"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
       - "🇩🇪 Germany [*CIDR]"
       - "🇩🇪 Germany [*CIDR] #2"
+      - "🇷🇺 Russia | [*CIDR]"
+      - "🇸🇬 Singapore | [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
+      - "🇫🇷 France | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR] #2"
 rules:
   - MATCH,PROXY
