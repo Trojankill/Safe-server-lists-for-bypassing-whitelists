@@ -1,22 +1,20 @@
 # clash/mihomo subscription
-# 2026-12-23 05:30:51 UTC
+# 2026-12-23 05:45:41 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇺🇸 United States | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "194.226.1.244"
+    port: 443
+    uuid: "3d8af47d-1bf7-4dec-89ee-f6e44b40dc90"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "qq"
+    flow: "xtls-rprx-vision"
+    servername: "ru06.importekb.ru"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+      public-key: "xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg"
+    network: "tcp"
   - name: "🇸🇬 Singapore [*CIDR]"
     type: "vless"
     server: "153.80.254.21"
@@ -59,7 +57,7 @@ proxies:
     servername: "renderer-bridge-1-707.mirra.now"
     alpn:
       - "h2"
-    client-fingerprint: "edge"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
@@ -68,7 +66,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
       - "🇸🇬 Singapore [*CIDR]"
       - "🇸🇬 Singapore [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR]"
