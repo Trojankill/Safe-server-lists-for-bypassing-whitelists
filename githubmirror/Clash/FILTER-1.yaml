@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-23 14:15:37 UTC
+# 2026-12-23 14:30:57 UTC
 proxies:
   - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -45,6 +45,34 @@ proxies:
     reality-opts:
       public-key: "V38nir9em0XnQv9_oXufjanyCOmtCovzbi0rwL17dHQ"
       short-id: "7e9afd7e41f3a1af"
+    network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "135.106.169.183"
+    port: 4443
+    uuid: "2e34abf4-6d0f-418d-9332-a956a4b3f6ba"
+    udp: true
+    tls: true
+    servername: "media.edgecenter.services"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "VhK_SP0YBp2VqQzIiBLzU_0z3-NhvhOhTI7pfTkS8A0"
+      short-id: "b0ee61ce89844229"
+    network: "tcp"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "82.202.181.19"
+    port: 5269
+    uuid: "2e34abf4-6d0f-418d-9332-a956a4b3f6ba"
+    udp: true
+    tls: true
+    servername: "media.edgecenter.services"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ"
+      short-id: "9473acb8aaf08627"
     network: "tcp"
   - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -182,6 +210,42 @@ proxies:
     obfs: "salamander"
     obfs-password: "fbc3a41c559ee748addc954c9528734684c2235f486fed5d"
     skip-cert-verify: false
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+    type: "hysteria2"
+    server: "46.8.210.180"
+    port: 44445
+    password: "3532d739-64de-4bf8-ba3b-5e2733fcb293"
+    udp: true
+    sni: "althys.superbuba.top"
+    skip-cert-verify: false
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+    type: "hysteria2"
+    server: "46.8.210.190"
+    port: 44445
+    password: "3532d739-64de-4bf8-ba3b-5e2733fcb293"
+    udp: true
+    sni: "althys2.superbuba.top"
+    skip-cert-verify: false
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 14231
+    password: "35d1c03e-669f-4a93-a117-645882aa4734"
+    udp: true
+    sni: "work.sywl2live.us"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🇷🇺 Россия [#РКП] #2"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 18241
+    password: "35d1c03e-669f-4a93-a117-645882aa4734"
+    udp: true
+    sni: "work.sywl2live.us"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -189,6 +253,8 @@ proxy-groups:
       - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
@@ -198,5 +264,9 @@ proxy-groups:
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #8"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #9"
+      - "🇷🇺 Россия [#РКП]"
+      - "🇷🇺 Россия [#РКП] #2"
 rules:
   - MATCH,PROXY
