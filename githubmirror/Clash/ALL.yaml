@@ -1,7 +1,24 @@
 # clash/mihomo subscription
-# 2026-12-23 15:01:04 UTC
+# 2026-12-23 15:16:07 UTC
 proxies:
   - name: "🇷🇺 Россия БС #37 | TCP 75ms"
+    type: "vless"
+    server: "cdn.dobrotogether.fun"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    servername: "cdn.dobrotogether.fun"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
+  - name: "🇷🇺 [WL] Сервер 135"
     type: "vless"
     server: "cdn.dobrotogether.fun"
     port: 443
@@ -593,7 +610,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "🇷🇺 [WL] Сервер 23"
+  - name: "🌐 [WL] Сервер 20"
     type: "vless"
     server: "159.194.229.179"
     port: 443
@@ -874,51 +891,6 @@ proxies:
       public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
       short-id: "e1fe01eaac657173"
     network: "tcp"
-  - name: "🇩🇪 Germany — #26"
-    type: "vless"
-    server: "185.86.145.50"
-    port: 7443
-    uuid: "194f970c-0cae-41bc-9d07-a1969f59a220"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "s1.cdnguard.org"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
-      short-id: "f7d9e9a2e78e9a17"
-    network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "185.86.145.50"
-    port: 7443
-    uuid: "194f970c-0cae-41bc-9d07-a1969f59a220"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "s1.cdnguard.org"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
-      short-id: "f7d9e9a2e78e9a17"
-    network: "tcp"
-  - name: "LTE/5G Все операторы 🇪🇺 #2"
-    type: "vless"
-    server: "tiles3.livemusic.ac"
-    port: 7443
-    uuid: "194f970c-0cae-41bc-9d07-a1969f59a220"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "s1.cdnguard.org"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
-      short-id: "f7d9e9a2e78e9a17"
-    network: "tcp"
   - name: "France | www.cloudflare.com | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "185.253.116.84"
@@ -1151,7 +1123,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "stats"
-  - name: "🇺🇸 [WL] Сервер 9"
+  - name: "🇺🇸 [WL] Сервер 10"
     type: "vless"
     server: "185.95.231.156"
     port: 443
@@ -1637,6 +1609,51 @@ proxies:
     reality-opts:
       public-key: "Cutzfv0aS7qTnJ-idUPACz4R68pc0wCZI1PN-qRxh1k"
       short-id: "91a5dcfb16e6e98b"
+    network: "tcp"
+  - name: "🇷🇺 Россия БС #105 | TCP 82ms"
+    type: "vless"
+    server: "194.26.138.79"
+    port: 443
+    uuid: "2c6a3a26-6971-4011-8f09-3caa3338d775"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "assets-twr-3.worlds-aii-agents.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "HdjNyCnXrZ0Pq5NcYV8x0cQ_U8HnsqwKQpEffTCvQ1E"
+      short-id: "84b8d62df36ecf7a"
+    network: "tcp"
+  - name: "🇷🇺 Россия БС #169 | TCP 97ms"
+    type: "vless"
+    server: "89.223.68.42"
+    port: 443
+    uuid: "2c6a3a26-6971-4011-8f09-3caa3338d775"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "assets-twr-5.worlds-aii-agents.com"
+    client-fingerprint: "randomized"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "NB0dUNUoBhdQpIxh4u2H9lVfeLZnqWCmMQzwfWXELX0"
+      short-id: "9df11200c6c70f3b"
+    network: "tcp"
+  - name: "🇺🇸 США БС #8 | TCP 114ms"
+    type: "vless"
+    server: "app-sh-1.worlds-aii-agents.com"
+    port: 443
+    uuid: "2c6a3a26-6971-4011-8f09-3caa3338d775"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "assets-sh-1.worlds-aii-agents.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8"
+      short-id: "546e8403f5ba85cc"
     network: "tcp"
   - name: "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇬🇧 Великобритания"
     type: "vless"
@@ -4611,6 +4628,21 @@ proxies:
       short-id: "fbbf46767bbb07e3"
     network: "tcp"
   - name: "🇷🇺 Россия БС #119 | TCP 84ms"
+    type: "vless"
+    server: "45.8.146.172"
+    port: 443
+    uuid: "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.logitech.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg"
+      short-id: "f78bf48629ccc913"
+    network: "tcp"
+  - name: "🇩🇪 [WL] Сервер 128"
     type: "vless"
     server: "45.8.146.172"
     port: 443
@@ -8157,23 +8189,6 @@ proxies:
       path: "/api/v2/partner-ddg/"
       headers:
         Host: "s677777.autokupol.ru"
-  - name: "🇬🇧 [WL] Сервер 134"
-    type: "vless"
-    server: "trx.tools"
-    port: 443
-    uuid: "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497"
-    udp: true
-    tls: true
-    servername: "trx.tools"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/partner-ddg/"
-      headers:
-        Host: "s677777.autokupol.ru"
   - name: "🇫🇮 Финляндия БС #10 | TCP 137ms"
     type: "vless"
     server: "fl.statepro.org"
@@ -8237,6 +8252,21 @@ proxies:
       short-id: "5dd0808a325f6362"
     network: "tcp"
   - name: "🇷🇺 Россия БС #136 | TCP 87ms"
+    type: "vless"
+    server: "212.119.42.234"
+    port: 40709
+    uuid: "e2e13a4b-d4a4-4172-b765-03021912d456"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "beta.www.cloudflare.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "4qOYf9pTzZxt78sHmKcIoITLwc0mhvp_mTVjbAyyn30"
+      short-id: "4d15"
+    network: "tcp"
+  - name: "🇷🇺 [WL] Сервер 146"
     type: "vless"
     server: "212.119.42.234"
     port: 40709
@@ -8618,6 +8648,21 @@ proxies:
     reality-opts:
       public-key: "zr8_rtHm86s_G1gfRwNtunStGngYZSdYkA3PyBFXpDg"
       short-id: "28047c78b3f5ee2c"
+    network: "tcp"
+  - name: "🇷🇺 [WL] Сервер 145"
+    type: "vless"
+    server: "187.55.169.162"
+    port: 443
+    uuid: "eef43495-8a07-4858-a1d1-af82ab54bcdd"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "187.55.169.162"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "HX80ZWmaQY2-9ISbSSH1mZ4vFHyz65CJQB5psBIeyg4"
+      short-id: "2c06284a7c7c25e4"
     network: "tcp"
   - name: "🇸🇪 Швеция БС #6 | TCP 109ms"
     type: "vless"
@@ -12680,7 +12725,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 108"
+  - name: "🇺🇸 [WL] Сервер 109"
     type: "vmess"
     server: "185.215.132.15"
     port: 11371
@@ -12740,7 +12785,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 114"
+  - name: "🇺🇸 [WL] Сервер 115"
     type: "vmess"
     server: "185.215.133.8"
     port: 1270
@@ -12764,7 +12809,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 80"
+  - name: "🇵🇹 [WL] Сервер 81"
     type: "vmess"
     server: "185.222.203.8"
     port: 1270
@@ -12801,7 +12846,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 95"
+  - name: "🇺🇸 [WL] Сервер 97"
     type: "vmess"
     server: "185.242.5.122"
     port: 1270
@@ -13395,7 +13440,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 52"
+  - name: "🇺🇸 [WL] Сервер 55"
     type: "vmess"
     server: "216.152.155.240"
     port: 1270
@@ -13759,7 +13804,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 США — Нью-Йорк ⛄ 📶 ✨ 49"
+  - name: "🇺🇸 [WL] Сервер 116"
     type: "vmess"
     server: "38.99.82.25"
     port: 1270
@@ -15932,7 +15977,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇭🇺 [WL] Сервер 112"
+  - name: "🇭🇺 [WL] Сервер 113"
     type: "vmess"
     server: "87.229.35.17"
     port: 1270
@@ -15944,7 +15989,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇭🇺 [WL] Сервер 78"
+  - name: "🇭🇺 [WL] Сервер 79"
     type: "vmess"
     server: "87.229.35.8"
     port: 1270
@@ -15968,7 +16013,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 146"
+  - name: "🇮🇩 [WL] Сервер 144"
     type: "vmess"
     server: "87.229.48.8"
     port: 1270
@@ -16648,7 +16693,7 @@ proxies:
     udp: true
     sni: "vienna.allgoodvpn.su"
     skip-cert-verify: false
-  - name: "🇺🇸 [WL] Сервер 140"
+  - name: "🇺🇸 [WL] Сервер 141"
     type: "hysteria2"
     server: "84.38.185.57"
     port: 36117
@@ -16738,6 +16783,7 @@ proxy-groups:
     type: select
     proxies:
       - "🇷🇺 Россия БС #37 | TCP 75ms"
+      - "🇷🇺 [WL] Сервер 135"
       - "🇷🇺 Россия БС #38 | TCP 75ms"
       - "🇺🇸 США БС #1 | TCP 81ms"
       - "🇷🇺 Россия БС #12 | TCP 70ms"
@@ -16776,7 +16822,7 @@ proxy-groups:
       - "LTE/5G Все операторы 🇪🇺"
       - "德国_122319372 t.me/rjsxrd"
       - "AetrisVPN White list ┃ ✅ SNI: passport.yandex.ru ┃ 🇳🇴 Норвегия"
-      - "🇷🇺 [WL] Сервер 23"
+      - "🌐 [WL] Сервер 20"
       - "🇵🇱 Польша БС #19 | TCP 198ms"
       - "🇷🇺 Россия БС #200 | TCP 127ms"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇱"
@@ -16795,9 +16841,6 @@ proxy-groups:
       - "🇵🇱 Польша БС #23 | TCP 245ms"
       - "AetrisVPN White list ┃ ✅ SNI: www.apple.com ┃ 🇦🇪 ОАЭ"
       - "🇳🇱 Нидерланды БС #35 | TCP 185ms"
-      - "🇩🇪 Germany — #26"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-      - "LTE/5G Все операторы 🇪🇺 #2"
       - "France | www.cloudflare.com | TCP | [#LSO - #LinSpisokObhod]"
       - "🇦🇪 United Arab Emirates | TG: @HardVpn_robot t.me/rjsxrd"
       - "🇷🇺 Россия БС #175 | TCP 98ms"
@@ -16813,7 +16856,7 @@ proxy-groups:
       - "🇷🇺 Россия БС #192 | TCP 121ms"
       - "🇷🇺 Россия БС #72 | TCP 78ms"
       - "🇳🇱 Нидерланды БС #45 | TCP 205ms"
-      - "🇺🇸 [WL] Сервер 9"
+      - "🇺🇸 [WL] Сервер 10"
       - "🇷🇺 Россия БС #182 | TCP 105ms"
       - "🇩🇪 Германия БС #14 | TCP 125ms"
       - "🇷🇺 Россия БС #283 | TCP 214ms"
@@ -16845,6 +16888,9 @@ proxy-groups:
       - "🇳🇱 Нидерланды БС #5 | TCP 119ms"
       - "🇸🇪 Швеция БС #10 | TCP 194ms"
       - "🇸🇪 Швеция БС #1 | TCP 89ms"
+      - "🇷🇺 Россия БС #105 | TCP 82ms"
+      - "🇷🇺 Россия БС #169 | TCP 97ms"
+      - "🇺🇸 США БС #8 | TCP 114ms"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇬🇧 Великобритания"
       - "🇮🇱 [VL] Израиль #3883 | РосТуннель t.me/rjsxrd"
       - "🇺🇸 [VL] США #1197 | РосТуннель t.me/rjsxrd"
@@ -17044,6 +17090,7 @@ proxy-groups:
       - "🇺🇸 США БС #207 | TCP 259ms"
       - "英国_122319669 t.me/rjsxrd"
       - "🇷🇺 Россия БС #119 | TCP 84ms"
+      - "🇩🇪 [WL] Сервер 128"
       - "美国_1223195067 t.me/rjsxrd"
       - "🇷🇺 Россия БС #85 | TCP 80ms"
       - "🇷🇺 Россия БС #154 | TCP 91ms"
@@ -17277,12 +17324,12 @@ proxy-groups:
       - "🇩🇪 [VL] Германия #4197 | РосТуннель t.me/rjsxrd"
       - "🇷🇺 Россия БС #218 | TCP 148ms"
       - "🇷🇺 Россия БС #46 | TCP 76ms"
-      - "🇬🇧 [WL] Сервер 134"
       - "🇫🇮 Финляндия БС #10 | TCP 137ms"
       - "🇷🇺 Россия БС #114 | TCP 83ms"
       - "🇷🇺 Россия БС #80 | TCP 79ms"
       - "🇷🇺 Россия БС #227 | TCP 152ms"
       - "🇷🇺 Россия БС #136 | TCP 87ms"
+      - "🇷🇺 [WL] Сервер 146"
       - "🇰🇷 [VL] Южная Корея #410 | РосТуннель t.me/rjsxrd"
       - "🇳🇱 Нидерланды БС #33 | TCP 181ms"
       - "🇫🇮 Финляндия БС #9 | TCP 133ms"
@@ -17308,6 +17355,7 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇩🇪 Германия #4"
       - "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇩🇪 Германия #5"
       - "🇮🇩 ID БС #2 | TCP 281ms"
+      - "🇷🇺 [WL] Сервер 145"
       - "🇸🇪 Швеция БС #6 | TCP 109ms"
       - "🇷🇺 Россия БС #166 | TCP 95ms"
       - "🇳🇱 The Netherlands [*CIDR]"
@@ -17633,17 +17681,17 @@ proxy-groups:
       - "🇬🇧 Великобритания БС #12 | TCP 132ms"
       - "2433 | 🇮🇪 Ireland | [754ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg"
       - "🇺🇸 США БС #196 | TCP 255ms"
-      - "🇺🇸 [WL] Сервер 108"
+      - "🇺🇸 [WL] Сервер 109"
       - "🇺🇸 [WL] Сервер 119"
       - "🇺🇸 [WL] Сервер 100"
       - "[OpenRay] 🇺🇸US-178"
       - "🇺🇸 [WL] Сервер 127"
-      - "🇺🇸 [WL] Сервер 114"
+      - "🇺🇸 [WL] Сервер 115"
       - "🇵🇹 [WL] Сервер 76"
-      - "🇵🇹 [WL] Сервер 80"
+      - "🇵🇹 [WL] Сервер 81"
       - "🇺🇸 США #340(@hiddifycode)"
       - "185.231.233.146:1270"
-      - "🇺🇸 [WL] Сервер 95"
+      - "🇺🇸 [WL] Сервер 97"
       - "1117 | 🇺🇸 United States | [575ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg"
       - "🇹🇯 TJ БС #1 | TCP 132ms"
       - "[OpenRay] 🇧🇷BR-107"
@@ -17692,7 +17740,7 @@ proxy-groups:
       - "216.152.155.197:1270"
       - "216.152.155.199:1270"
       - "🇺🇸 США — Чикаго ⛄ 📶 🎈 59"
-      - "🇺🇸 [WL] Сервер 52"
+      - "🇺🇸 [WL] Сервер 55"
       - "🇵🇭 PH БС #2 | TCP 335ms"
       - "🇵🇭 PH БС #1 | TCP 218ms"
       - "[OpenRay] 🇩🇪DE-12"
@@ -17722,7 +17770,7 @@ proxy-groups:
       - "[OpenRay] 🇺🇸US-393"
       - "[OpenRay] 🇺🇸US-204"
       - "🇺🇸 [WL] Сервер 105"
-      - "🇺🇸 США — Нью-Йорк ⛄ 📶 ✨ 49"
+      - "🇺🇸 [WL] Сервер 116"
       - "[OpenRay] 🇺🇸US-748"
       - "🇺🇸 США #370(@hiddifycode)"
       - "🇺🇸 США БС #194 | TCP 254ms"
@@ -17902,10 +17950,10 @@ proxy-groups:
       - "🇯🇵_日本 (18)"
       - "0593 | 🇬🇷 Greece | [427ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg"
       - "🇬🇧 Великобритания БС #41 | TCP 181ms"
-      - "🇭🇺 [WL] Сервер 112"
-      - "🇭🇺 [WL] Сервер 78"
+      - "🇭🇺 [WL] Сервер 113"
+      - "🇭🇺 [WL] Сервер 79"
       - "[OpenRay] 🇭🇺HU-1"
-      - "🇮🇩 [WL] Сервер 146"
+      - "🇮🇩 [WL] Сервер 144"
       - "🇱🇻 Латвия БС #3 | TCP 147ms"
       - "🇬🇧 Великобритания БС #19 | TCP 137ms"
       - "🇬🇧 Великобритания БС #48 | TCP 207ms"
@@ -17961,7 +18009,7 @@ proxy-groups:
       - "🇦🇷 [HY] Аргентина #152 | РосТуннель t.me/rjsxrd"
       - "🌀 CYBERPORTAL | White Keys #665 t.me/rjsxrd"
       - "Бесплатный VPN tg:VLESSFORU 🇦🇹"
-      - "🇺🇸 [WL] Сервер 140"
+      - "🇺🇸 [WL] Сервер 141"
       - "🇷🇺 Россия [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
       - "Бесплатный VPN tg:VLESSFORU 🇭🇰"
