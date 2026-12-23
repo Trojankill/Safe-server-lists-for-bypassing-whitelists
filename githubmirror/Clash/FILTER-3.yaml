@@ -1,21 +1,22 @@
 # clash/mihomo subscription
-# 2026-12-23 13:45:38 UTC
+# 2026-12-23 14:01:04 UTC
 proxies:
-  - name: "🇺🇸 United States — #34"
+  - name: "🇪🇪 Estonia — #25"
     type: "vless"
-    server: "47.253.226.114"
-    port: 443
-    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
+    server: "185.86.145.50"
+    port: 10488
+    uuid: "0edddd9f-b260-4949-b91d-39a9f44f4932"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
+    servername: "ligastavok.ru"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
     network: "tcp"
-  - name: "🇺🇸 United States — #38"
+  - name: "🇺🇸 United States — #40"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -30,7 +31,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #28"
+  - name: "🇳🇱 The Netherlands — #34"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +46,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #27"
+  - name: "🇳🇱 The Netherlands — #33"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -60,7 +61,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇩🇪 Germany — #19"
+  - name: "🇩🇪 Germany — #22"
     type: "vless"
     server: "185.86.145.43"
     port: 7443
@@ -75,7 +76,7 @@ proxies:
       public-key: "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To"
       short-id: "190c27ae5f2e4d2c"
     network: "tcp"
-  - name: "🇺🇸 United States — #39"
+  - name: "🇺🇸 United States — #41"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -90,7 +91,7 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
-  - name: "🇫🇷 France — #26"
+  - name: "🇫🇷 France — #31"
     type: "vless"
     server: "82.202.178.131"
     port: 443
@@ -106,7 +107,23 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇨🇦 Canada — #15"
+  - name: "🇫🇷 France — #30"
+    type: "vless"
+    server: "82.202.178.131"
+    port: 443
+    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
+    udp: true
+    tls: true
+    servername: "api-06.maxcdn.cx"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
+      short-id: "316d0a3751f3122d"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇨🇦 Canada — #18"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -137,7 +154,7 @@ proxies:
       path: "/api/v2/events"
       headers:
         Host: "smallyak.com"
-  - name: "🇫🇷 France — #23"
+  - name: "🇫🇷 France — #27"
     type: "vless"
     server: "145.223.68.58"
     port: 443
@@ -156,15 +173,16 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #34"
-      - "🇺🇸 United States — #38"
-      - "🇳🇱 The Netherlands — #28"
-      - "🇳🇱 The Netherlands — #27"
-      - "🇩🇪 Germany — #19"
-      - "🇺🇸 United States — #39"
-      - "🇫🇷 France — #26"
-      - "🇨🇦 Canada — #15"
+      - "🇪🇪 Estonia — #25"
+      - "🇺🇸 United States — #40"
+      - "🇳🇱 The Netherlands — #34"
+      - "🇳🇱 The Netherlands — #33"
+      - "🇩🇪 Germany — #22"
+      - "🇺🇸 United States — #41"
+      - "🇫🇷 France — #31"
+      - "🇫🇷 France — #30"
+      - "🇨🇦 Canada — #18"
       - "🇷🇺 VK — #1"
-      - "🇫🇷 France — #23"
+      - "🇫🇷 France — #27"
 rules:
   - MATCH,PROXY
