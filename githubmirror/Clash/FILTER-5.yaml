@@ -1,38 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-23 00:15:35 UTC
+# 2026-12-23 00:30:47 UTC
 proxies:
-  - name: "United States | www.apple.com | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "185.95.231.156"
-    port: 443
-    uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    alpn:
-      - "h3"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
-      short-id: "a3a578ab"
-    network: "tcp"
-  - name: "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "5.161.18.186"
-    port: 443
-    uuid: "3c86ce8d-764e-4268-8271-2b6315919a4c"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ya.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
-      short-id: "82ac653a007b1ae8"
-    network: "tcp"
   - name: "Russia | passport.yandex.ru | RAW | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "185.86.145.43"
@@ -48,9 +16,9 @@ proxies:
       public-key: "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To"
       short-id: "190c27ae5f2e4d2c"
     network: "tcp"
-  - name: "Sweden | se.bvps.cloud | TCP | [#LSO - #LinSpisokObhod]"
+  - name: "Sweden | se.bvps.cloud | unknown | [#LSO - #LinSpisokObhod]"
     type: "vless"
-    server: "88.216.130.171"
+    server: "88.216.130.164"
     port: 443
     uuid: "a5d47cbf-5cc7-4054-a4af-9db90eb080f1"
     udp: true
@@ -62,21 +30,6 @@ proxies:
     reality-opts:
       public-key: "zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA"
       short-id: "936ad79fe3e2d65a"
-    network: "tcp"
-  - name: "Japan | jp.bvps.cloud | unknown | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "88.216.193.204"
-    port: 443
-    uuid: "a5d47cbf-5cc7-4054-a4af-9db90eb080f1"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "jp.bvps.cloud"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc"
-      short-id: "cb8f5700dbc2f15f"
     network: "tcp"
   - name: "Russia | api-06.maxcdn.cx | GRPC | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -110,21 +63,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "France | passport.yandex.ru | unknown | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "161.97.160.224"
-    port: 443
-    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "passport.yandex.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
-      short-id: "e6"
-    network: "tcp"
   - name: "Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]"
     type: "trojan"
     server: "trojan.about.lso"
@@ -148,14 +86,10 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "United States | www.apple.com | TCP | [#LSO - #LinSpisokObhod]"
-      - "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod]"
       - "Russia | passport.yandex.ru | RAW | [#LSO - #LinSpisokObhod]"
-      - "Sweden | se.bvps.cloud | TCP | [#LSO - #LinSpisokObhod]"
-      - "Japan | jp.bvps.cloud | unknown | [#LSO - #LinSpisokObhod]"
+      - "Sweden | se.bvps.cloud | unknown | [#LSO - #LinSpisokObhod]"
       - "Russia | api-06.maxcdn.cx | GRPC | [#LSO - #LinSpisokObhod]"
       - "Russia | api-06.maxcdn.cx | GRPC | [#LSO - #LinSpisokObhod] #2"
-      - "France | passport.yandex.ru | unknown | [#LSO - #LinSpisokObhod]"
       - "Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]"
       - "Подписка #LSO© Hy2: 0 [#LSO - #LinSpisokObhod]"
 rules:
