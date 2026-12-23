@@ -1,9 +1,69 @@
 # clash/mihomo subscription
-# 2026-12-23 13:00:59 UTC
+# 2026-12-23 13:15:37 UTC
 proxies:
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "9a7c6ct.msk5.hopnode.icu"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "9a7c6ct.msk5.hopnode.icu"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
+      short-id: "2c88f347d4db6b6c"
+    network: "tcp"
+  - name: "🇳🇱 The Netherlands | [*CIDR] #2"
+    type: "vless"
+    server: "9a7c6ct.msk5.hopnode.icu"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "9a7c6ct.msk5.hopnode.icu"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
+      short-id: "2c88f347d4db6b6c"
+    network: "tcp"
+  - name: "🇵🇱 Poland | [*CIDR]"
+    type: "vless"
+    server: "189.74.116.83"
+    port: 443
+    uuid: "7b874035-5cb5-4942-9998-5789ff17462e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "vistulacdn.top"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
+  - name: "🇵🇱 Poland | [*CIDR] #2"
+    type: "vless"
+    server: "vistulamesh.top"
+    port: 443
+    uuid: "7b874035-5cb5-4942-9998-5789ff17462e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "vistulacdn.top"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
   - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "189.74.106.236"
+    server: "189.74.106.99"
     port: 443
     uuid: "7c73dc0f-d66d-4ae7-b082-81ef0deb61c9"
     udp: true
@@ -16,6 +76,22 @@ proxies:
       public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
       short-id: "a8"
     network: "tcp"
+  - name: "🇷🇺 Russia | [*CIDR]"
+    type: "vless"
+    server: "video.vkimages.io"
+    port: 443
+    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
+    udp: true
+    tls: true
+    servername: "video.vkimages.io"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
+      short-id: "b76dcf9e1183fe1b"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-yandex"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "renderer-bridge-1-707.mirra.now"
@@ -26,7 +102,7 @@ proxies:
     servername: "renderer-bridge-1-707.mirra.now"
     alpn:
       - "h2"
-    client-fingerprint: "chrome"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
@@ -35,7 +111,12 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR] #2"
+      - "🇵🇱 Poland | [*CIDR]"
+      - "🇵🇱 Poland | [*CIDR] #2"
       - "🇩🇪 Germany | [*CIDR]"
+      - "🇷🇺 Russia | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
