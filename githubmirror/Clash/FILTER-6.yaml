@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-23 08:00:58 UTC
+# 2026-12-23 08:15:35 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -26,7 +26,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "ru06.importekb.ru"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg"
@@ -39,7 +39,7 @@ proxies:
     udp: true
     tls: true
     servername: "29d511g.nl22.marrowby.pics"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
@@ -63,7 +63,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "3ed14bc3ade6"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇱 | [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "103.24.207.19"
     port: 443
@@ -75,23 +75,8 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇬🇧 🇺🇸 | [*CIDR]"
-    type: "vless"
-    server: "5.35.95.39"
-    port: 443
-    uuid: "b0dee0ec-b88d-4355-95cd-a7a799062209"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "buy.nimbara.space"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc"
-      short-id: "9f2a50b01d0017f0"
     network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
@@ -103,11 +88,31 @@ proxies:
     servername: "renderer-bridge-1-707.mirra.now"
     alpn:
       - "h2"
-    client-fingerprint: "edge"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
       grpc-service-name: "VideoRenderer"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 14231
+    password: "a4c774e7-eb99-4f88-bad8-7130fe2edacc"
+    udp: true
+    sni: "work.sywl2live.us"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 18241
+    password: "bd4de255-04bc-4b42-8126-697231a18cbd"
+    udp: true
+    sni: "work.sywl2live.us"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -116,8 +121,9 @@ proxy-groups:
       - "🇺🇸 United States [*CIDR]"
       - "🇸🇬 Singapore [*CIDR]"
       - "🇸🇬 Singapore [*CIDR] #2"
-      - "🌐 Anycast-IP | 🇩🇪 🇳🇱 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇬🇧 🇺🇸 | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
 rules:
   - MATCH,PROXY
