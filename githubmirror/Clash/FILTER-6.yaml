@@ -1,36 +1,22 @@
 # clash/mihomo subscription
-# 2026-12-23 09:15:37 UTC
+# 2026-12-23 09:30:51 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "136.234.9.17"
+    port: 22981
+    uuid: "5a193882-3672-41cc-aef9-bb69bf6fa353"
     udp: true
     tls: true
-    servername: "dl.google.com"
+    servername: "e62810g.de37.kettlemoor.icu"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
+      public-key: "G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0"
+      short-id: "f630e6cd677c0acc"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States [*CIDR]"
-    type: "vless"
-    server: "194.226.1.244"
-    port: 443
-    uuid: "3d8af47d-1bf7-4dec-89ee-f6e44b40dc90"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ru06.importekb.ru"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg"
-    network: "tcp"
+      grpc-service-name: "f96e79dee0d2"
   - name: "🇸🇬 Singapore [*CIDR]"
     type: "vless"
     server: "153.80.254.21"
@@ -63,21 +49,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "3ed14bc3ade6"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "103.24.207.19"
-    port: 443
-    uuid: "9f0360db-7678-49f1-9a99-defdcf6f9433"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "stream.mediavitrina.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "renderer-bridge-1-707.mirra.now"
@@ -88,12 +59,12 @@ proxies:
     servername: "renderer-bridge-1-707.mirra.now"
     alpn:
       - "h2"
-    client-fingerprint: "ios"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
       grpc-service-name: "VideoRenderer"
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇱🇻 [*CIDR]"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 14231
@@ -103,7 +74,15 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 14231
+    password: "a4c774e7-eb99-4f88-bad8-7130fe2edacc"
+    udp: true
+    sni: "work.sywl2live.us"
+    skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR] #2"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 18241
@@ -113,17 +92,25 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇨🇿 [*CIDR]"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 18241
+    password: "bd4de255-04bc-4b42-8126-697231a18cbd"
+    udp: true
+    sni: "work.sywl2live.us"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇺🇸 United States [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
       - "🇸🇬 Singapore [*CIDR]"
       - "🇸🇬 Singapore [*CIDR] #2"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
+      - "🌐 Anycast-IP | 🇨🇿 🇱🇻 [*CIDR]"
       - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR] #2"
+      - "🌐 Anycast-IP | 🇨🇿 [*CIDR]"
 rules:
   - MATCH,PROXY
