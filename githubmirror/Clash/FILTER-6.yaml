@@ -1,83 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-23 16:45:39 UTC
+# 2026-12-23 17:01:07 UTC
 proxies:
-  - name: "🇺🇸 United States | [*CIDR] VK"
-    type: "vless"
-    server: "185.86.145.50"
-    port: 7443
-    uuid: "194f970c-0cae-41bc-9d07-a1969f59a220"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "s1.cdnguard.org"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
-      short-id: "f7d9e9a2e78e9a17"
-    network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR] VK #2"
-    type: "vless"
-    server: "tiles3.livemusic.ac"
-    port: 7443
-    uuid: "194f970c-0cae-41bc-9d07-a1969f59a220"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "s1.cdnguard.org"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
-      short-id: "f7d9e9a2e78e9a17"
-    network: "tcp"
-  - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇱🇻 Latvia | [*CIDR] VK"
-    type: "vless"
-    server: "212.233.121.29"
-    port: 895
-    uuid: "68ac59b1-9d3c-43c9-9bb0-5531cc842d35"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "app.perekrestok.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "nDq00UeDI5TKKFipI6rgdVCqiTO98ncHKn90Qp3EsBE"
-      short-id: "f2b78452f9233f26"
-    network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "renderer-bridge-1-707.mirra.now"
@@ -88,12 +11,12 @@ proxies:
     servername: "renderer-bridge-1-707.mirra.now"
     alpn:
       - "h2"
-    client-fingerprint: "safari"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
       grpc-service-name: "VideoRenderer"
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 14231
@@ -103,7 +26,7 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR] #2"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 18241
@@ -113,26 +36,12 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
-    type: "hysteria2"
-    server: "189.74.114.215"
-    port: 54183
-    password: "6445a5c4-5d09-4da1-9020-5bec0118e09e"
-    udp: true
-    sni: "edge.rivenelo.top"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States | [*CIDR] VK"
-      - "🇺🇸 United States | [*CIDR] VK #2"
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇱🇻 Latvia | [*CIDR] VK"
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
       - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR] #2"
 rules:
   - MATCH,PROXY
