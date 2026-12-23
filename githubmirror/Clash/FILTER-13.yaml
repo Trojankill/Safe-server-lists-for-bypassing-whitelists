@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-23 03:01:02 UTC
+# 2026-12-23 03:15:39 UTC
 proxies:
-  - name: "🇺🇸 [WL] Сервер 2"
+  - name: "🇺🇸 [WL] Сервер 3"
     type: "hysteria2"
     server: "84.38.185.57"
     port: 36117
@@ -20,16 +20,6 @@ proxies:
     password: "1798449136:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:eegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0"
     udp: true
     sni: "us3.lumacache.com"
-    obfs: "salamander"
-    obfs-password: "fbc3a41c559ee748addc954c9528734684c2235f486fed5d"
-    skip-cert-verify: false
-  - name: "🇺🇸 [WL] Сервер 3"
-    type: "hysteria2"
-    server: "84.38.185.57"
-    port: 36117
-    password: "1798449136:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:eegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0"
-    udp: true
-    sni: "us3.lumacache.com"
     alpn:
       - "h3"
     obfs: "salamander"
@@ -39,8 +29,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 [WL] Сервер 2"
-      - "🇺🇸 [WL] Сервер 1"
       - "🇺🇸 [WL] Сервер 3"
+      - "🇺🇸 [WL] Сервер 1"
 rules:
   - MATCH,PROXY
