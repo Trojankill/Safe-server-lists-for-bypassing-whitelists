@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-23 15:45:39 UTC
+# 2026-12-23 16:01:03 UTC
 proxies:
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -15,6 +15,21 @@ proxies:
     reality-opts:
       public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
       short-id: "f7d9e9a2e78e9a17"
+    network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "185.86.145.83"
+    port: 7449
+    uuid: "364a4038-799e-4b4d-967c-584b3af7143f"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "37.18.14.249"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "TluV1p0lbKcf1UWlkQQ6T7HiIf5NcBax397uh23tUjw"
+      short-id: "315bf0f2ca19696a"
     network: "tcp"
   - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
     type: "hysteria2"
@@ -53,6 +68,7 @@ proxy-groups:
     type: select
     proxies:
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
