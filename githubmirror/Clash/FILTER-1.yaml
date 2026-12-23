@@ -1,6 +1,22 @@
 # clash/mihomo subscription
-# 2026-12-23 07:45:47 UTC
+# 2026-12-23 08:01:00 UTC
 proxies:
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "136.234.9.17"
+    port: 22981
+    uuid: "5a193882-3672-41cc-aef9-bb69bf6fa353"
+    udp: true
+    tls: true
+    servername: "e62810g.de37.kettlemoor.icu"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0"
+      short-id: "f630e6cd677c0acc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "f96e79dee0d2"
   - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "85.198.64.28"
@@ -33,7 +49,36 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "npam-ee-r2-d2acef55aa5b"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "193.124.125.100"
+    port: 8443
+    uuid: "65247d59-5f69-4128-8528-dd461cceed96"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "193.124.125.100"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "V38nir9em0XnQv9_oXufjanyCOmtCovzbi0rwL17dHQ"
+      short-id: "7e9afd7e41f3a1af"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "45.141.211.222"
+    port: 443
+    uuid: "65247d59-5f69-4128-8528-dd461cceed96"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "9814555.ru"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "lKd3qiZvI5Kanx6PUYs-FcSZkdmrtFUSqHkYYemMfCs"
+    network: "tcp"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
     type: "vless"
     server: "185.86.145.50"
     port: 7443
@@ -161,9 +206,12 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #4"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
