@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-23 13:30:53 UTC
+# 2026-12-23 13:45:40 UTC
 proxies:
+  - name: "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "109.69.21.8"
+    port: 2096
+    uuid: "1278c9c9-8064-4e87-8ca4-40cc545dcdc7"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "stockholm.guidedtours.online"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "yxQFkQKYHYD7c7y2GCBNp6_f4NZ8WnSch6dOnDdfGB0"
+      short-id: "d354b4f008a89d0f"
+    network: "tcp"
   - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "193.124.125.100"
@@ -111,6 +126,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇸🇪 Швеция | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
