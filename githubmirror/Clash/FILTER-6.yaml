@@ -1,7 +1,38 @@
 # clash/mihomo subscription
-# 2026-12-23 22:31:04 UTC
+# 2026-12-23 22:45:42 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+    type: "vless"
+    server: "153.79.180.173"
+    port: 443
+    uuid: "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "entry20.hagrid-connected.com"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -17,7 +48,23 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🌐 Anycast-IP | 🇨🇦 🇫🇮 | [*CIDR]"
+  - name: "🇷🇺 Russia [*CIDR]"
+    type: "vless"
+    server: "video.vkimages.io"
+    port: 443
+    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
+    udp: true
+    tls: true
+    servername: "video.vkimages.io"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
+      short-id: "b76dcf9e1183fe1b"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-yandex"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #3"
     type: "vless"
     server: "russianresell.bond"
     port: 443
@@ -26,7 +73,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "russianresell.bond"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc"
@@ -41,7 +88,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "api.stride.surf"
-    client-fingerprint: "android"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc"
@@ -51,8 +98,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
-      - "🌐 Anycast-IP | 🇨🇦 🇫🇮 | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
+      - "🇳🇴 Norway | [*CIDR]"
+      - "🇷🇺 Russia [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #3"
       - "🌐 Anycast-IP | 🇨🇦 🇷🇺 | [*CIDR]"
 rules:
   - MATCH,PROXY
