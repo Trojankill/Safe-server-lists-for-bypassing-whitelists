@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-23 07:31:22 UTC
+# 2026-12-23 07:45:47 UTC
 proxies:
   - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
     type: "vless"
@@ -33,7 +33,37 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "npam-ee-r2-d2acef55aa5b"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "185.86.145.50"
+    port: 7443
+    uuid: "8540e497-347c-44be-8337-0ca840509d0a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "s1.cdnguard.org"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
+      short-id: "f7d9e9a2e78e9a17"
+    network: "tcp"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "185.86.145.83"
+    port: 9444
+    uuid: "8540e497-347c-44be-8337-0ca840509d0a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "res.cdnguard.org"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "zoQ5Lz62_sEMvHJywCYjYpunMOlGG1rf_jL81iCbwQk"
+      short-id: "413da1312ccce8fb"
+    network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "153.80.254.21"
     port: 50475
@@ -133,7 +163,9 @@ proxy-groups:
     proxies:
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
       - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
