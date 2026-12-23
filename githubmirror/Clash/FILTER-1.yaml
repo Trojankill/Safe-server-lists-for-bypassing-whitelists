@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-23 12:01:01 UTC
+# 2026-12-23 12:15:40 UTC
 proxies:
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "193.124.125.100"
+    port: 8443
+    uuid: "172972fb-2ff8-4c08-b4b2-24165c021035"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "193.124.125.100"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "V38nir9em0XnQv9_oXufjanyCOmtCovzbi0rwL17dHQ"
+      short-id: "7e9afd7e41f3a1af"
+    network: "tcp"
   - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "188.225.38.248"
@@ -94,7 +109,7 @@ proxies:
       public-key: "iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI"
       short-id: "4640a2f00a8b7e02"
     network: "tcp"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "194.55.239.17"
     port: 443
@@ -165,7 +180,7 @@ proxies:
     obfs: "salamander"
     obfs-password: "fbc3a41c559ee748addc954c9528734684c2235f486fed5d"
     skip-cert-verify: false
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
     type: "hysteria2"
     server: "31.129.42.83"
     port: 443
@@ -199,18 +214,19 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП]"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #2"
       - "🇵🇱 Польша | 🔗 Каскад [#РКП] #3"
       - "🇨🇦 Канада | 🔗 Каскад [#РКП]"
       - "🇫🇮 Финляндия | 🔗 Каскад [#РКП]"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
       - "🇷🇺 Россия [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП] #2"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #2"
+      - "🇩🇪 Германия | 🔗 Каскад [#РКП] #3"
       - "🇷🇺 Россия [#РКП] #2"
       - "🇷🇺 Россия [#РКП] #3"
 rules:
