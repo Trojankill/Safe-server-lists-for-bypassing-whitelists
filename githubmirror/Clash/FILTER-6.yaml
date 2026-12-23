@@ -1,38 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-23 03:15:37 UTC
+# 2026-12-23 03:30:50 UTC
 proxies:
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "153.79.180.173"
-    port: 443
-    uuid: "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "entry20.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "tcp"
   - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -95,37 +64,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "3ed14bc3ade6"
-  - name: "🇫🇮 Finland [*CIDR]"
-    type: "vless"
-    server: "168.113.255.225"
-    port: 2443
-    uuid: "de31cdec-e392-4e93-a174-c505666a587a"
-    udp: true
-    tls: true
-    servername: "ru-cdn.cdn-ozon.icu"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
-      short-id: "ab90218fde328913"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-service"
-  - name: "🇫🇮 Finland [*CIDR] #2"
-    type: "vless"
-    server: "168.113.255.225"
-    port: 443
-    uuid: "de31cdec-e392-4e93-a174-c505666a587a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ru-cdn.cdn-ozon.icu"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs"
-      short-id: "ad0cb77acd87a7ca"
-    network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "renderer-bridge-1-707.mirra.now"
@@ -136,7 +74,7 @@ proxies:
     servername: "renderer-bridge-1-707.mirra.now"
     alpn:
       - "h2"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
@@ -145,14 +83,10 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway | [*CIDR]"
       - "🇵🇱 Poland | [*CIDR]"
       - "🇸🇬 Singapore [*CIDR]"
       - "🇸🇬 Singapore [*CIDR] #2"
-      - "🇫🇮 Finland [*CIDR]"
-      - "🇫🇮 Finland [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
