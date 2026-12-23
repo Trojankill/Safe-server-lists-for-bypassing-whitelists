@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-23 04:15:34 UTC
+# 2026-12-23 04:31:05 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -9,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -17,21 +17,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇵🇱 Poland | [*CIDR]"
-    type: "vless"
-    server: "189.74.116.82"
-    port: 443
-    uuid: "7b874035-5cb5-4942-9998-5789ff17462e"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "vistulacdn.top"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
   - name: "🇸🇬 Singapore [*CIDR]"
     type: "vless"
     server: "153.80.254.21"
@@ -74,7 +59,7 @@ proxies:
     servername: "renderer-bridge-1-707.mirra.now"
     alpn:
       - "h2"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
@@ -84,7 +69,6 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇵🇱 Poland | [*CIDR]"
       - "🇸🇬 Singapore [*CIDR]"
       - "🇸🇬 Singapore [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR]"
