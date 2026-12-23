@@ -1,22 +1,36 @@
 # clash/mihomo subscription
-# 2026-12-23 14:45:38 UTC
+# 2026-12-23 15:01:02 UTC
 proxies:
-  - name: "🇪🇪 Estonia — #25"
+  - name: "🇺🇸 United States — #40"
     type: "vless"
-    server: "185.86.145.50"
-    port: 10488
-    uuid: "0edddd9f-b260-4949-b91d-39a9f44f4932"
+    server: "47.253.226.114"
+    port: 443
+    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "ligastavok.ru"
+    servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
+      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #40"
+  - name: "🇩🇪 Germany — #26"
+    type: "vless"
+    server: "185.86.145.50"
+    port: 7443
+    uuid: "194f970c-0cae-41bc-9d07-a1969f59a220"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "s1.cdnguard.org"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE"
+      short-id: "f7d9e9a2e78e9a17"
+    network: "tcp"
+  - name: "🇺🇸 United States — #44"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -61,7 +75,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇩🇪 Germany — #22"
+  - name: "🇩🇪 Germany — #23"
     type: "vless"
     server: "185.86.145.43"
     port: 7443
@@ -76,7 +90,7 @@ proxies:
       public-key: "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To"
       short-id: "190c27ae5f2e4d2c"
     network: "tcp"
-  - name: "🇺🇸 United States — #41"
+  - name: "🇺🇸 United States — #45"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -91,6 +105,22 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
+  - name: "🇫🇷 France — #32"
+    type: "vless"
+    server: "82.202.178.131"
+    port: 443
+    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
+    udp: true
+    tls: true
+    servername: "api-06.maxcdn.cx"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
+      short-id: "316d0a3751f3122d"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
   - name: "🇫🇷 France — #31"
     type: "vless"
     server: "82.202.178.131"
@@ -107,23 +137,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇫🇷 France — #30"
-    type: "vless"
-    server: "82.202.178.131"
-    port: 443
-    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
-    udp: true
-    tls: true
-    servername: "api-06.maxcdn.cx"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
-      short-id: "316d0a3751f3122d"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇨🇦 Canada — #18"
+  - name: "🇨🇦 Canada — #19"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -148,13 +162,14 @@ proxies:
     servername: "smallyak.com"
     alpn:
       - "http/1.1"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/v2/events"
       headers:
         Host: "smallyak.com"
-  - name: "🇫🇷 France — #27"
+  - name: "🇫🇷 France — #28"
     type: "vless"
     server: "145.223.68.58"
     port: 443
@@ -173,16 +188,17 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇪🇪 Estonia — #25"
       - "🇺🇸 United States — #40"
+      - "🇩🇪 Germany — #26"
+      - "🇺🇸 United States — #44"
       - "🇳🇱 The Netherlands — #34"
       - "🇳🇱 The Netherlands — #33"
-      - "🇩🇪 Germany — #22"
-      - "🇺🇸 United States — #41"
+      - "🇩🇪 Germany — #23"
+      - "🇺🇸 United States — #45"
+      - "🇫🇷 France — #32"
       - "🇫🇷 France — #31"
-      - "🇫🇷 France — #30"
-      - "🇨🇦 Canada — #18"
+      - "🇨🇦 Canada — #19"
       - "🇷🇺 VK — #1"
-      - "🇫🇷 France — #27"
+      - "🇫🇷 France — #28"
 rules:
   - MATCH,PROXY
