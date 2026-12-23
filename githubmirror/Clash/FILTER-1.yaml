@@ -1,23 +1,39 @@
 # clash/mihomo subscription
-# 2026-12-23 06:45:39 UTC
+# 2026-12-23 07:01:02 UTC
 proxies:
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
     type: "vless"
-    server: "153.80.254.21"
-    port: 50475
-    uuid: "9c4a26fc-cacb-4beb-a13a-9d4df0916277"
+    server: "85.198.64.28"
+    port: 443
+    uuid: "5fef2cf9-85b0-44fb-a8bb-511700b18b04"
     udp: true
     tls: true
-    servername: "29d511g.nl22.marrowby.pics"
+    servername: "ee.edge.jettunnel.cc"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
-      short-id: "bd4132f278ebe5e1"
+      public-key: "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI"
+      short-id: "809632663635bb2c"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "3ed14bc3ade6"
-  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+      grpc-service-name: "npam-ee-r2-d2acef55aa5b"
+  - name: "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "85.198.64.28"
+    port: 443
+    uuid: "5fef2cf9-85b0-44fb-a8bb-511700b18b04"
+    udp: true
+    tls: true
+    servername: "ee.edge.jettunnel.cc"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI"
+      short-id: "809632663635bb2c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "npam-ee-r2-d2acef55aa5b"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "153.80.254.21"
     port: 50475
@@ -65,21 +81,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇩🇪 Германия | 🔗 Каскад [#РКП]"
-    type: "vless"
-    server: "185.86.145.83"
-    port: 7449
-    uuid: "c2db5420-f0ac-46ff-8a02-71a10202bf33"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "37.18.14.249"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "TluV1p0lbKcf1UWlkQQ6T7HiIf5NcBax397uh23tUjw"
-      short-id: "315bf0f2ca19696a"
-    network: "tcp"
   - name: "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
     type: "vless"
     server: "2.56.178.236"
@@ -106,7 +107,7 @@ proxies:
     obfs: "salamander"
     obfs-password: "fbc3a41c559ee748addc954c9528734684c2235f486fed5d"
     skip-cert-verify: false
-  - name: "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
+  - name: "🇷🇺 Россия [#РКП]"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 14231
@@ -116,7 +117,7 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇨🇿 Чехия | 🔗 Каскад [#РКП] #2"
+  - name: "🇷🇺 Россия [#РКП] #2"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 18241
@@ -130,14 +131,14 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП]"
+      - "🇪🇪 Эстония | 🔗 Каскад [#РКП] #2"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
-      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
-      - "🇩🇪 Германия | 🔗 Каскад [#РКП]"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
       - "🇺🇸 США | 🔗 Каскад [#РКП]"
-      - "🇨🇿 Чехия | 🔗 Каскад [#РКП]"
-      - "🇨🇿 Чехия | 🔗 Каскад [#РКП] #2"
+      - "🇷🇺 Россия [#РКП]"
+      - "🇷🇺 Россия [#РКП] #2"
 rules:
   - MATCH,PROXY
