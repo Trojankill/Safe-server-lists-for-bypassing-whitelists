@@ -1,7 +1,38 @@
 # clash/mihomo subscription
-# 2026-12-23 03:45:37 UTC
+# 2026-12-23 04:00:59 UTC
 proxies:
+  - name: "🇲🇩 Молдова | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.225.57.167"
+    port: 443
+    uuid: "83772a71-a352-4501-a4e2-b373d14c7aa8"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "188.225.57.167"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "CUA7uZS1_LWKm0-Ihsz82iARNJ2Nym-rMd6q2BZ_mwc"
+      short-id: "0d11d90d31bf922c"
+    network: "tcp"
   - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "153.80.254.21"
+    port: 50475
+    uuid: "9c4a26fc-cacb-4beb-a13a-9d4df0916277"
+    udp: true
+    tls: true
+    servername: "29d511g.nl22.marrowby.pics"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
+      short-id: "bd4132f278ebe5e1"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "3ed14bc3ade6"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
     type: "vless"
     server: "153.80.254.21"
     port: 50475
@@ -79,7 +110,9 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇲🇩 Молдова | 🔗 Каскад [#РКП]"
       - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП]"
       - "🇫🇷 Франция | 🔗 Каскад [#РКП] #2"
       - "🇬🇧 Великобритания | 🔗 Каскад [#РКП]"
