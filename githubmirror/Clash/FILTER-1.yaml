@@ -1,6 +1,64 @@
 # clash/mihomo subscription
-# 2026-12-23 17:15:41 UTC
+# 2026-12-23 17:30:53 UTC
 proxies:
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+    type: "vless"
+    server: "188.225.76.66"
+    port: 443
+    uuid: "6f5c6374-f3d8-4c5a-b107-a8a324019a20"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "filmcdn.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "ffCtnwxtapYEcBFiWc_uUwTDzEyKMbUXJETkdtFvqVk"
+      short-id: "ed9ff649c1e3362f"
+    network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+    type: "vless"
+    server: "151.236.114.163"
+    port: 6443
+    uuid: "8a82dabd-bb12-4b71-b370-b5c56c2759da"
+    udp: true
+    tls: true
+    servername: "media.edgecenter.services"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8"
+      short-id: "f3e8b2b1"
+    network: "tcp"
+  - name: "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
+    type: "vless"
+    server: "155.212.215.98"
+    port: 8443
+    uuid: "8a82dabd-bb12-4b71-b370-b5c56c2759da"
+    udp: true
+    tls: true
+    servername: "media.edgecenter.services"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "PI6ulsMo7soc-RA4ojGtZ83kFreMGmro0zMaMqVCHjU"
+      short-id: "431b9c8b3d5a42ae"
+    network: "tcp"
+  - name: "🇷🇺 Россия [#РКП]"
+    type: "vless"
+    server: "72.56.234.230"
+    port: 443
+    uuid: "e1c93683-995e-4a83-9698-34f451edec8d"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ru.coreynt.net"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "BfPd7x0SbAeZKyspQy9hBFnBfuywwphP_mSVfR4QAwU"
+      short-id: "5cf85ca2c86333b0"
+    network: "tcp"
   - name: "🇺🇸 США | 🔗 Каскад [#РКП]"
     type: "hysteria2"
     server: "84.38.185.57"
@@ -13,7 +71,7 @@ proxies:
     obfs: "salamander"
     obfs-password: "fbc3a41c559ee748addc954c9528734684c2235f486fed5d"
     skip-cert-verify: false
-  - name: "🇷🇺 Россия [#РКП]"
+  - name: "🇷🇺 Россия [#РКП] #2"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 14231
@@ -23,7 +81,7 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇷🇺 Россия [#РКП] #2"
+  - name: "🇷🇺 Россия [#РКП] #3"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 18241
@@ -37,8 +95,12 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 США | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП]"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #2"
+      - "🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #3"
       - "🇷🇺 Россия [#РКП]"
+      - "🇺🇸 США | 🔗 Каскад [#РКП]"
       - "🇷🇺 Россия [#РКП] #2"
+      - "🇷🇺 Россия [#РКП] #3"
 rules:
   - MATCH,PROXY
