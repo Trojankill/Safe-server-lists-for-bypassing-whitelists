@@ -1,25 +1,58 @@
 # clash/mihomo subscription
-# 2026-12-23 21:30:47 UTC
+# 2026-12-23 21:45:38 UTC
 proxies:
-  - name: "🇺🇸 United States [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "153.79.180.173"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🌐 Anycast-IP | 🇨🇦 🇫🇮 | [*CIDR]"
+    type: "vless"
+    server: "russianresell.bond"
     port: 443
-    uuid: "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf"
+    uuid: "cb89fb81-3038-0001-b0f1-8ec3840dc489"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "entry20.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "ios"
+    servername: "russianresell.bond"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc"
+      short-id: "d0dc65ab94f5e69b"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇨🇦 🇷🇺 | [*CIDR]"
+    type: "vless"
+    server: "api.stride.surf"
+    port: 443
+    uuid: "cb89fb81-3038-407d-b0f1-8ec3840dc489"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "api.stride.surf"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc"
+      short-id: "d0dc65ab94f5e69b"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
+      - "🌐 Anycast-IP | 🇨🇦 🇫🇮 | [*CIDR]"
+      - "🌐 Anycast-IP | 🇨🇦 🇷🇺 | [*CIDR]"
 rules:
   - MATCH,PROXY
