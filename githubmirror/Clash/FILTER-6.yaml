@@ -1,73 +1,52 @@
 # clash/mihomo subscription
-# 2026-12-24 17:45:38 UTC
+# 2026-12-24 18:00:57 UTC
 proxies:
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "153.79.180.173"
-    port: 443
-    uuid: "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "entry20.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇪🇸 🇷🇺 | [*CIDR]"
-    type: "vless"
-    server: "entry-c.kitete.me"
-    port: 443
-    uuid: "5d0496b5-6af9-4a9c-b7fb-aa37d3bcb4b4"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "prints5.kitete.me"
-    client-fingerprint: "android"
+    servername: "dl.google.com"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
-      public-key: "jWVk2Z7eFkyDcu2xgzqX8JsPbZuCVhHUWD463Vfgazw"
-      short-id: "7a5b89ecdb01f781"
-    network: "tcp"
-  - name: "🇷🇴 Romania | [*CIDR]"
-    type: "vless"
-    server: "45.9.15.147"
-    port: 443
-    uuid: "878057ee-3f14-4f7d-b2b3-8ae0ed0aa7d5"
-    udp: true
-    tls: true
-    servername: "coveo.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "nLOeovK8Ilo6HWzKJuN8Pn5K2_biapRvL-Fyd7lQ3Sc"
-      short-id: "5a7c6722"
-    network: "tcp"
-  - name: "🇱🇻 Latvia | [*CIDR]"
-    type: "vless"
-    server: "45.146.164.245"
-    port: 19455
-    uuid: "c7e6ab00-89dd-48b5-acf0-759eb3ade519"
-    udp: true
-    tls: true
-    servername: "autobalancer.google.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "pXupwNF4jioplGhCmo_RalPC1K0m5d4w-AUtKMbG9Vk"
-      short-id: "f4f932917cebad9f"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "VectraAuto"
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇷🇺 Russia [*CIDR]"
+    type: "vless"
+    server: "video.vkimages.io"
+    port: 443
+    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
+    udp: true
+    tls: true
+    servername: "video.vkimages.io"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
+      short-id: "b76dcf9e1183fe1b"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-yandex"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 18241
+    password: "40ee5fb3-dff2-42ae-9655-0928c3239ead"
+    udp: true
+    sni: "work.sywl2live.us"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🌐 Anycast-IP | 🇪🇸 🇷🇺 | [*CIDR]"
-      - "🇷🇴 Romania | [*CIDR]"
-      - "🇱🇻 Latvia | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇷🇺 Russia [*CIDR]"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
 rules:
   - MATCH,PROXY
