@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-24 15:30:59 UTC
+# 2026-12-24 15:45:36 UTC
 proxies:
   - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
     type: "vless"
@@ -13,62 +13,45 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇸🇬 Singapore [*CIDR] VK"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "2.56.178.236"
+    server: "89.208.84.48"
     port: 443
-    uuid: "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e"
+    uuid: "50957a74-9a09-472a-bb65-44a15e25c7e6"
     udp: true
     tls: true
-    servername: "coveo.com"
-    client-fingerprint: "android"
+    flow: "xtls-rprx-vision"
+    servername: "fi.plenka-archive.com"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "mlguasfrierTwG3SeIz6Jnn9FR78FxFEJI_3GGlxQQ4"
-      short-id: "c14c927f"
+      public-key: "sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE"
+      short-id: "d9acffe686dcc63c"
     network: "tcp"
+  - name: "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR]"
+    type: "vless"
+    server: "72.56.237.246"
+    port: 18443
+    uuid: "fe9fd4f6-bd5b-4442-af66-c41926b38be4"
+    udp: true
+    tls: true
+    servername: "static.dotameridian.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "32d105ea89c0"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+      - "🇸🇬 Singapore [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR]"
 rules:
   - MATCH,PROXY
