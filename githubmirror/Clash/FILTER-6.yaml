@@ -1,18 +1,52 @@
 # clash/mihomo subscription
-# 2026-12-24 21:30:50 UTC
+# 2026-12-24 21:45:34 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
-    type: "hysteria2"
-    server: "46.8.210.117"
-    port: 18241
-    password: "40ee5fb3-dff2-42ae-9655-0928c3239ead"
+  - name: "🇳🇴 Norway [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
-    sni: "work.sywl2live.us"
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.183"
+    port: 54183
+    password: "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f"
+    udp: true
+    sni: "rivernova.top"
     skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
