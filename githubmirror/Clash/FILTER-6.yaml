@@ -1,53 +1,25 @@
 # clash/mihomo subscription
-# 2026-12-24 03:15:41 UTC
+# 2026-12-24 03:31:01 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
+  - name: "🇵🇱 Poland | [*CIDR]"
     type: "vless"
-    server: "153.79.180.173"
-    port: 443
-    uuid: "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf"
+    server: "178.20.46.61"
+    port: 2053
+    uuid: "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "entry20.hagrid-connected.com"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇫🇮 Finland | [*CIDR]"
-    type: "vless"
-    server: "77.232.135.19"
-    port: 2100
-    uuid: "a69b4ea1-0f62-432d-865f-71c39784a122"
-    udp: true
-    tls: true
-    servername: "ads.x5.ru"
+    servername: "spbu.ru"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "XspCqymBrN7edgPhJFKivW-bnPFmlbCO5CXCP4leKGo"
-      short-id: "927507c052769eee"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
-    type: "hysteria2"
-    server: "46.8.210.117"
-    port: 18241
-    password: "f1babc79-ae9d-4771-9b72-6e5787931ba2"
-    udp: true
-    sni: "work.sywl2live.us"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
+      public-key: "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ"
+      short-id: "be6f7f3b9e3a816c"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]"
-      - "🇫🇮 Finland | [*CIDR]"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+      - "🇵🇱 Poland | [*CIDR]"
 rules:
   - MATCH,PROXY
