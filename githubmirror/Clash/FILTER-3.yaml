@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-24 13:45:35 UTC
+# 2026-12-24 14:01:01 UTC
 proxies:
-  - name: "🇺🇸 United States — #25"
+  - name: "🇺🇸 United States — #21"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #29"
+  - name: "🇺🇸 United States — #25"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -30,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #19"
+  - name: "🇳🇱 The Netherlands — #15"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #18"
+  - name: "🇳🇱 The Netherlands — #14"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -60,7 +60,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇩🇪 Germany — #11"
+  - name: "🇩🇪 Germany — #8"
     type: "vless"
     server: "185.86.147.201"
     port: 7443
@@ -75,7 +75,7 @@ proxies:
       public-key: "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To"
       short-id: "190c27ae5f2e4d2c"
     network: "tcp"
-  - name: "🇩🇪 Germany — #13"
+  - name: "🇩🇪 Germany — #10"
     type: "vless"
     server: "185.86.147.201"
     port: 7452
@@ -90,7 +90,7 @@ proxies:
       public-key: "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To"
       short-id: "190c27ae5f2e4d2c"
     network: "tcp"
-  - name: "🇺🇸 United States — #30"
+  - name: "🇺🇸 United States — #26"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -105,7 +105,7 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
-  - name: "🇫🇮 Finland — #17"
+  - name: "🇫🇮 Finland — #13"
     type: "vless"
     server: "185.86.145.39"
     port: 33385
@@ -120,7 +120,7 @@ proxies:
       public-key: "3xPsNJ6xEVgRx7MMuYIJjZllWYyb1lsecrS93nvCC1E"
       short-id: "4df93fef59b45eb4"
     network: "tcp"
-  - name: "🇵🇱 Poland — #24"
+  - name: "🇵🇱 Poland — #20"
     type: "vless"
     server: "185.86.145.39"
     port: 33385
@@ -135,36 +135,18 @@ proxies:
       public-key: "liDL8PVf20lmVgUU1ZS9zQIrtfDqD2jzRsuhhK8rmBI"
       short-id: "7af65c69c312f9ff"
     network: "tcp"
-  - name: "🇷🇺 VK — #1"
-    type: "vless"
-    server: "185.86.145.118"
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    udp: true
-    tls: true
-    servername: "smallyak.com"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇺🇸 United States — #21"
       - "🇺🇸 United States — #25"
-      - "🇺🇸 United States — #29"
-      - "🇳🇱 The Netherlands — #19"
-      - "🇳🇱 The Netherlands — #18"
-      - "🇩🇪 Germany — #11"
-      - "🇩🇪 Germany — #13"
-      - "🇺🇸 United States — #30"
-      - "🇫🇮 Finland — #17"
-      - "🇵🇱 Poland — #24"
-      - "🇷🇺 VK — #1"
+      - "🇳🇱 The Netherlands — #15"
+      - "🇳🇱 The Netherlands — #14"
+      - "🇩🇪 Germany — #8"
+      - "🇩🇪 Germany — #10"
+      - "🇺🇸 United States — #26"
+      - "🇫🇮 Finland — #13"
+      - "🇵🇱 Poland — #20"
 rules:
   - MATCH,PROXY
