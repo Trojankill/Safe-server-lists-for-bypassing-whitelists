@@ -1,39 +1,22 @@
 # clash/mihomo subscription
-# 2026-12-24 19:15:35 UTC
+# 2026-12-24 19:30:54 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "185.86.145.50"
+    port: 10488
+    uuid: "93169389-51ed-4640-bf3b-67e808003e69"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    servername: "ligastavok.ru"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇷🇺 Russia [*CIDR]"
-    type: "vless"
-    server: "video.vkimages.io"
-    port: 443
-    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
-    udp: true
-    tls: true
-    servername: "video.vkimages.io"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
-      short-id: "b76dcf9e1183fe1b"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-yandex"
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 18241
@@ -45,8 +28,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇷🇺 Russia [*CIDR]"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
+      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
 rules:
   - MATCH,PROXY
