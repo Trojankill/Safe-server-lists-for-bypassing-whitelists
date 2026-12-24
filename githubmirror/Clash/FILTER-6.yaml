@@ -1,21 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-24 20:15:38 UTC
+# 2026-12-24 20:30:47 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
-    type: "vless"
-    server: "185.86.145.50"
-    port: 10488
-    uuid: "93169389-51ed-4640-bf3b-67e808003e69"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ligastavok.ru"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
-    network: "tcp"
   - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
     type: "hysteria2"
     server: "46.8.210.117"
@@ -28,7 +13,6 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
       - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
 rules:
   - MATCH,PROXY
