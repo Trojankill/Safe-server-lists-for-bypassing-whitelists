@@ -1,23 +1,36 @@
 # clash/mihomo subscription
-# 2026-12-25 22:15:39 UTC
+# 2026-12-25 22:30:50 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+  - name: "🇵🇱 Poland | [*CIDR]"
     type: "vless"
-    server: "my.kempekl.online"
+    server: "189.74.116.88"
     port: 443
-    uuid: "c848f830-00f8-49dd-a287-9f16fe7e0911"
+    uuid: "cb624e0d-0706-4bc5-bee6-aac871b7374b"
     udp: true
     tls: true
-    servername: "my.kempekl.online"
-    alpn:
-      - "http/1.1"
+    flow: "xtls-rprx-vision"
+    servername: "vistulamesh.top"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
-      headers:
-        Host: "my.kempekl.online"
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
+  - name: "🇺🇸 United States | [*CIDR]"
+    type: "vless"
+    server: "45.128.131.28"
+    port: 443
+    uuid: "cb624e0d-0706-4bc5-bee6-aac871b7374b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "blueridgelink.top"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
   - name: "🇩🇪 Germany | 🌐 [*CIDR]"
     type: "hysteria2"
     server: "althys2.superbuba.top"
@@ -36,12 +49,22 @@ proxies:
     udp: true
     sni: "althys2.superbuba.top"
     skip-cert-verify: false
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.183"
+    port: 54183
+    password: "cb624e0d-0706-4bc5-bee6-aac871b7374b"
+    udp: true
+    sni: "rivernova.top"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+      - "🇵🇱 Poland | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
       - "🇩🇪 Germany | 🌐 [*CIDR]"
       - "🇩🇪 Germany | 🌐 [*CIDR] #2"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
