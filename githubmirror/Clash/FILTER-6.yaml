@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-25 02:30:52 UTC
+# 2026-12-25 02:45:34 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
@@ -17,7 +17,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -25,7 +25,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -34,26 +34,23 @@ proxies:
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
   - name: "🇫🇮 Finland | [*CIDR]"
-    type: "vless"
-    server: "45.9.14.210"
+    type: "trojan"
+    server: "176.32.39.116"
     port: 443
-    uuid: "b7025925-f19e-4cb5-bd5e-84dc41df3fcd"
+    password: "4674241d-36bb-4c97-b3c5-65e6b70864cf"
     udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fl2.anycast-edge.online"
-    client-fingerprint: "android"
+    sni: "msk4.freeguard.org"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "dX3SsxoyKkRJ6M3PkmG0c2MBPkaiI9RptpvXAWGbxGw"
-      short-id: "0384c50357c46db1"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
       - "🇫🇮 Finland | [*CIDR]"
 rules:
   - MATCH,PROXY
