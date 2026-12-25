@@ -1,28 +1,93 @@
 # clash/mihomo subscription
-# 2026-12-25 20:15:40 UTC
+# 2026-12-25 20:30:48 UTC
 proxies:
-  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "155.212.168.133"
-    port: 2096
-    uuid: "27c46e5e-7c81-4f6e-bd45-2b10e17fc26e"
+    server: "rusnano-edge.top"
+    port: 443
+    uuid: "32d6878b-0eab-474f-bc48-b08632d93629"
     udp: true
     tls: true
-    servername: "id.vk.com"
+    flow: "xtls-rprx-vision"
+    servername: "api.kieselgarten.top"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
+    type: "vless"
+    server: "185.86.145.50"
+    port: 10488
+    uuid: "58dd4bff-8652-41c1-b2df-f18da4874436"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ligastavok.ru"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK #2"
+    type: "vless"
+    server: "185.86.145.50"
+    port: 10488
+    uuid: "7ec1b818-c543-491a-a246-41d0e703f35f"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ligastavok.ru"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+    type: "vless"
+    server: "my.kempekl.online"
+    port: 443
+    uuid: "c848f830-00f8-49dd-a287-9f16fe7e0911"
+    udp: true
+    tls: true
+    servername: "my.kempekl.online"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
+      headers:
+        Host: "my.kempekl.online"
+  - name: "🇷🇺 Russia [*CIDR]"
+    type: "vless"
+    server: "video.vkimages.io"
+    port: 443
+    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
+    udp: true
+    tls: true
+    servername: "video.vkimages.io"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
+      short-id: "b76dcf9e1183fe1b"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
+      grpc-service-name: "grpc-yandex"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
     type: "hysteria2"
-    server: "189.74.114.216"
-    port: 54183
-    password: "58499b8f-224e-40ca-85e7-492878cf0a1d"
+    server: "46.8.210.117"
+    port: 14231
+    password: "748804d5-f72d-48a1-b14c-faaf7cd3e6dc"
     udp: true
-    sni: "rivernova.top"
+    sni: "work.sywl2live.us"
+    alpn:
+      - "h3"
     skip-cert-verify: false
   - name: "🇩🇪 Germany | 🌐 [*CIDR]"
     type: "hysteria2"
@@ -34,21 +99,16 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇩🇪 Germany | 🌐 [*CIDR] #2"
-    type: "hysteria2"
-    server: "althys2.superbuba.top"
-    port: 44445
-    password: "7914b0c4-dbef-437c-8034-13f45ea204ea"
-    udp: true
-    sni: "althys2.superbuba.top"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States | 🌐 | [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
+      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK #2"
+      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+      - "🇷🇺 Russia [*CIDR]"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
       - "🇩🇪 Germany | 🌐 [*CIDR]"
-      - "🇩🇪 Germany | 🌐 [*CIDR] #2"
 rules:
   - MATCH,PROXY

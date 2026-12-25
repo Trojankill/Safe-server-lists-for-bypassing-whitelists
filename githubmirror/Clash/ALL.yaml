@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-25 20:15:42 UTC
+# 2026-12-25 20:30:49 UTC
 proxies:
   - name: "🇷🇺 Россия БС #209 | TCP 97ms"
     type: "vless"
@@ -1668,21 +1668,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "155.212.168.133"
-    port: 2096
-    uuid: "27c46e5e-7c81-4f6e-bd45-2b10e17fc26e"
-    udp: true
-    tls: true
-    servername: "id.vk.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
   - name: "Бесплатный VPN tg:VLESSFORU 🇰🇿"
     type: "vless"
     server: "2.27.130.64"
@@ -2244,6 +2229,21 @@ proxies:
     flow: "xtls-rprx-vision"
     servername: "api.kieselgarten.top"
     client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
+  - name: "🇩🇪 Germany | [*CIDR]"
+    type: "vless"
+    server: "rusnano-edge.top"
+    port: 443
+    uuid: "32d6878b-0eab-474f-bc48-b08632d93629"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "api.kieselgarten.top"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
@@ -8653,6 +8653,23 @@ proxies:
       public-key: "PrSnUOm8z4-atpONH3s55K4dXfwCIIeQWfnXBYmcPgw"
       short-id: "01aab7b64049fae9"
     network: "tcp"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+    type: "vless"
+    server: "my.kempekl.online"
+    port: 443
+    uuid: "c848f830-00f8-49dd-a287-9f16fe7e0911"
+    udp: true
+    tls: true
+    servername: "my.kempekl.online"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
+      headers:
+        Host: "my.kempekl.online"
   - name: "🇷🇺 Россия БС #227 | TCP 105ms"
     type: "vless"
     server: "83.147.255.192"
@@ -19269,15 +19286,7 @@ proxies:
     udp: true
     sni: "hy1.kipfel.dev"
     skip-cert-verify: false
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.216"
-    port: 54183
-    password: "58499b8f-224e-40ca-85e7-492878cf0a1d"
-    udp: true
-    sni: "rivernova.top"
-    skip-cert-verify: false
-  - name: "LTE/5G Все операторы 🇪🇺"
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
     type: "hysteria2"
     server: "46.8.210.117"
     port: 14231
@@ -19307,7 +19316,7 @@ proxies:
     alpn:
       - "h3"
     skip-cert-verify: false
-  - name: "🇩🇪 Germany | 🌐 [*CIDR] #2"
+  - name: "🇩🇪 Germany | 🌐 [*CIDR] t.me/rjsxrd"
     type: "hysteria2"
     server: "althys2.superbuba.top"
     port: 44445
@@ -19714,7 +19723,6 @@ proxy-groups:
       - "🇺🇸 США БС #8 | TCP 109ms"
       - "AetrisVPN White list ┃ ✅ SNI: dl.google.com ┃ 🇳🇴 Норвегия t.me/rjsxrd"
       - "AetrisVPN White list ┃ ✅ SNI: dl.google.com ┃ 🇬🇧 Великобритания t.me/rjsxrd"
-      - "🇺🇸 United States | 🌐 | [*CIDR]"
       - "Бесплатный VPN tg:VLESSFORU 🇰🇿"
       - "🇳🇱 Нидерланды БС #58 | TCP 245ms"
       - "🇭🇰 @LexaVercelbot 256 C-1"
@@ -19753,6 +19761,7 @@ proxy-groups:
       - "🇷🇺 Россия БС #258 | TCP 130ms"
       - "🇳🇱 Нидерланды БС #48 | TCP 152ms"
       - "Бесплатный VPN tg:VLESSFORU 🇩🇪"
+      - "🇩🇪 Germany | [*CIDR]"
       - "🇨🇭 Швейцария БС #8 | TCP 121ms"
       - "🇫🇲 @LexaVercelbot 165 C-1"
       - "🇺🇸 США БС #7 | TCP 106ms"
@@ -20177,6 +20186,7 @@ proxy-groups:
       - "🇺🇸 США БС #138 | TCP 237ms"
       - "🇦🇪 ОАЭ БС #11 | TCP 146ms"
       - "🇷🇺 Россия БС #7 | TCP 68ms"
+      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
       - "🇷🇺 Россия БС #227 | TCP 105ms"
       - "🇷🇺 Россия БС #128 | TCP 81ms"
       - "🇵🇱 @LexaVercelbot 245 C-1"
@@ -21009,11 +21019,10 @@ proxy-groups:
       - "🇭🇰 @LexaVercelbot 258 C-1"
       - "🇷🇺 [HY] Россия #4664 | РосТуннель t.me/rjsxrd"
       - "🇧🇷 Бразилия #1 | 318ms | 14.8 Mbps"
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "LTE/5G Все операторы 🇪🇺"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
       - "🇩🇪 @LexaVercelbot 181 C-1"
       - "🇩🇪 Germany | 🌐 [*CIDR]"
-      - "🇩🇪 Germany | 🌐 [*CIDR] #2"
+      - "🇩🇪 Germany | 🌐 [*CIDR] t.me/rjsxrd"
       - "比利时_122519009 t.me/rjsxrd"
       - "tg:VLESSFORU 🇳🇱 ⚡ t.me/rjsxrd"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇬"
