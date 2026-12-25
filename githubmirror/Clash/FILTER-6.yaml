@@ -1,41 +1,26 @@
 # clash/mihomo subscription
-# 2026-12-25 08:30:52 UTC
+# 2026-12-25 08:45:47 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "sub-edge-08-1g.xrent.cloud"
-    port: 10488
-    uuid: "8ebff5e8-9826-4d9a-874e-8c72277cbbe1"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ligastavok.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
-    network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "45.154.186.202"
-    port: 443
-    uuid: "9848dba3-cfe5-4000-9fd7-47df1d95c7fd"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "gta6stats.cloud"
+    servername: "dl.google.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "08UhVIse823k1_ZeduUu3pC7cQyL4Hhd0scU9yEVbgU"
-      short-id: "783deebdb6f7a532"
-    network: "tcp"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
-      - "🇺🇸 United States | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
 rules:
   - MATCH,PROXY
