@@ -1,26 +1,73 @@
 # clash/mihomo subscription
-# 2026-12-25 14:15:36 UTC
+# 2026-12-25 14:31:02 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "smart-api28.maxcdn.cx"
+    port: 443
+    uuid: "2407da5e-ab70-47d2-89f6-faf2fc285d00"
     udp: true
     tls: true
-    servername: "dl.google.com"
+    flow: "xtls-rprx-vision"
+    servername: "smart-api28.maxcdn.cx"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
+    network: "tcp"
+  - name: "🇫🇷 France | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "fr.snow-forge.test-cdn-kkk.com"
+    port: 443
+    uuid: "630f82e2-b4bf-4733-94ed-be320b6880fc"
+    udp: true
+    tls: true
+    servername: "videos.amberzone.ru"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw"
+      short-id: "4e5986ad"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "ads.x5.ru"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇫🇷 | [*CIDR]"
+    type: "vless"
+    server: "185.12.127.142"
+    port: 8443
+    uuid: "c86b1bdf-1ef7-438b-8a90-78dba08c94cd"
+    udp: true
+    tls: true
+    servername: "fr.sosun4ik.top"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
+      public-key: "fHsafhC49qUCgOanX4SDJ12zmb8hM20ylSrPQKiOOk8"
+      short-id: "99e50300e408e46d"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+      grpc-service-name: "grpc-fr142"
+  - name: "🌐 Anycast-IP | 🇷🇴 🇺🇸 | [*CIDR]"
+    type: "vless"
+    server: "45.141.211.222"
+    port: 443
+    uuid: "da8560b3-a85c-4bf5-ad53-a95dd6673ffb"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "9814555.ru"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "lKd3qiZvI5Kanx6PUYs-FcSZkdmrtFUSqHkYYemMfCs"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
+      - "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+      - "🇫🇷 France | 🌐 | [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 🇫🇷 | [*CIDR]"
+      - "🌐 Anycast-IP | 🇷🇴 🇺🇸 | [*CIDR]"
 rules:
   - MATCH,PROXY
