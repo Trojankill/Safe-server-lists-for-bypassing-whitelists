@@ -1,9 +1,9 @@
 # clash/mihomo subscription
-# 2026-12-25 15:30:48 UTC
+# 2026-12-25 15:45:36 UTC
 proxies:
   - name: "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
     type: "vless"
-    server: "smart-api28.maxcdn.cx"
+    server: "82.202.176.139"
     port: 443
     uuid: "2407da5e-ab70-47d2-89f6-faf2fc285d00"
     udp: true
@@ -15,15 +15,29 @@ proxies:
     reality-opts:
       public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
     network: "tcp"
+  - name: "🇬🇧 United Kingdom | 🌐 [*CIDR]"
+    type: "vless"
+    server: "smart-api28.maxcdn.cx"
+    port: 443
+    uuid: "2407da5e-ab70-47d2-89f6-faf2fc285d00"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "smart-api28.maxcdn.cx"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
+    network: "tcp"
   - name: "🇫🇷 France | 🌐 | [*CIDR]"
     type: "vless"
-    server: "fr.snow-forge.test-cdn-kkk.com"
+    server: "82.202.161.131"
     port: 443
     uuid: "630f82e2-b4bf-4733-94ed-be320b6880fc"
     udp: true
     tls: true
     servername: "videos.amberzone.ru"
-    client-fingerprint: "edge"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw"
@@ -31,43 +45,70 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "ads.x5.ru"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇫🇷 | [*CIDR]"
+  - name: "🇫🇷 France | 🌐 [*CIDR]"
     type: "vless"
-    server: "185.12.127.142"
-    port: 8443
-    uuid: "c86b1bdf-1ef7-438b-8a90-78dba08c94cd"
+    server: "fr.snow-forge.test-cdn-kkk.com"
+    port: 443
+    uuid: "630f82e2-b4bf-4733-94ed-be320b6880fc"
     udp: true
     tls: true
-    servername: "fr.sosun4ik.top"
-    client-fingerprint: "chrome"
+    servername: "videos.amberzone.ru"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "fHsafhC49qUCgOanX4SDJ12zmb8hM20ylSrPQKiOOk8"
-      short-id: "99e50300e408e46d"
+      public-key: "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw"
+      short-id: "4e5986ad"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "grpc-fr142"
-  - name: "🌐 Anycast-IP | 🇷🇴 🇺🇸 | [*CIDR]"
+      grpc-service-name: "ads.x5.ru"
+  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
     type: "vless"
-    server: "45.141.211.222"
-    port: 443
-    uuid: "da8560b3-a85c-4bf5-ad53-a95dd6673ffb"
+    server: "185.86.145.83"
+    port: 9444
+    uuid: "dd3bc619-0564-4a11-841f-110bf1473977"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "9814555.ru"
-    client-fingerprint: "chrome"
+    servername: "res.cdnguard.org"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "lKd3qiZvI5Kanx6PUYs-FcSZkdmrtFUSqHkYYemMfCs"
+      public-key: "zoQ5Lz62_sEMvHJywCYjYpunMOlGG1rf_jL81iCbwQk"
+      short-id: "413da1312ccce8fb"
     network: "tcp"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "191.44.46.190"
+    port: 443
+    uuid: "e725656d-7b0f-4b2d-b1a0-88f88e9c2f1d"
+    udp: true
+    tls: true
+    servername: "2l72gf.lni2.edge-connect.uk"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "nl5v6-edge-api"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "hysteria2"
+    server: "189.74.114.183"
+    port: 54183
+    password: "7a9d9b1c-642b-4d77-a377-d371c00f8652"
+    udp: true
+    sni: "rivernova.top"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+      - "🇬🇧 United Kingdom | 🌐 [*CIDR]"
       - "🇫🇷 France | 🌐 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇩🇪 🇫🇷 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇷🇴 🇺🇸 | [*CIDR]"
+      - "🇫🇷 France | 🌐 [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR] VK"
+      - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
