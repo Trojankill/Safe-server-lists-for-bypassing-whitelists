@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-25 12:45:35 UTC
+# 2026-12-25 13:01:16 UTC
 proxies:
   - name: "🇺🇸 United States — #14"
     type: "vless"
@@ -30,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #8"
+  - name: "🇳🇱 The Netherlands — #9"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #7"
+  - name: "🇳🇱 The Netherlands — #8"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -105,7 +105,37 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
-  - name: "🇲🇰 North Macedonia — #6"
+  - name: "🇩🇪 Germany — #5"
+    type: "vless"
+    server: "185.86.145.174"
+    port: 10473
+    uuid: "f8463d2c-67dc-4c58-9843-e93efe1e9610"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "de3.global-cdn.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg"
+      short-id: "f7d0420b8ab26060"
+    network: "tcp"
+  - name: "🇩🇪 Germany — #6"
+    type: "vless"
+    server: "185.86.145.64"
+    port: 7450
+    uuid: "f8463d2c-67dc-4c58-9843-e93efe1e9610"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "de3.global-cdn.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg"
+      short-id: "f7d0420b8ab26060"
+    network: "tcp"
+  - name: "🇲🇰 North Macedonia — #7"
     type: "vless"
     server: "185.86.145.82"
     port: 16789
@@ -126,11 +156,13 @@ proxy-groups:
     proxies:
       - "🇺🇸 United States — #14"
       - "🇺🇸 United States — #18"
+      - "🇳🇱 The Netherlands — #9"
       - "🇳🇱 The Netherlands — #8"
-      - "🇳🇱 The Netherlands — #7"
       - "🇩🇪 Germany — #1"
       - "🇩🇪 Germany — #3"
       - "🇺🇸 United States — #19"
-      - "🇲🇰 North Macedonia — #6"
+      - "🇩🇪 Germany — #5"
+      - "🇩🇪 Germany — #6"
+      - "🇲🇰 North Macedonia — #7"
 rules:
   - MATCH,PROXY
