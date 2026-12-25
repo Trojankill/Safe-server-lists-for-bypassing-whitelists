@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-25 01:45:37 UTC
+# 2026-12-25 02:00:59 UTC
 proxies:
   - name: "🇺🇸 United States — #13"
     type: "vless"
@@ -30,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #8"
+  - name: "🇳🇱 The Netherlands — #7"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #7"
+  - name: "🇳🇱 The Netherlands — #6"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -105,16 +105,32 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
+  - name: "🇱🇺 Luxembourg — #5"
+    type: "vless"
+    server: "78.159.240.243"
+    port: 10026
+    uuid: "a1c778c0-e423-44b0-9c4c-2bf890d25e79"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "kookas.fi"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+      short-id: "43dcff53849b81e6"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇺🇸 United States — #13"
       - "🇺🇸 United States — #17"
-      - "🇳🇱 The Netherlands — #8"
       - "🇳🇱 The Netherlands — #7"
+      - "🇳🇱 The Netherlands — #6"
       - "🇩🇪 Germany — #1"
       - "🇩🇪 Germany — #3"
       - "🇺🇸 United States — #18"
+      - "🇱🇺 Luxembourg — #5"
 rules:
   - MATCH,PROXY
