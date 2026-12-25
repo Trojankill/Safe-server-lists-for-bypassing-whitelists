@@ -1,25 +1,41 @@
 # clash/mihomo subscription
-# 2026-12-25 07:15:41 UTC
+# 2026-12-25 07:30:49 UTC
 proxies:
-  - name: "🇩🇪 Germany [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
     type: "vless"
-    server: "178.248.232.105"
-    port: 55443
-    uuid: "97fb756a-646a-4442-9120-4ec25961536b"
+    server: "sub-edge-08-1g.xrent.cloud"
+    port: 10488
+    uuid: "8ebff5e8-9826-4d9a-874e-8c72277cbbe1"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "rutube.ru"
-    client-fingerprint: "edge"
+    servername: "ligastavok.ru"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo"
-      short-id: "228c1a2e913d1f05"
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
+    network: "tcp"
+  - name: "🇺🇸 United States | [*CIDR]"
+    type: "vless"
+    server: "45.154.186.202"
+    port: 443
+    uuid: "9848dba3-cfe5-4000-9fd7-47df1d95c7fd"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "gta6stats.cloud"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "08UhVIse823k1_ZeduUu3pC7cQyL4Hhd0scU9yEVbgU"
+      short-id: "783deebdb6f7a532"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany [*CIDR]"
+      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
+      - "🇺🇸 United States | [*CIDR]"
 rules:
   - MATCH,PROXY
