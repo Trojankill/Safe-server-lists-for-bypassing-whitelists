@@ -1,53 +1,43 @@
 # clash/mihomo subscription
-# 2026-12-25 17:45:44 UTC
+# 2026-12-25 18:01:01 UTC
 proxies:
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
+  - name: "🇫🇷 France | 🌐 [*CIDR]"
     type: "vless"
-    server: "185.229.9.158"
-    port: 20001
-    uuid: "ad8a630e-5949-470e-9427-e6aca7db8fa0"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "onf.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI"
-      short-id: "4326"
-    network: "tcp"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "video.vkimages.io"
+    server: "fr.snow-forge.test-cdn-kkk.com"
     port: 443
-    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
+    uuid: "630f82e2-b4bf-4733-94ed-be320b6880fc"
     udp: true
     tls: true
-    servername: "video.vkimages.io"
-    client-fingerprint: "edge"
+    servername: "videos.amberzone.ru"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
-      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
-      short-id: "b76dcf9e1183fe1b"
+      public-key: "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw"
+      short-id: "4e5986ad"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "grpc-yandex"
-  - name: "🇩🇪 Germany | 🌐 [*CIDR]"
-    type: "hysteria2"
-    server: "althys2.superbuba.top"
-    port: 44445
-    password: "7914b0c4-dbef-437c-8034-13f45ea204ea"
+      grpc-service-name: "ads.x5.ru"
+  - name: "🇩🇪 Germany | [*CIDR]"
+    type: "vless"
+    server: "95.142.39.203"
+    port: 443
+    uuid: "e1f993d4-eb6d-000e-afb6-fdcfc6430f76"
     udp: true
-    sni: "althys2.superbuba.top"
+    tls: true
+    servername: "core.books-y79g.news-m3k2.darklinesrv.com"
     alpn:
-      - "h3"
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "android"
     skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "api.v1.ObjectmO0HLNc"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇱 The Netherlands | [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🇩🇪 Germany | 🌐 [*CIDR]"
+      - "🇫🇷 France | 🌐 [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
 rules:
   - MATCH,PROXY
