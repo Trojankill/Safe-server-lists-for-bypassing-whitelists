@@ -1,23 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-25 00:01:02 UTC
+# 2026-12-25 00:15:38 UTC
 proxies:
   - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -33,20 +17,27 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.183"
-    port: 54183
-    password: "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
-    sni: "rivernova.top"
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
-      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
