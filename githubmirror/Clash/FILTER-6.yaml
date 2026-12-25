@@ -1,54 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-25 06:01:04 UTC
+# 2026-12-25 06:15:37 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States | [*CIDR]"
-    type: "vless"
-    server: "45.128.131.27"
-    port: 443
-    uuid: "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "blueridgelink.top"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
     server: "178.248.232.105"
     port: 55443
@@ -57,44 +10,16 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "rutube.ru"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo"
       short-id: "228c1a2e913d1f05"
     network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR] VK"
-    type: "vless"
-    server: "de4.zipmarine.pro"
-    port: 443
-    uuid: "dfb29a1a-6963-40b3-a1da-6bb8cc2e8074"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "de4.zipmarine.pro"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "PvHIiMkHT9Ek6n5OQvB2bme7-czebmun1WzWGISFJSU"
-      short-id: "54583739c8cf4cd8"
-    network: "tcp"
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "hysteria2"
-    server: "189.74.114.183"
-    port: 54183
-    password: "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b"
-    udp: true
-    sni: "rivernova.top"
-    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
-      - "🇺🇸 United States | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR] VK"
-      - "🇧🇬 Bulgaria [*CIDR]"
+      - "🇩🇪 Germany [*CIDR]"
 rules:
   - MATCH,PROXY
