@@ -1,0 +1,25 @@
+# clash/mihomo subscription
+# 2026-12-26 16:45:34 UTC
+proxies:
+  - name: "🇫🇷 France | [*CIDR]"
+    type: "vless"
+    server: "loirepoint.top"
+    port: 443
+    uuid: "20527ec0-be39-40c4-8f23-e56e4a13aa00"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "seinepacket.top"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - "🇫🇷 France | [*CIDR]"
+rules:
+  - MATCH,PROXY
