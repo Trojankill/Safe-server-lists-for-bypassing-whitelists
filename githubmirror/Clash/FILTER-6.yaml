@@ -1,0 +1,59 @@
+# clash/mihomo subscription
+# 2026-12-26 22:48:20 UTC
+proxies:
+  - name: "🇳🇴 Norway [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇸🇪 Sweden | [*CIDR]"
+    type: "vless"
+    server: "141.98.189.36"
+    port: 443
+    uuid: "9f47b9cf-6704-4545-9375-1333f66bbce8"
+    udp: true
+    tls: true
+    servername: "tr-grpc.offmode.tech"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "tr-grpc"
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
+      - "🇸🇪 Sweden | [*CIDR]"
+rules:
+  - MATCH,PROXY
