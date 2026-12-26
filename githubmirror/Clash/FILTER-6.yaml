@@ -1,41 +1,77 @@
 # clash/mihomo subscription
-# 2026-12-26 07:30:47 UTC
+# 2026-12-26 07:45:38 UTC
 proxies:
-  - name: "🇫🇷 France | [*CIDR]"
+  - name: "🇫🇷 France | 🌐 | [*CIDR]"
     type: "vless"
-    server: "loirepoint.top"
-    port: 443
-    uuid: "0587055f-356a-42fb-b78b-b872f5bedcae"
+    server: "fr.uu.ll0ll.vip"
+    port: 2096
+    uuid: "15db5d70-991e-4e23-8e50-876170c0ef73"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "loirepoint.top"
+    servername: "id.vk.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
-  - name: "🇦🇹 Austria | [*CIDR]"
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇵🇱 Poland | 🌐 | [*CIDR]"
     type: "vless"
-    server: "nevadock.top"
-    port: 443
-    uuid: "0587055f-356a-42fb-b78b-b872f5bedcae"
+    server: "pl.uu.ll0ll.vip"
+    port: 2096
+    uuid: "15db5d70-991e-4e23-8e50-876170c0ef73"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "nevadock.top"
+    servername: "id.vk.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "us.uu.ll0ll.vip"
+    port: 2096
+    uuid: "15db5d70-991e-4e23-8e50-876170c0ef73"
+    udp: true
+    tls: true
+    servername: "id.vk.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    network: "tcp"
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇩🇪 Germany | 🌐 [*CIDR]"
+    type: "hysteria2"
+    server: "46.8.210.180"
+    port: 44445
+    password: "7914b0c4-dbef-437c-8034-13f45ea204ea"
+    udp: true
+    sni: "althys.superbuba.top"
+    skip-cert-verify: false
+  - name: "🇩🇪 Germany | 🌐 [*CIDR] #2"
+    type: "hysteria2"
+    server: "althys2.superbuba.top"
+    port: 44445
+    password: "7914b0c4-dbef-437c-8034-13f45ea204ea"
+    udp: true
+    sni: "althys2.superbuba.top"
+    alpn:
+      - "h3"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇷 France | [*CIDR]"
-      - "🇦🇹 Austria | [*CIDR]"
+      - "🇫🇷 France | 🌐 | [*CIDR]"
+      - "🇵🇱 Poland | 🌐 | [*CIDR]"
+      - "🇺🇸 United States | 🌐 | [*CIDR]"
+      - "🇩🇪 Germany | 🌐 [*CIDR]"
+      - "🇩🇪 Germany | 🌐 [*CIDR] #2"
 rules:
   - MATCH,PROXY
