@@ -1,20 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-26 10:15:39 UTC
+# 2026-12-26 10:30:55 UTC
 proxies:
-  - name: "🇷🇺 Russia | [*CIDR]"
-    type: "vless"
-    server: "185.231.245.143"
-    port: 12907
-    uuid: "38d9aa6b-3501-48d1-b9df-e5d69f8f77ca"
-    udp: true
-    tls: true
-    servername: "github.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "j0jvQHmOBbDKYAAlFRB8qEmjzd3o_7ouFQXRmdrUSns"
-      short-id: "e85f6bef"
-    network: "tcp"
   - name: "🇷🇺 Russia [*CIDR]"
     type: "vless"
     server: "video.vkimages.io"
@@ -23,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "video.vkimages.io"
-    client-fingerprint: "safari"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
@@ -35,7 +21,6 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇷🇺 Russia | [*CIDR]"
       - "🇷🇺 Russia [*CIDR]"
 rules:
   - MATCH,PROXY
