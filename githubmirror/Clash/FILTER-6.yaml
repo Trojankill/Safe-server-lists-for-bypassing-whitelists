@@ -1,77 +1,41 @@
 # clash/mihomo subscription
-# 2026-12-26 09:00:57 UTC
+# 2026-12-26 09:15:38 UTC
 proxies:
-  - name: "🇫🇷 France | 🌐 | [*CIDR]"
+  - name: "🇷🇺 Russia | [*CIDR]"
     type: "vless"
-    server: "fr.uu.ll0ll.vip"
-    port: 2096
-    uuid: "15db5d70-991e-4e23-8e50-876170c0ef73"
+    server: "185.231.245.143"
+    port: 12907
+    uuid: "38d9aa6b-3501-48d1-b9df-e5d69f8f77ca"
     udp: true
     tls: true
-    servername: "id.vk.com"
+    servername: "github.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-  - name: "🇵🇱 Poland | 🌐 | [*CIDR]"
+      public-key: "j0jvQHmOBbDKYAAlFRB8qEmjzd3o_7ouFQXRmdrUSns"
+      short-id: "e85f6bef"
+    network: "tcp"
+  - name: "🇷🇺 Russia [*CIDR]"
     type: "vless"
-    server: "pl.uu.ll0ll.vip"
-    port: 2096
-    uuid: "15db5d70-991e-4e23-8e50-876170c0ef73"
+    server: "video.vkimages.io"
+    port: 443
+    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
     udp: true
     tls: true
-    servername: "id.vk.com"
-    client-fingerprint: "android"
+    servername: "video.vkimages.io"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
+      short-id: "b76dcf9e1183fe1b"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "us.uu.ll0ll.vip"
-    port: 2096
-    uuid: "15db5d70-991e-4e23-8e50-876170c0ef73"
-    udp: true
-    tls: true
-    servername: "id.vk.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-  - name: "🇩🇪 Germany | 🌐 [*CIDR]"
-    type: "hysteria2"
-    server: "46.8.210.180"
-    port: 44445
-    password: "7914b0c4-dbef-437c-8034-13f45ea204ea"
-    udp: true
-    sni: "althys.superbuba.top"
-    skip-cert-verify: false
-  - name: "🇩🇪 Germany | 🌐 [*CIDR] #2"
-    type: "hysteria2"
-    server: "althys2.superbuba.top"
-    port: 44445
-    password: "7914b0c4-dbef-437c-8034-13f45ea204ea"
-    udp: true
-    sni: "althys2.superbuba.top"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
+      grpc-service-name: "grpc-yandex"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇷 France | 🌐 | [*CIDR]"
-      - "🇵🇱 Poland | 🌐 | [*CIDR]"
-      - "🇺🇸 United States | 🌐 | [*CIDR]"
-      - "🇩🇪 Germany | 🌐 [*CIDR]"
-      - "🇩🇪 Germany | 🌐 [*CIDR] #2"
+      - "🇷🇺 Russia | [*CIDR]"
+      - "🇷🇺 Russia [*CIDR]"
 rules:
   - MATCH,PROXY
