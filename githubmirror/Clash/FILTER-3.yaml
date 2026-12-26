@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-26 06:45:49 UTC
+# 2026-12-26 07:01:01 UTC
 proxies:
-  - name: "🇺🇸 United States — #12"
+  - name: "🇺🇸 United States — #13"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #16"
+  - name: "🇺🇸 United States — #17"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -30,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #7"
+  - name: "🇳🇱 The Netherlands — #8"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #6"
+  - name: "🇳🇱 The Netherlands — #7"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -90,7 +90,7 @@ proxies:
       public-key: "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To"
       short-id: "190c27ae5f2e4d2c"
     network: "tcp"
-  - name: "🇺🇸 United States — #17"
+  - name: "🇺🇸 United States — #18"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -99,22 +99,38 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.cloudflare.com"
-    client-fingerprint: "qq"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
+  - name: "🇫🇮 Finland — #6"
+    type: "vless"
+    server: "79.174.92.10"
+    port: 443
+    uuid: "e328d380-cfa4-4396-bde8-bba370a64bfb"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "data-1.1984vpn.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI"
+      short-id: "4640a2f00a8b7e02"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #12"
-      - "🇺🇸 United States — #16"
+      - "🇺🇸 United States — #13"
+      - "🇺🇸 United States — #17"
+      - "🇳🇱 The Netherlands — #8"
       - "🇳🇱 The Netherlands — #7"
-      - "🇳🇱 The Netherlands — #6"
       - "🇩🇪 Germany — #1"
       - "🇩🇪 Germany — #3"
-      - "🇺🇸 United States — #17"
+      - "🇺🇸 United States — #18"
+      - "🇫🇮 Finland — #6"
 rules:
   - MATCH,PROXY
