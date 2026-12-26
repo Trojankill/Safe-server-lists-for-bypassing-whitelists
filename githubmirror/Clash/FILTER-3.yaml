@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-26 05:45:35 UTC
+# 2026-12-26 06:01:03 UTC
 proxies:
-  - name: "🇺🇸 United States — #20"
+  - name: "🇺🇸 United States — #12"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,21 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇬🇧 United Kingdom — #7"
-    type: "vless"
-    server: "82.202.176.139"
-    port: 443
-    uuid: "2407da5e-ab70-47d2-89f6-faf2fc285d00"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "smart-api28.maxcdn.cx"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
-    network: "tcp"
-  - name: "🇺🇸 United States — #24"
+  - name: "🇺🇸 United States — #16"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -44,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #14"
+  - name: "🇳🇱 The Netherlands — #7"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -59,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #13"
+  - name: "🇳🇱 The Netherlands — #6"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -104,24 +90,7 @@ proxies:
       public-key: "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To"
       short-id: "190c27ae5f2e4d2c"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #19"
-    type: "vless"
-    server: "217.16.29.65"
-    port: 10443
-    uuid: "953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc"
-    udp: true
-    tls: true
-    servername: "web.max.vapery.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/mediansk"
-      headers:
-        Host: "web.max.vapery.ru"
-  - name: "🇺🇸 United States — #25"
+  - name: "🇺🇸 United States — #17"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -136,35 +105,16 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
-  - name: "🇫🇷 France — #5"
-    type: "vless"
-    server: "82.202.180.137"
-    port: 443
-    uuid: "e680b3db-0157-46b3-a85e-de7a8c58f781"
-    udp: true
-    tls: true
-    servername: "cdn-api-01.noxel.art"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
-      short-id: "316d0a3751f3122d"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #20"
-      - "🇬🇧 United Kingdom — #7"
-      - "🇺🇸 United States — #24"
-      - "🇳🇱 The Netherlands — #14"
-      - "🇳🇱 The Netherlands — #13"
+      - "🇺🇸 United States — #12"
+      - "🇺🇸 United States — #16"
+      - "🇳🇱 The Netherlands — #7"
+      - "🇳🇱 The Netherlands — #6"
       - "🇩🇪 Germany — #1"
       - "🇩🇪 Germany — #3"
-      - "🇳🇱 The Netherlands — #19"
-      - "🇺🇸 United States — #25"
-      - "🇫🇷 France — #5"
+      - "🇺🇸 United States — #17"
 rules:
   - MATCH,PROXY
