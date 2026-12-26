@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-26 00:45:42 UTC
+# 2026-12-26 01:01:05 UTC
 proxies:
   - name: "🇷🇺 Россия БС #298 | TCP 159ms"
     type: "vless"
@@ -4993,6 +4993,21 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "3e99d50d5740985d"
+  - name: "🇷🇺 Russia | [*CIDR]"
+    type: "vless"
+    server: "az-ru.anti-zapret.com"
+    port: 443
+    uuid: "6b2f9383-6c96-4eef-af83-76cdc2f7402e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ru.srv.anti-zapret.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY"
+      short-id: "17faf32cb516c9cb"
+    network: "tcp"
   - name: "🇷🇺 Россия БС #351 | TCP 359ms"
     type: "vless"
     server: "139.28.169.103"
@@ -6540,6 +6555,23 @@ proxies:
       public-key: "TOfCJDG_Q9SVE4n0bbMRkIbIbeF1MUvhk_whEtmDfAw"
       short-id: "d3c0410d5bbbe923"
     network: "tcp"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇴 | [*CIDR] VK"
+    type: "vless"
+    server: "217.16.29.65"
+    port: 10443
+    uuid: "953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc"
+    udp: true
+    tls: true
+    servername: "web.max.vapery.ru"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/mediansk"
+      headers:
+        Host: "web.max.vapery.ru"
   - name: "Russia | web.max.vapery.ru | WebSocket | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "217.16.29.65"
@@ -8232,7 +8264,7 @@ proxies:
       public-key: "4wyd8GKcu-wdPcijZ-w0CW0ap2y2y6OjQszFeOOL9TM"
       short-id: "5bb48597dfe8cfc8"
     network: "tcp"
-  - name: "🇷🇺 Россия БС #115 | TCP 77ms"
+  - name: "🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR] VK"
     type: "vless"
     server: "213.219.212.164"
     port: 80
@@ -8244,7 +8276,7 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "tcp"
   - name: "🌀 CYBERPORTAL | White Keys #2469 t.me/rjsxrd"
@@ -19317,6 +19349,14 @@ proxies:
     udp: true
     sni: "althys2.superbuba.top"
     skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 18241
+    password: "904a1c0e-6884-4a63-9956-2f319c5e0afc"
+    udp: true
+    sni: "work.sywl2live.us"
+    skip-cert-verify: false
   - name: "tg:VLESSFORU top ping 🇳🇱 t.me/rjsxrd"
     type: "hysteria2"
     server: "147.45.149.88"
@@ -19913,6 +19953,7 @@ proxy-groups:
       - "The Netherlands | platform-api.max.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "🇷🇺 Россия БС #300 | TCP 160ms"
       - "🇷🇺 Россия БС #346 | TCP 207ms"
+      - "🇷🇺 Russia | [*CIDR]"
       - "🇷🇺 Россия БС #351 | TCP 359ms"
       - "🇵🇱 Польша БС #13 | TCP 133ms"
       - "🇫🇲 @LexaVercelbot 78 C-1"
@@ -20015,6 +20056,7 @@ proxy-groups:
       - "🇫🇲 @LexaVercelbot 23 C-1"
       - "🇷🇺 Россия БС #290 | TCP 156ms"
       - "🇷🇺 Россия БС #77 | TCP 75ms"
+      - "🌐 Anycast-IP | 🇩🇪 🇳🇴 | [*CIDR] VK"
       - "Russia | web.max.vapery.ru | WebSocket | [#LSO - #LinSpisokObhod]"
       - "🇬🇧 Великобритания БС #10 | TCP 127ms"
       - "🇷🇺 Россия БС #326 | TCP 178ms"
@@ -20127,7 +20169,7 @@ proxy-groups:
       - "🇷🇺 Россия БС #46 | TCP 73ms"
       - "🇷🇺 Россия БС #122 | TCP 77ms"
       - "🇷🇺 Россия БС #318 | TCP 172ms"
-      - "🇷🇺 Россия БС #115 | TCP 77ms"
+      - "🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR] VK"
       - "🌀 CYBERPORTAL | White Keys #2469 t.me/rjsxrd"
       - "🌀 CYBERPORTAL | White Keys #1100 t.me/rjsxrd"
       - "🇺🇸 США БС #96 | TCP 206ms"
@@ -20994,6 +21036,7 @@ proxy-groups:
       - "🇩🇪 Germany | 🌐 [*CIDR]"
       - "🇩🇪 Germany | 🌐 [*CIDR] #2"
       - "🇩🇪 Germany | 🌐 [*CIDR] #3"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
       - "tg:VLESSFORU top ping 🇳🇱 t.me/rjsxrd"
       - "Бесплатный VPN tg:VLESSFORU 🇳🇬"
       - "Бесплатный VPN tg:VLESSFORU 🇺🇸"

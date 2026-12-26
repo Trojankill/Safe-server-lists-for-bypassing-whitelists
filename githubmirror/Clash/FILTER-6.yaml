@@ -1,6 +1,53 @@
 # clash/mihomo subscription
-# 2026-12-26 00:45:39 UTC
+# 2026-12-26 01:01:03 UTC
 proxies:
+  - name: "🇷🇺 Russia | [*CIDR]"
+    type: "vless"
+    server: "az-ru.anti-zapret.com"
+    port: 443
+    uuid: "6b2f9383-6c96-4eef-af83-76cdc2f7402e"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ru.srv.anti-zapret.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY"
+      short-id: "17faf32cb516c9cb"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇳🇴 | [*CIDR] VK"
+    type: "vless"
+    server: "217.16.29.65"
+    port: 10443
+    uuid: "953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc"
+    udp: true
+    tls: true
+    servername: "web.max.vapery.ru"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/mediansk"
+      headers:
+        Host: "web.max.vapery.ru"
+  - name: "🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR] VK"
+    type: "vless"
+    server: "213.219.212.164"
+    port: 80
+    uuid: "ba7c789f-cb86-474a-a765-d3fc1465faf9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "de.drom-buy.help"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "tcp"
   - name: "🇩🇪 Germany | 🌐 [*CIDR]"
     type: "hysteria2"
     server: "46.8.210.180"
@@ -27,12 +74,24 @@ proxies:
     udp: true
     sni: "althys2.superbuba.top"
     skip-cert-verify: false
+  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
+    type: "hysteria2"
+    server: "46.8.210.117"
+    port: 18241
+    password: "904a1c0e-6884-4a63-9956-2f319c5e0afc"
+    udp: true
+    sni: "work.sywl2live.us"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇷🇺 Russia | [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 🇳🇴 | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR] VK"
       - "🇩🇪 Germany | 🌐 [*CIDR]"
       - "🇩🇪 Germany | 🌐 [*CIDR] #2"
       - "🇩🇪 Germany | 🌐 [*CIDR] #3"
+      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 [*CIDR]"
 rules:
   - MATCH,PROXY
