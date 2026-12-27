@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-27 19:00:59 UTC
+# 2026-12-27 19:15:37 UTC
 proxies:
-  - name: "🇺🇸 United States — #10"
+  - name: "🇺🇸 United States — #13"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,21 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #9"
-    type: "vless"
-    server: "45.11.27.150"
-    port: 9443
-    uuid: "1cdf0464-f4f9-44a0-84b9-4e5056b0b678"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "billing.xmove-play.top"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "abH4b9yEL7YcPJ0MZI82N-L2Ej-YYSZjfvq5XfQSwGU"
-    network: "tcp"
-  - name: "🇺🇸 United States — #14"
+  - name: "🇺🇸 United States — #17"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -44,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #3"
+  - name: "🇳🇱 The Netherlands — #8"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -59,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #6"
+  - name: "🇳🇱 The Netherlands — #7"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -74,7 +60,23 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇺🇸 United States — #15"
+  - name: "🇬🇧 United Kingdom — #5"
+    type: "vless"
+    server: "82.202.176.138"
+    port: 443
+    uuid: "70846b91-caf2-4372-ac6b-f767879dd3a9"
+    udp: true
+    tls: true
+    servername: "api-01.maxcdn.cx"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw"
+      short-id: "70c20a2f5a7d542e"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇺🇸 United States — #18"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -93,11 +95,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #10"
-      - "🇳🇱 The Netherlands — #9"
-      - "🇺🇸 United States — #14"
-      - "🇳🇱 The Netherlands — #3"
-      - "🇳🇱 The Netherlands — #6"
-      - "🇺🇸 United States — #15"
+      - "🇺🇸 United States — #13"
+      - "🇺🇸 United States — #17"
+      - "🇳🇱 The Netherlands — #8"
+      - "🇳🇱 The Netherlands — #7"
+      - "🇬🇧 United Kingdom — #5"
+      - "🇺🇸 United States — #18"
 rules:
   - MATCH,PROXY
