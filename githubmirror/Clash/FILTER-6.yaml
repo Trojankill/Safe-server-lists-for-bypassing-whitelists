@@ -1,48 +1,32 @@
 # clash/mihomo subscription
-# 2026-12-27 20:45:39 UTC
+# 2026-12-27 21:01:00 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "sowt-analitics.me"
-    port: 443
-    uuid: "3825dcb0-bc7e-4c8a-832e-b6d74c98e219"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    servername: "sowt-analitics.me"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
-      headers:
-        Host: "sowt-analitics.me"
-  - name: "🇷🇺 Russia [*CIDR]"
-    type: "vless"
-    server: "46.8.203.36"
-    port: 443
-    uuid: "77275782-9909-4eb3-815f-40eb78573236"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "mikuhatsune.lol"
-    client-fingerprint: "qq"
+    servername: "dl.google.com"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
-      public-key: "bpoMMvVsmWCpyyMJsUkJSx57tu0RZi35C3c_UULUiyM"
-      short-id: "2e50980beb518088"
-    network: "tcp"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
   - name: "🇨🇿 Czechia | 🌐 [*CIDR]"
     type: "vless"
-    server: "5.188.77.162"
+    server: "147.45.154.76"
     port: 443
     uuid: "9f91e127-f8f3-49f6-80e9-4b3e6ecd7ca3"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
     servername: "pptest.userapi.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
       public-key: "56097xaK5LlaTn9q4TA0Ujn-BpCkOIOb57OVIQj3d0o"
@@ -51,8 +35,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
-      - "🇷🇺 Russia [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
       - "🇨🇿 Czechia | 🌐 [*CIDR]"
 rules:
   - MATCH,PROXY
