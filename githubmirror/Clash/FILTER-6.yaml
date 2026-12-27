@@ -1,23 +1,23 @@
 # clash/mihomo subscription
-# 2026-12-27 06:15:38 UTC
+# 2026-12-27 06:30:47 UTC
 proxies:
-  - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "81.163.22.118"
-    port: 443
-    uuid: "2446fa97-94c7-4fd7-8c01-fbf22a0649bc"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    servername: "get.videostreamer.ru"
-    client-fingerprint: "android"
+    servername: "dl.google.com"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
-      public-key: "r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So"
-      short-id: "58f64b6fed9ed126"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: ""
-  - name: "🇳🇴 Norway [*CIDR]"
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -33,36 +33,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇩🇪 Germany | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "176.108.249.204"
-    port: 443
-    uuid: "3d1e81e2-58d4-4464-8028-97edc99a3c14"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "dde.aerthion.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "MaYdTpFn8_bJ8GVbjMPAjXYBKTmf3Nz2rOxC6IFy0CY"
-      short-id: "3e4b63ca1b9cdaae"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇳🇱 🇷🇺 | [*CIDR]"
-    type: "vless"
-    server: "201.24.52.191"
-    port: 443
-    uuid: "7418fb50-88e7-4b4b-968b-11ab91099d8c"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "wa.photocdn.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "6aNQNOIhl8zXnjKoa9UWDdWNth04__ZKE7McmpN7bFQ"
-      short-id: "0ecd2fd01d44544d"
-    network: "tcp"
   - name: "🇺🇸 United States | [*CIDR] VK"
     type: "vless"
     server: "37.139.41.0"
@@ -72,53 +42,18 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "netherlands.daugava-analytics.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8"
       short-id: "e19a2a11411fb1fa"
     network: "tcp"
-  - name: "🇩🇪 Germany | 🌐 | [*CIDR] #2"
-    type: "vless"
-    server: "46.182.24.152"
-    port: 443
-    uuid: "8206e42d-f21c-4bea-8cae-682e8ec94e13"
-    udp: true
-    tls: true
-    servername: "st.vk.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SUGQ_d291a8Gmub1huQcUDxOI2wblK11H4-QsLaIt2U"
-      short-id: "638d"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: ""
-  - name: "🇬🇧 United Kingdom | [*CIDR]"
-    type: "vless"
-    server: "194.87.187.45"
-    port: 443
-    uuid: "c62879fa-79d4-4034-9f30-7948d9175984"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "u.video-edge.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "q12S1HJ6koXEBytihb_y9uEnYe-ESgm82ZA7tJ6YBBY"
-      short-id: "272fe6cf00"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇩🇪 Germany | 🌐 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇳🇱 🇷🇺 | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
       - "🇺🇸 United States | [*CIDR] VK"
-      - "🇩🇪 Germany | 🌐 | [*CIDR] #2"
-      - "🇬🇧 United Kingdom | [*CIDR]"
 rules:
   - MATCH,PROXY
