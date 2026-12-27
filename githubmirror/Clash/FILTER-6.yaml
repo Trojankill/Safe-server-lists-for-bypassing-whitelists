@@ -1,57 +1,26 @@
 # clash/mihomo subscription
-# 2026-12-27 08:45:59 UTC
+# 2026-12-27 09:00:57 UTC
 proxies:
-  - name: "🇺🇸 United States | [*CIDR] VK"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "37.139.41.0"
-    port: 443
-    uuid: "80f2c605-cc9a-4abc-8b4d-1399ebf6478e"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "netherlands.daugava-analytics.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8"
-      short-id: "e19a2a11411fb1fa"
-    network: "tcp"
-  - name: "🇺🇸 United States | [*CIDR] VK #2"
-    type: "vless"
-    server: "83.166.233.89"
-    port: 443
-    uuid: "80f2c605-cc9a-4abc-8b4d-1399ebf6478e"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "netherlands.daugava-analytics.com"
+    servername: "dl.google.com"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8"
-      short-id: "e19a2a11411fb1fa"
-    network: "tcp"
-  - name: "🇸🇪 Sweden | 🌐 | [*CIDR] VK"
-    type: "vless"
-    server: "sub-edge-02-1g.whitenw.net"
-    port: 20001
-    uuid: "adb7d51a-d23f-4ba4-8cd0-a080fc18ae47"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api-maps.yandex.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Nm9CbPW-VXmcLPmEK3rUPTj3NDZI-P6IjBJX48ttlC8"
-      short-id: "1e3628c4005d9149"
-    network: "tcp"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States | [*CIDR] VK"
-      - "🇺🇸 United States | [*CIDR] VK #2"
-      - "🇸🇪 Sweden | 🌐 | [*CIDR] VK"
+      - "🇳🇴 Norway [*CIDR]"
 rules:
   - MATCH,PROXY
