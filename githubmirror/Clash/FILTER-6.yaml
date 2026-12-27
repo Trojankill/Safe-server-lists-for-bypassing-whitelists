@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-27 01:01:02 UTC
+# 2026-12-27 01:15:39 UTC
 proxies:
+  - name: "🇩🇪 Germany | [*CIDR] VK"
+    type: "vless"
+    server: "83.166.234.26"
+    port: 443
+    uuid: "1b7ee703-fa08-4305-8469-ae3e30e61e44"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "jijka.belka.tv"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ"
+      short-id: "a9dc98a7dc87a7dc"
+    network: "tcp"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -9,7 +24,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -25,7 +40,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -33,27 +48,29 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇸🇪 Sweden [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇫🇮 🇮🇷 | [*CIDR]"
     type: "vless"
-    server: "141.98.189.36"
-    port: 443
-    uuid: "9f47b9cf-6704-4545-9375-1333f66bbce8"
+    server: "176.108.240.74"
+    port: 2055
+    uuid: "8b052727-f424-4507-99b2-c4c2ff59bdf7"
     udp: true
     tls: true
-    servername: "tr-grpc.offmode.tech"
-    alpn:
-      - "h2"
-    client-fingerprint: "chrome"
+    servername: "site.ya-go.online"
+    client-fingerprint: "android"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM"
+      short-id: "5fe09cd60df21c41"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "tr-grpc"
+      grpc-service-name: "sonya-grpc"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇩🇪 Germany | [*CIDR] VK"
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
-      - "🇸🇪 Sweden [*CIDR]"
+      - "🌐 Anycast-IP | 🇫🇮 🇮🇷 | [*CIDR]"
 rules:
   - MATCH,PROXY
