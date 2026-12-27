@@ -1,43 +1,26 @@
 # clash/mihomo subscription
-# 2026-12-27 12:45:35 UTC
+# 2026-12-27 13:01:00 UTC
 proxies:
-  - name: "🇪🇪 Estonia | [*CIDR] VK"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "83.166.238.250"
-    port: 12443
-    uuid: "f1e21efd-3942-4e90-bdac-157b373adc01"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "194.113.35.158"
-    client-fingerprint: "android"
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "xT1I-ETfF1w3kJSxW_LqBKpemi7ip43vGhexY3MLcw8"
-      short-id: "60c7387d501b3dc3"
-    network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR]"
-    type: "vless"
-    server: "176.108.241.8"
-    port: 443
-    uuid: "ffc16d26-db72-4e22-a578-1fa1054d8032"
-    udp: true
-    tls: true
-    servername: "huge.hexgram.ru"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v1/stream/live"
-      headers:
-        Host: "huge.hexgram.ru"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇪🇪 Estonia | [*CIDR] VK"
-      - "🇩🇪 Germany | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
 rules:
   - MATCH,PROXY
