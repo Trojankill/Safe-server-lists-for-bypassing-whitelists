@@ -1,72 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-28 17:01:03 UTC
+# 2026-12-28 17:15:41 UTC
 proxies:
-  - name: "🇳🇴 Norway | [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "153.80.254.25"
+    port: 47706
+    uuid: "67f19a60-f4da-4e9a-b867-52adb1570625"
     udp: true
     tls: true
-    servername: "dl.google.com"
+    flow: "xtls-rprx-vision"
+    servername: "9c17fft.de29.mirabelt.icu"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🌐 Anycast-IP | 🇫🇮 🇺🇸 | [*CIDR]"
-    type: "vless"
-    server: "95.129.236.3"
-    port: 443
-    uuid: "3825dcb0-bc7e-4c8a-832e-b6d74c98e219"
-    udp: true
-    tls: true
-    servername: "eleven.local.whatsyourna.me"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588"
-      headers:
-        Host: "eleven.local.whatsyourna.me"
-  - name: "🇺🇸 United States [*CIDR]"
-    type: "vless"
-    server: "193.42.127.139"
-    port: 443
-    uuid: "55f4c834-5ab3-4a25-9b63-5be30e23c622"
-    udp: true
-    tls: true
-    servername: "pl187109.cdn-video.pro"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/realtime/v1/websocket"
-      headers:
-        Host: "pl187109.cdn-video.pro"
+      public-key: "0UWcQgUA_9_bmjsiMH6uG4kr2myVF4N0cCY6t6Jtx2Y"
+      short-id: "718104a847178e7a"
+    network: "tcp"
   - name: "🇷🇺 Russia | [*CIDR] VK"
     type: "vless"
     server: "84.23.54.203"
@@ -82,30 +31,43 @@ proxies:
       public-key: "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ"
       short-id: "2c6df23e"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+  - name: "🇫🇮 Finland [*CIDR]"
     type: "vless"
-    server: "31.128.37.8"
+    server: "176.108.246.15"
     port: 443
-    uuid: "ac4ee53e-205c-ea61-85d5-d7a13dbece70"
+    uuid: "d028741e-5dc5-40d4-9b9f-f5889e7e96f8"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "eh.vk.com"
+    servername: "ru-cdn.cdn-ozon.icu"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs"
+      short-id: "ad0cb77acd87a7ca"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
+    type: "vless"
+    server: "185.86.145.174"
+    port: 20004
+    uuid: "fdd25dc0-230b-4540-bc09-3c0e605e5761"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ligastavok.ru"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "8MsnbzzhOSrPRzuOZ93WoH9dpTMaMu0g5MC99eaGLTA"
-      short-id: "f9577fd72143e7db"
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway | [*CIDR]"
-      - "🇳🇴 Norway [*CIDR]"
-      - "🌐 Anycast-IP | 🇫🇮 🇺🇸 | [*CIDR]"
-      - "🇺🇸 United States [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
       - "🇷🇺 Russia | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+      - "🇫🇮 Finland [*CIDR]"
+      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
 rules:
   - MATCH,PROXY
