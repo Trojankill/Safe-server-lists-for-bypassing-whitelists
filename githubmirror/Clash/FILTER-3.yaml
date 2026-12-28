@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-28 06:46:05 UTC
+# 2026-12-28 07:00:59 UTC
 proxies:
-  - name: "🇺🇸 United States — #12"
+  - name: "🇺🇸 United States — #18"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇵🇱 Poland — #11"
+  - name: "🇵🇱 Poland — #14"
     type: "vless"
     server: "185.86.145.62"
     port: 11340
@@ -30,7 +30,7 @@ proxies:
       public-key: "eA0LcbfOAZPK-RvFD2gOLUBEyjKZ6iTpkQK4iiPFGhQ"
       short-id: "488458f79bd1ca25"
     network: "tcp"
-  - name: "🇺🇸 United States — #16"
+  - name: "🇺🇸 United States — #22"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #6"
+  - name: "🇳🇱 The Netherlands — #9"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -60,7 +60,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #5"
+  - name: "🇳🇱 The Netherlands — #8"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -75,7 +75,23 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇺🇸 United States — #17"
+  - name: "🇬🇧 United Kingdom — #6"
+    type: "vless"
+    server: "82.202.176.138"
+    port: 443
+    uuid: "70846b91-caf2-4372-ac6b-f767879dd3a9"
+    udp: true
+    tls: true
+    servername: "api-01.maxcdn.cx"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw"
+      short-id: "70c20a2f5a7d542e"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇺🇸 United States — #23"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -105,16 +121,33 @@ proxies:
       public-key: "TE8g5zT_LbCNCcHJ2jdWmviyIUKzbGIH1K9Ii8oCFhs"
       short-id: "8a2ea7b1b6469e8b"
     network: "tcp"
+  - name: "🇪🇸 Spain — #2"
+    type: "vless"
+    server: "188.225.62.37"
+    port: 443
+    uuid: "f1cdc512-1061-4f94-86f7-cac1870f5b9b"
+    udp: true
+    tls: true
+    servername: "xcterm.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "xcterm.de"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #12"
-      - "🇵🇱 Poland — #11"
-      - "🇺🇸 United States — #16"
-      - "🇳🇱 The Netherlands — #6"
-      - "🇳🇱 The Netherlands — #5"
-      - "🇺🇸 United States — #17"
+      - "🇺🇸 United States — #18"
+      - "🇵🇱 Poland — #14"
+      - "🇺🇸 United States — #22"
+      - "🇳🇱 The Netherlands — #9"
+      - "🇳🇱 The Netherlands — #8"
+      - "🇬🇧 United Kingdom — #6"
+      - "🇺🇸 United States — #23"
       - "🇩🇪 Germany — #1"
+      - "🇪🇸 Spain — #2"
 rules:
   - MATCH,PROXY
