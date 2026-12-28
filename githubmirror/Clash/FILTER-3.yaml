@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-28 17:45:42 UTC
+# 2026-12-28 18:01:01 UTC
 proxies:
-  - name: "🇺🇸 United States — #16"
+  - name: "🇺🇸 United States — #10"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇵🇱 Poland — #15"
+  - name: "🇵🇱 Poland — #9"
     type: "vless"
     server: "185.86.145.62"
     port: 11340
@@ -30,24 +30,7 @@ proxies:
       public-key: "eA0LcbfOAZPK-RvFD2gOLUBEyjKZ6iTpkQK4iiPFGhQ"
       short-id: "488458f79bd1ca25"
     network: "tcp"
-  - name: "🇫🇮 Finland — #3"
-    type: "vless"
-    server: "95.129.236.3"
-    port: 443
-    uuid: "3825dcb0-bc7e-4c8a-832e-b6d74c98e219"
-    udp: true
-    tls: true
-    servername: "eleven.local.whatsyourna.me"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588"
-      headers:
-        Host: "eleven.local.whatsyourna.me"
-  - name: "🇺🇸 United States — #20"
+  - name: "🇺🇸 United States — #14"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -62,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #9"
+  - name: "🇳🇱 The Netherlands — #4"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -77,7 +60,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #8"
+  - name: "🇳🇱 The Netherlands — #3"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -92,7 +75,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇺🇸 United States — #21"
+  - name: "🇺🇸 United States — #15"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -107,48 +90,31 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
-  - name: "🇪🇪 Estonia — #1"
+  - name: "🇪🇸 Spain — #1"
     type: "vless"
-    server: "185.86.145.174"
-    port: 20004
-    uuid: "cb67e027-6d02-4cb3-b7a8-daa89bee9d15"
+    server: "188.225.62.37"
+    port: 443
+    uuid: "f1cdc512-1061-4f94-86f7-cac1870f5b9b"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ligastavok.ru"
-    client-fingerprint: "chrome"
+    servername: "xcterm.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands — #14"
-    type: "vless"
-    server: "185.86.145.174"
-    port: 20004
-    uuid: "fdd25dc0-230b-4540-bc09-3c0e605e5761"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ligastavok.ru"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
-    network: "tcp"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "xcterm.de"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #16"
-      - "🇵🇱 Poland — #15"
-      - "🇫🇮 Finland — #3"
-      - "🇺🇸 United States — #20"
-      - "🇳🇱 The Netherlands — #9"
-      - "🇳🇱 The Netherlands — #8"
-      - "🇺🇸 United States — #21"
-      - "🇪🇪 Estonia — #1"
-      - "🇳🇱 The Netherlands — #14"
+      - "🇺🇸 United States — #10"
+      - "🇵🇱 Poland — #9"
+      - "🇺🇸 United States — #14"
+      - "🇳🇱 The Netherlands — #4"
+      - "🇳🇱 The Netherlands — #3"
+      - "🇺🇸 United States — #15"
+      - "🇪🇸 Spain — #1"
 rules:
   - MATCH,PROXY
