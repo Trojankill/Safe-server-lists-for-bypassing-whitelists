@@ -1,41 +1,171 @@
 # clash/mihomo subscription
-# 2026-12-28 11:30:49 UTC
+# 2026-12-28 11:45:41 UTC
 proxies:
-  - name: "🇫🇷 France | 🌐 [*CIDR]"
+  - name: "🇦🇱 Albania | [*CIDR]"
     type: "vless"
-    server: "94.159.117.207"
+    server: "91.220.109.3"
+    port: 454
+    uuid: "09d12273-9d6b-4f6a-8083-3523004f7291"
+    udp: true
+    tls: true
+    servername: "s4.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "72.56.247.88"
+    port: 453
+    uuid: "3328961c-c44a-4d0d-b16b-62f6117d75f1"
+    udp: true
+    tls: true
+    servername: "s12.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+    type: "vless"
+    server: "api.cherdak.me"
     port: 443
-    uuid: "e5026f6b-8e51-0061-b1ca-686110bac2b8"
+    uuid: "3825dcb0-bc7e-4c8a-832e-b6d74c98e219"
+    udp: true
+    tls: true
+    servername: "api.cherdak.me"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
+      headers:
+        Host: "api.cherdak.me"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR] #2"
+    type: "vless"
+    server: "201.34.151.247"
+    port: 453
+    uuid: "3f0a0daa-6643-4215-96f1-9cadbaa9c3e1"
+    udp: true
+    tls: true
+    servername: "s1.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🇵🇱 Poland | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "91.220.109.3"
+    port: 444
+    uuid: "5c7f4f56-22fb-4347-8272-996c8803bc0a"
+    udp: true
+    tls: true
+    servername: "s4.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
+    type: "vless"
+    server: "201.34.151.247"
+    port: 455
+    uuid: "841c058b-4667-43ca-9b61-d6d8cb98b8f4"
+    udp: true
+    tls: true
+    servername: "s1.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🇦🇱 Albania | [*CIDR] #2"
+    type: "vless"
+    server: "201.34.151.247"
+    port: 454
+    uuid: "b637c9c7-d14e-44ac-b905-569f2d04fb21"
+    udp: true
+    tls: true
+    servername: "s1.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR] #2"
+    type: "vless"
+    server: "91.220.109.3"
+    port: 455
+    uuid: "ba034b42-0ccb-4bbe-a89d-52c9e1460675"
+    udp: true
+    tls: true
+    servername: "s4.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "vless"
+    server: "178.20.208.89"
+    port: 2096
+    uuid: "bcbd46fb-3585-40b3-a6de-a97e0bd369fb"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "play1.snailwar.ru"
-    client-fingerprint: "chrome"
+    servername: "create.cloud-accel.uk"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "4SRhL2kxxEazb36ZYHTjphunz5_94JKrl5GmByFaJEc"
-      short-id: "e7c41a90"
     network: "tcp"
-  - name: "🇺🇸 United States [*CIDR]"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR] #3"
     type: "vless"
-    server: "155.212.145.44"
-    port: 443
-    uuid: "e5026f6b-8e51-0094-b1ca-686110bac2b8"
+    server: "91.220.109.3"
+    port: 453
+    uuid: "d0394f8d-caa8-4fd7-82d3-26a20a430c8b"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "play2.snailwar.ru"
+    servername: "s4.24buratino.ru"
+    alpn:
+      - "h2"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "4SRhL2kxxEazb36ZYHTjphunz5_94JKrl5GmByFaJEc"
-      short-id: "e7c41a90"
-    network: "tcp"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇫🇷 France | 🌐 [*CIDR]"
-      - "🇺🇸 United States [*CIDR]"
+      - "🇦🇱 Albania | [*CIDR]"
+      - "🇺🇸 United States | 🌐 | [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]"
+      - "🇺🇸 United States | 🌐 | [*CIDR] #2"
+      - "🇵🇱 Poland | 🌐 | [*CIDR]"
+      - "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
+      - "🇦🇱 Albania | [*CIDR] #2"
+      - "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR] #2"
+      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇺🇸 United States | 🌐 | [*CIDR] #3"
 rules:
   - MATCH,PROXY
