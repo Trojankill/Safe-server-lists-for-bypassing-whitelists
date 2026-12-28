@@ -1,6 +1,38 @@
 # clash/mihomo subscription
-# 2026-12-28 22:15:39 UTC
+# 2026-12-28 22:30:47 UTC
 proxies:
+  - name: "🇳🇴 Norway [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
   - name: "🇮🇷 Iran | [*CIDR]"
     type: "vless"
     server: "192.144.12.70"
@@ -10,7 +42,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "192.144.12.70"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "JyZzFyo8Q0xR7ikIv2eYtwRmsCxewm6PNCn3Cl5yFRI"
@@ -40,45 +72,12 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "clr.mediagenering.online"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "-pCiiUtqBhNYnwH3Kj4TeybTiXJAMSAsUB_lV_3o3SU"
       short-id: "2ef05ac5"
     network: "tcp"
-  - name: "🇩🇪 Germany | 🌐 | [*CIDR] VK"
-    type: "vless"
-    server: "185.86.145.80"
-    port: 443
-    uuid: "ac100002-a71e-11f1-9abc-0242a4212d6d"
-    udp: true
-    tls: true
-    servername: "tehnomarket-ekb.cc"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/catalog/feed/WIfRsbr944yb"
-      headers:
-        Host: "tehnomarket-ekb.cc"
-  - name: "🇷🇺 Russia [*CIDR]"
-    type: "vless"
-    server: "video.vkimages.io"
-    port: 443
-    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
-    udp: true
-    tls: true
-    servername: "video.vkimages.io"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
-      short-id: "b76dcf9e1183fe1b"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-yandex"
   - name: "🇳🇱 The Netherlands | [*CIDR]"
     type: "vless"
     server: "45.12.19.163"
@@ -89,7 +88,7 @@ proxies:
     servername: "veylr.org"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -100,11 +99,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
       - "🇮🇷 Iran | [*CIDR]"
       - "🇷🇺 Russia | [*CIDR] VK"
       - "🌐 Anycast-IP | 🇬🇧 🇰🇿 | [*CIDR]"
-      - "🇩🇪 Germany | 🌐 | [*CIDR] VK"
-      - "🇷🇺 Russia [*CIDR]"
       - "🇳🇱 The Netherlands | [*CIDR]"
 rules:
   - MATCH,PROXY
