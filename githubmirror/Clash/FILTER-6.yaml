@@ -1,21 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-28 08:45:37 UTC
+# 2026-12-28 09:01:01 UTC
 proxies:
-  - name: "🇩🇪 Germany | [*CIDR] VK"
-    type: "vless"
-    server: "87.239.111.244"
-    port: 443
-    uuid: "1b7ee703-fa08-4305-8469-ae3e30e61e44"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "jijka.belka.tv"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ"
-      short-id: "a9dc98a7dc87a7dc"
-    network: "tcp"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -24,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -32,139 +17,59 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇺🇸 United States [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
-    server: "193.42.127.139"
+    server: "176.108.247.48"
     port: 443
-    uuid: "55f4c834-5ab3-4a25-9b63-5be30e23c622"
-    udp: true
-    tls: true
-    servername: "pl187109.cdn-video.pro"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/realtime/v1/websocket"
-      headers:
-        Host: "pl187109.cdn-video.pro"
-  - name: "🇰🇿 Kazakhstan | [*CIDR]"
-    type: "vless"
-    server: "185.133.42.126"
-    port: 4443
-    uuid: "8815a81c-84a6-45c0-b743-7c1cff740d64"
+    uuid: "a844204b-1151-49e4-961b-eb95efc2eb03"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "kz1.googleservices.ru"
-    client-fingerprint: "android"
+    servername: "staging.stream-book.com"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-      short-id: "e1724b9c6d3fa850"
+      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
+      short-id: "0d44312db16a14db"
     network: "tcp"
-  - name: "🇰🇿 Kazakhstan | [*CIDR] #2"
+  - name: "🇨🇿 Czechia | 🌐 [*CIDR]"
     type: "vless"
-    server: "185.133.42.126"
-    port: 4443
-    uuid: "8815a81c-84a6-45c0-b743-7c1cff740d64"
+    server: "176.108.247.73"
+    port: 443
+    uuid: "a844204b-1151-49e4-961b-eb95efc2eb03"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "kz1.googleservices.ru"
-    client-fingerprint: "chrome"
+    servername: "thumbs.stream-book.com"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-      short-id: "e1724b9c6d3fa850"
+      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
+      short-id: "0d44312db16a14db"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
-    type: "hysteria2"
-    server: "46.8.210.117"
-    port: 14231
-    password: "35d1c03e-669f-4a93-a117-645882aa4734"
+  - name: "🇷🇺 Russia [*CIDR]"
+    type: "vless"
+    server: "video.vkimages.io"
+    port: 443
+    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
     udp: true
-    sni: "work.sywl2live.us"
-    alpn:
-      - "h3"
+    tls: true
+    servername: "video.vkimages.io"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR] #2"
-    type: "hysteria2"
-    server: "46.8.210.117"
-    port: 14231
-    password: "35d1c03e-669f-4a93-a117-645882aa4734"
-    udp: true
-    sni: "work.sywl2live.us"
-    skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR] #3"
-    type: "hysteria2"
-    server: "46.8.210.117"
-    port: 18241
-    password: "35d1c03e-669f-4a93-a117-645882aa4734"
-    udp: true
-    sni: "work.sywl2live.us"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR] #4"
-    type: "hysteria2"
-    server: "46.8.210.117"
-    port: 18241
-    password: "35d1c03e-669f-4a93-a117-645882aa4734"
-    udp: true
-    sni: "work.sywl2live.us"
-    skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇨🇿 🇱🇻 [*CIDR]"
-    type: "hysteria2"
-    server: "46.8.210.117"
-    port: 18241
-    password: "40ee5fb3-dff2-42ae-9655-0928c3239ead"
-    udp: true
-    sni: "work.sywl2live.us"
-    skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇬🇧 🇷🇺 [*CIDR] CDN"
-    type: "hysteria2"
-    server: "37.18.15.116"
-    port: 5555
-    password: "55f3f429-0b7d-489e-b2c4-3a735ac5a405"
-    udp: true
-    sni: "wl11.white-dns.cloud"
-    alpn:
-      - "h3"
-    skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇬🇧 🇷🇺 [*CIDR] CDN #2"
-    type: "hysteria2"
-    server: "37.18.15.116"
-    port: 5555
-    password: "55f3f429-0b7d-489e-b2c4-3a735ac5a405"
-    udp: true
-    sni: "wl11.white-dns.cloud"
-    skip-cert-verify: false
-  - name: "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR] #5"
-    type: "hysteria2"
-    server: "46.8.210.117"
-    port: 14231
-    password: "748804d5-f72d-48a1-b14c-faaf7cd3e6dc"
-    udp: true
-    sni: "work.sywl2live.us"
-    skip-cert-verify: false
+    reality-opts:
+      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
+      short-id: "b76dcf9e1183fe1b"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-yandex"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany | [*CIDR] VK"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇺🇸 United States [*CIDR]"
-      - "🇰🇿 Kazakhstan | [*CIDR]"
-      - "🇰🇿 Kazakhstan | [*CIDR] #2"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR]"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR] #2"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR] #3"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR] #4"
-      - "🌐 Anycast-IP | 🇨🇿 🇱🇻 [*CIDR]"
-      - "🌐 Anycast-IP | 🇬🇧 🇷🇺 [*CIDR] CDN"
-      - "🌐 Anycast-IP | 🇬🇧 🇷🇺 [*CIDR] CDN #2"
-      - "🌐 Anycast-IP | 🇨🇿 🇮🇪 🇱🇻 [*CIDR] #5"
+      - "🇩🇪 Germany [*CIDR]"
+      - "🇨🇿 Czechia | 🌐 [*CIDR]"
+      - "🇷🇺 Russia [*CIDR]"
 rules:
   - MATCH,PROXY

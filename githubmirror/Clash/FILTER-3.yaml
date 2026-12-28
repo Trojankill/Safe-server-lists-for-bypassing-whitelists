@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-28 08:45:37 UTC
+# 2026-12-28 09:01:01 UTC
 proxies:
   - name: "🇺🇸 United States — #13"
     type: "vless"
@@ -75,6 +75,22 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
+  - name: "🇬🇧 United Kingdom — #4"
+    type: "vless"
+    server: "82.202.176.138"
+    port: 443
+    uuid: "70846b91-caf2-4372-ac6b-f767879dd3a9"
+    udp: true
+    tls: true
+    servername: "api-01.maxcdn.cx"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw"
+      short-id: "70c20a2f5a7d542e"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
   - name: "🇺🇸 United States — #18"
     type: "vless"
     server: "47.251.108.158"
@@ -105,21 +121,6 @@ proxies:
       public-key: "TE8g5zT_LbCNCcHJ2jdWmviyIUKzbGIH1K9Ii8oCFhs"
       short-id: "8a2ea7b1b6469e8b"
     network: "tcp"
-  - name: "🇪🇸 Spain — #2"
-    type: "vless"
-    server: "188.225.62.37"
-    port: 443
-    uuid: "f1cdc512-1061-4f94-86f7-cac1870f5b9b"
-    udp: true
-    tls: true
-    servername: "xcterm.com"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "xcterm.de"
 proxy-groups:
   - name: PROXY
     type: select
@@ -129,8 +130,8 @@ proxy-groups:
       - "🇺🇸 United States — #17"
       - "🇳🇱 The Netherlands — #7"
       - "🇳🇱 The Netherlands — #6"
+      - "🇬🇧 United Kingdom — #4"
       - "🇺🇸 United States — #18"
       - "🇩🇪 Germany — #1"
-      - "🇪🇸 Spain — #2"
 rules:
   - MATCH,PROXY
