@@ -1,53 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-29 14:30:47 UTC
+# 2026-12-29 14:45:58 UTC
 proxies:
-  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "46.229.214.66"
-    port: 453
-    uuid: "11b79fbe-3350-45c8-8ce1-c9d159fea374"
-    udp: true
-    tls: true
-    servername: "s2.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
-    type: "vless"
-    server: "46.229.214.66"
-    port: 455
-    uuid: "abc7cb99-684e-4e62-87ba-6b8a388a990c"
-    udp: true
-    tls: true
-    servername: "s2.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
     type: "vless"
     server: "45.12.19.163"
     port: 8443
@@ -64,29 +18,10 @@ proxies:
       path: "/api/v2/events"
       headers:
         Host: "veylr.org"
-  - name: "🇷🇺 Russia | 🌐 | [*CIDR]"
-    type: "vless"
-    server: "161.104.37.17"
-    port: 52006
-    uuid: "db75eb76-c3ae-07d0-9e4b-c9b1c680ea4f"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "sel.bubadupa.tips"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States | 🌐 | [*CIDR]"
-      - "🇳🇴 Norway [*CIDR]"
-      - "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇷🇺 Russia | 🌐 | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
 rules:
   - MATCH,PROXY
