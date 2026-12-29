@@ -1,53 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-29 06:30:53 UTC
+# 2026-12-29 06:45:39 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway | [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway | 🌐 [*CIDR]"
-    type: "vless"
-    server: "85.249.128.34"
-    port: 443
-    uuid: "3049b857-6869-401a-9e02-9b2b8e4562ff"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "xd2.nimbus.by"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY"
-      short-id: "607d81a7ac93f3d9"
-    network: "tcp"
   - name: "🇷🇺 Russia | [*CIDR] VK"
     type: "vless"
     server: "84.23.54.203"
@@ -57,28 +10,27 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "ivory-hill.justext.space"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ"
       short-id: "2c6df23e"
     network: "tcp"
-  - name: "🇷🇺 Russia [*CIDR]"
+  - name: "🇪🇪 Estonia | [*CIDR]"
     type: "vless"
-    server: "video.vkimages.io"
+    server: "147.45.48.100"
     port: 443
-    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
+    uuid: "ae35dcfe-cc95-4f17-bcf6-e402a36fc3af"
     udp: true
     tls: true
-    servername: "video.vkimages.io"
+    flow: "xtls-rprx-vision"
+    servername: "developer.mozilla.org"
     client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
-      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
-      short-id: "b76dcf9e1183fe1b"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-yandex"
+      public-key: "rsWf4l7DQq91i1PW7iMW3d3no5F_i0ZIR9KYYGozdUE"
+      short-id: "ec"
+    network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "45.12.19.163"
@@ -100,11 +52,8 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway | [*CIDR]"
-      - "🇳🇴 Norway | 🌐 [*CIDR]"
       - "🇷🇺 Russia | [*CIDR] VK"
-      - "🇷🇺 Russia [*CIDR]"
+      - "🇪🇪 Estonia | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
