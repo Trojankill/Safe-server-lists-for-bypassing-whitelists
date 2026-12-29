@@ -1,6 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-29 21:15:42 UTC
+# 2026-12-29 21:30:51 UTC
 proxies:
+  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR]"
+    type: "vless"
+    server: "anycast-download.msemse.ru"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "anycast-download.msemse.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY"
+      short-id: "089727d3"
+    network: "tcp"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -17,25 +32,11 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
-    type: "vless"
-    server: "195.80.51.219"
-    port: 443
-    uuid: "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6"
-    udp: true
-    tls: true
-    servername: "195.80.51.219"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
-      short-id: "db04ce8bdb8900f1"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR]"
 rules:
   - MATCH,PROXY
