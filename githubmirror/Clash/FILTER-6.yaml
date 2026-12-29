@@ -1,21 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-29 04:00:56 UTC
+# 2026-12-29 04:15:36 UTC
 proxies:
-  - name: "🇪🇬 Egypt [*CIDR]"
-    type: "vless"
-    server: "72.56.247.88"
-    port: 457
-    uuid: "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b"
-    udp: true
-    tls: true
-    servername: "s12.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -24,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -72,44 +57,12 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "ivory-hill.justext.space"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ"
       short-id: "2c6df23e"
     network: "tcp"
-  - name: "🇫🇮 Finland | [*CIDR]"
-    type: "vless"
-    server: "176.108.246.15"
-    port: 2443
-    uuid: "b7ce5ab4-979a-4914-a223-55ffb05db2f9"
-    udp: true
-    tls: true
-    servername: "ru-cdn.cdn-ozon.icu"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
-      short-id: "ab90218fde328913"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-service"
-  - name: "🇷🇺 Russia [*CIDR]"
-    type: "vless"
-    server: "video.vkimages.io"
-    port: 443
-    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
-    udp: true
-    tls: true
-    servername: "video.vkimages.io"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
-      short-id: "b76dcf9e1183fe1b"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-yandex"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "45.12.19.163"
@@ -127,65 +80,14 @@ proxies:
       path: "/api/v2/events"
       headers:
         Host: "veylr.org"
-  - name: "🇫🇮 Finland [*CIDR]"
-    type: "vless"
-    server: "176.108.246.15"
-    port: 443
-    uuid: "d028741e-5dc5-40d4-9b9f-f5889e7e96f8"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ru-cdn.cdn-ozon.icu"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs"
-      short-id: "ad0cb77acd87a7ca"
-    network: "tcp"
-  - name: "🇫🇷 France [*CIDR]"
-    type: "vless"
-    server: "195.133.61.26"
-    port: 8445
-    uuid: "fd2d497a-8aa5-4786-a0ef-5ac778d249f3"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.bouyguestelecom.fr"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "-06whpO_8S6pIllqOaex5hXNs3Hr5Qy-d3VEpjNkKGQ"
-      short-id: "e17cc0e119c309e5"
-    network: "tcp"
-  - name: "🇧🇬 Bulgaria [*CIDR]"
-    type: "vless"
-    server: "195.133.61.26"
-    port: 8447
-    uuid: "fd2d497a-8aa5-4786-a0ef-5ac778d249f3"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.cooolbox.bg"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw"
-      short-id: "44087498a48b1bce"
-    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇪🇬 Egypt [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
       - "🇳🇴 Norway [*CIDR] #2"
       - "🇳🇴 Norway | 🌐 [*CIDR]"
       - "🇷🇺 Russia | [*CIDR] VK"
-      - "🇫🇮 Finland | [*CIDR]"
-      - "🇷🇺 Russia [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇫🇮 Finland [*CIDR]"
-      - "🇫🇷 France [*CIDR]"
-      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
