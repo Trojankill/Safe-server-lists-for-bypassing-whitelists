@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-29 13:15:52 UTC
+# 2026-12-29 13:30:51 UTC
 proxies:
   - name: "🇺🇸 United States | 🌐 | [*CIDR]"
     type: "vless"
@@ -11,41 +11,27 @@ proxies:
     servername: "s2.24buratino.ru"
     alpn:
       - "h2"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "grpc"
     grpc-opts:
       grpc-service-name: "buratino"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
-    server: "5.23.54.145"
-    port: 459
-    uuid: "1c8bb9c8-1d53-46df-985f-9616ed58afbb"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    servername: "s13.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "android"
+    servername: "dl.google.com"
+    client-fingerprint: "ios"
     skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
     network: "grpc"
     grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR] #2"
-    type: "vless"
-    server: "5.23.54.145"
-    port: 453
-    uuid: "8e37f4a1-6e10-4343-a3df-f8370910f676"
-    udp: true
-    tls: true
-    servername: "s13.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
+      grpc-service-name: "grpc-tunnel"
   - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
     type: "vless"
     server: "46.229.214.66"
@@ -54,35 +40,6 @@ proxies:
     udp: true
     tls: true
     servername: "s2.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🇹🇷 Turkey | [*CIDR]"
-    type: "vless"
-    server: "160.5.218.165"
-    port: 443
-    uuid: "b46c957d-1603-4070-bb5d-d42799792676"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "acc8aaia95.vortenix-data59.cfd"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR] #2"
-    type: "vless"
-    server: "5.23.54.145"
-    port: 455
-    uuid: "c09ff94f-3572-4d46-ac57-4bf2217edb60"
-    udp: true
-    tls: true
-    servername: "s13.24buratino.ru"
     alpn:
       - "h2"
     client-fingerprint: "android"
@@ -107,16 +64,29 @@ proxies:
       path: "/api/v2/events"
       headers:
         Host: "veylr.org"
+  - name: "🇷🇺 Russia | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "161.104.37.17"
+    port: 52006
+    uuid: "db75eb76-c3ae-07d0-9e4b-c9b1c680ea4f"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "sel.bubadupa.tips"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇺🇸 United States | 🌐 | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR]"
-      - "🇺🇸 United States | 🌐 | [*CIDR] #2"
+      - "🇳🇴 Norway [*CIDR]"
       - "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
-      - "🇹🇷 Turkey | [*CIDR]"
-      - "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇷🇺 Russia | 🌐 | [*CIDR]"
 rules:
   - MATCH,PROXY
