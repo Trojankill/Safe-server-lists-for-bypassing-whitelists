@@ -1,6 +1,38 @@
 # clash/mihomo subscription
-# 2026-12-29 08:00:59 UTC
+# 2026-12-29 08:21:29 UTC
 proxies:
+  - name: "🇳🇴 Norway [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
   - name: "🇷🇺 Russia | [*CIDR] VK"
     type: "vless"
     server: "84.23.54.203"
@@ -10,26 +42,11 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "ivory-hill.justext.space"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ"
       short-id: "2c6df23e"
-    network: "tcp"
-  - name: "🇪🇪 Estonia | [*CIDR]"
-    type: "vless"
-    server: "147.45.48.100"
-    port: 443
-    uuid: "ae35dcfe-cc95-4f17-bcf6-e402a36fc3af"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "developer.mozilla.org"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "rsWf4l7DQq91i1PW7iMW3d3no5F_i0ZIR9KYYGozdUE"
-      short-id: "ec"
     network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
@@ -41,7 +58,7 @@ proxies:
     servername: "veylr.org"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -52,8 +69,9 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
       - "🇷🇺 Russia | [*CIDR] VK"
-      - "🇪🇪 Estonia | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
