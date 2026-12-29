@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-29 18:01:03 UTC
+# 2026-12-29 18:15:37 UTC
 proxies:
   - name: "Russia | cdn.dobrotogether.fun | WebSocket | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -18,6 +18,23 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.dobrotogether.fun"
+  - name: "Russia | cdn.playremote.stream | WebSocket | [#LSO - #LinSpisokObhod]"
+    type: "vless"
+    server: "95.129.236.176"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    servername: "cdn.playremote.stream"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "Germany | storage.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "5.231.240.131"
@@ -95,21 +112,6 @@ proxies:
       public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
       short-id: "a3a578ab"
     network: "tcp"
-  - name: "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "157.22.192.233"
-    port: 443
-    uuid: "235235d8-698d-4d1e-8174-f81d8ec0991d"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.wildberries.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
-      short-id: "843f1527bf032568"
-    network: "tcp"
   - name: "United Kingdom | apple.com | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
     server: "194.164.31.175"
@@ -140,95 +142,20 @@ proxies:
       public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
       short-id: "82ac653a007b1ae8"
     network: "tcp"
-  - name: "The Netherlands | www.amazon.com | TCP | [#LSO - #LinSpisokObhod]"
+  - name: "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod] #2"
     type: "vless"
-    server: "185.112.59.226"
+    server: "5.161.18.186"
     port: 443
-    uuid: "6767f87f-47d7-44de-bffd-ca7e44fb6cc8"
+    uuid: "3c86ce8d-764e-4268-8271-2b6315919a4c"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "www.amazon.com"
+    servername: "www.ya.ru"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g"
-      short-id: "d823f610fcf74b22"
-    network: "tcp"
-  - name: "Russia | www.lenovo.com | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "212.109.218.189"
-    port: 443
-    uuid: "83c44052-7b61-4b4e-8e23-7f7e27c6ce16"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.lenovo.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE"
-      short-id: "0c203e78519eb899"
-    network: "tcp"
-  - name: "Russia | www.lenovo.com | unknown | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "212.109.218.189"
-    port: 443
-    uuid: "83c44052-7b61-4b4e-8e23-7f7e27c6ce16"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.lenovo.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE"
-      short-id: "0c203e78519eb899"
-    network: "tcp"
-  - name: "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod] #2"
-    type: "vless"
-    server: "91.132.190.191"
-    port: 443
-    uuid: "86fc90d5-67de-46cb-b1b9-c98067c80df9"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.wildberries.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
-      short-id: "793396d68d218397"
-    network: "tcp"
-  - name: "France | www.ubuntu.com | unknown | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "185.253.118.245"
-    port: 443
-    uuid: "a08a6704-b6c0-4893-bdf2-da13f935e58f"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw"
-      short-id: "cd62f7ddf72a2dcc"
-    network: "tcp"
-  - name: "France | www.ubuntu.com | TCP | [#LSO - #LinSpisokObhod]"
-    type: "vless"
-    server: "185.253.118.245"
-    port: 443
-    uuid: "a08a6704-b6c0-4893-bdf2-da13f935e58f"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw"
-      short-id: "cd62f7ddf72a2dcc"
+      public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
+      short-id: "82ac653a007b1ae8"
     network: "tcp"
   - name: "France | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -239,8 +166,6 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "passport.yandex.ru"
-    alpn:
-      - "h3"
     client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
@@ -300,7 +225,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "max.ru"
-    client-fingerprint: "firefox"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
       public-key: "EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0"
@@ -315,7 +240,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "max.ru"
-    client-fingerprint: "qq"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "mqJslwUXTgDz6e3pWHGHiZ6PnJpyJML78qIe8ufH_hw"
@@ -344,7 +269,7 @@ proxies:
     udp: true
     sni: "trojan.lso"
     skip-cert-verify: false
-  - name: "🇺🇸 [WL] Сервер 130"
+  - name: "🇺🇸 [WL] Сервер 117"
     type: "vmess"
     server: "185.215.132.15"
     port: 11371
@@ -356,7 +281,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 118"
+  - name: "🇺🇸 [WL] Сервер 99"
     type: "vmess"
     server: "185.215.132.17"
     port: 1270
@@ -368,7 +293,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 132"
+  - name: "🇺🇸 [WL] Сервер 119"
     type: "vmess"
     server: "185.215.132.6"
     port: 11371
@@ -380,7 +305,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 128"
+  - name: "🇺🇸 [WL] Сервер 113"
     type: "vmess"
     server: "185.215.132.8"
     port: 1270
@@ -392,19 +317,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 102"
-    type: "vmess"
-    server: "185.215.133.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 115"
+  - name: "🇺🇸 США — Бостон ⛄ 📶 ✨ 51"
     type: "vmess"
     server: "185.215.133.17"
     port: 1270
@@ -416,7 +329,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 124"
+  - name: "🇺🇸 США — Бостон ⛄ 📶 ✨ 37"
     type: "vmess"
     server: "185.215.133.8"
     port: 1270
@@ -428,7 +341,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 112"
+  - name: "🇵🇹 [WL] Сервер 96"
     type: "vmess"
     server: "185.222.203.17"
     port: 1270
@@ -440,7 +353,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 98"
+  - name: "🇵🇹 Португалия — Лиссабон 🧊 📶 ✨ 55"
     type: "vmess"
     server: "185.222.203.6"
     port: 11371
@@ -452,7 +365,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 [WL] Сервер 108"
+  - name: "🇵🇹 [WL] Сервер 106"
     type: "vmess"
     server: "185.222.203.8"
     port: 1270
@@ -464,7 +377,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇵🇹 Португалия — Лиссабон ❄️ 📶 🧚 46"
+  - name: "🇵🇹 [WL] Сервер 4"
     type: "vmess"
     server: "185.231.233.146"
     port: 1270
@@ -477,7 +390,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 153"
+  - name: "🇺🇸 [WL] Сервер 139"
     type: "vmess"
     server: "185.242.5.122"
     port: 1270
@@ -489,7 +402,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 США — Чикаго ⛄ 📶 🧚 58"
+  - name: "🇺🇸 США — Чикаго ⛄ 📶 ✨ 51"
     type: "vmess"
     server: "216.152.155.192"
     port: 1270
@@ -502,7 +415,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 57"
+  - name: "🇺🇸 [WL] Сервер 48"
     type: "vmess"
     server: "216.152.155.195"
     port: 1270
@@ -515,7 +428,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 154"
+  - name: "🇺🇸 [WL] Сервер 115"
     type: "vmess"
     server: "216.152.155.197"
     port: 1270
@@ -527,7 +440,20 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 46"
+  - name: "🇺🇸 США — Чикаго ⛄ 📶 ✨ 53"
+    type: "vmess"
+    server: "216.152.155.197"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇺🇸 США — Чикаго ⛄ 📶 ✨ 41"
     type: "vmess"
     server: "216.152.155.199"
     port: 1270
@@ -539,7 +465,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 США — Чикаго ⛄ 📶 🧚 53"
+  - name: "🇺🇸 США — Чикаго ⛄ 📶 ✨ 54"
     type: "vmess"
     server: "216.152.155.208"
     port: 1270
@@ -551,7 +477,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 155"
+  - name: "🇺🇸 [WL] Сервер 77"
     type: "vmess"
     server: "216.152.155.240"
     port: 1270
@@ -563,7 +489,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇳🇴 [WL] Сервер 158"
+  - name: "🇳🇴 [WL] Сервер 141"
     type: "vmess"
     server: "217.79.117.20"
     port: 1270
@@ -575,7 +501,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇸🇰 [WL] Сервер 81"
+  - name: "🇸🇰 [WL] Сервер 63"
     type: "vmess"
     server: "217.79.119.67"
     port: 1270
@@ -587,56 +513,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇺🇸 США — Нью-Йорк ⛄ 📶 ✨ 53"
-    type: "vmess"
-    server: "38.99.82.25"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 9"
-    type: "vmess"
-    server: "38.99.82.25"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇺🇸 [WL] Сервер 64"
-    type: "vmess"
-    server: "38.99.82.48"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇺🇸 США — Нью-Йорк ⛄ 📶 🧚 52"
-    type: "vmess"
-    server: "38.99.82.84"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    network: "tcp"
-  - name: "🇭🇺 [WL] Сервер 116"
+  - name: "🇭🇺 [WL] Сервер 132"
     type: "vmess"
     server: "87.229.35.17"
     port: 1270
@@ -648,7 +525,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇭🇺 [WL] Сервер 125"
+  - name: "🇭🇺 [WL] Сервер 111"
     type: "vmess"
     server: "87.229.35.8"
     port: 1270
@@ -660,7 +537,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 101"
+  - name: "🇮🇩 -> 🇸🇬 Сингапур ⛄ 📶 ✨ 27"
     type: "vmess"
     server: "87.229.48.15"
     port: 11371
@@ -672,7 +549,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 100"
+  - name: "🇮🇩 [WL] Сервер 83"
     type: "vmess"
     server: "87.229.48.15"
     port: 11371
@@ -685,7 +562,7 @@ proxies:
     client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 104"
+  - name: "🇮🇩 -> 🇸🇬 Сингапур ⛄ 📶 ✨ 27 #2"
     type: "vmess"
     server: "87.229.48.17"
     port: 1270
@@ -697,7 +574,19 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 106"
+  - name: "🇮🇩 [WL] Сервер 87"
+    type: "vmess"
+    server: "87.229.48.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: "🇮🇩 [WL] Сервер 90"
     type: "vmess"
     server: "87.229.48.6"
     port: 11371
@@ -709,7 +598,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇮🇩 [WL] Сервер 120"
+  - name: "🇮🇩 -> 🇸🇬 Сингапур ⛄ 📶 ✨ 26"
     type: "vmess"
     server: "87.229.48.8"
     port: 1270
@@ -719,9 +608,10 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "tcp"
-  - name: "🇱🇺 Люксембург ⛄ 📶 🧚 64"
+  - name: "🇱🇺 [WL] Сервер 123"
     type: "vmess"
     server: "92.223.88.176"
     port: 1270
@@ -750,20 +640,15 @@ proxy-groups:
     type: select
     proxies:
       - "Russia | cdn.dobrotogether.fun | WebSocket | [#LSO - #LinSpisokObhod]"
+      - "Russia | cdn.playremote.stream | WebSocket | [#LSO - #LinSpisokObhod]"
       - "Germany | storage.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | vk.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "The Netherlands | www.ubuntu.com | TCP | [#LSO - #LinSpisokObhod]"
       - "France | www.cloudflare.com | TCP | [#LSO - #LinSpisokObhod]"
       - "United States | www.apple.com | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "United Kingdom | apple.com | TCP | [#LSO - #LinSpisokObhod]"
       - "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod]"
-      - "The Netherlands | www.amazon.com | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | www.lenovo.com | TCP | [#LSO - #LinSpisokObhod]"
-      - "Russia | www.lenovo.com | unknown | [#LSO - #LinSpisokObhod]"
-      - "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod] #2"
-      - "France | www.ubuntu.com | unknown | [#LSO - #LinSpisokObhod]"
-      - "France | www.ubuntu.com | TCP | [#LSO - #LinSpisokObhod]"
+      - "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod] #2"
       - "France | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Finland | 5post-gate.x5.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "United States | www.ubuntu.com | TCP | [#LSO - #LinSpisokObhod]"
@@ -772,38 +657,35 @@ proxy-groups:
       - "Germany | max.ru | TCP | [#LSO - #LinSpisokObhod]"
       - "Canada | www.ubuntu.com | TCP | [#LSO - #LinSpisokObhod]"
       - "Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]"
-      - "🇺🇸 [WL] Сервер 130"
-      - "🇺🇸 [WL] Сервер 118"
-      - "🇺🇸 [WL] Сервер 132"
-      - "🇺🇸 [WL] Сервер 128"
-      - "🇺🇸 [WL] Сервер 102"
+      - "🇺🇸 [WL] Сервер 117"
+      - "🇺🇸 [WL] Сервер 99"
+      - "🇺🇸 [WL] Сервер 119"
+      - "🇺🇸 [WL] Сервер 113"
+      - "🇺🇸 США — Бостон ⛄ 📶 ✨ 51"
+      - "🇺🇸 США — Бостон ⛄ 📶 ✨ 37"
+      - "🇵🇹 [WL] Сервер 96"
+      - "🇵🇹 Португалия — Лиссабон 🧊 📶 ✨ 55"
+      - "🇵🇹 [WL] Сервер 106"
+      - "🇵🇹 [WL] Сервер 4"
+      - "🇺🇸 [WL] Сервер 139"
+      - "🇺🇸 США — Чикаго ⛄ 📶 ✨ 51"
+      - "🇺🇸 [WL] Сервер 48"
       - "🇺🇸 [WL] Сервер 115"
-      - "🇺🇸 [WL] Сервер 124"
-      - "🇵🇹 [WL] Сервер 112"
-      - "🇵🇹 [WL] Сервер 98"
-      - "🇵🇹 [WL] Сервер 108"
-      - "🇵🇹 Португалия — Лиссабон ❄️ 📶 🧚 46"
-      - "🇺🇸 [WL] Сервер 153"
-      - "🇺🇸 США — Чикаго ⛄ 📶 🧚 58"
-      - "🇺🇸 [WL] Сервер 57"
-      - "🇺🇸 [WL] Сервер 154"
-      - "🇺🇸 [WL] Сервер 46"
-      - "🇺🇸 США — Чикаго ⛄ 📶 🧚 53"
-      - "🇺🇸 [WL] Сервер 155"
-      - "🇳🇴 [WL] Сервер 158"
-      - "🇸🇰 [WL] Сервер 81"
-      - "🇺🇸 США — Нью-Йорк ⛄ 📶 ✨ 53"
-      - "🇺🇸 [WL] Сервер 9"
-      - "🇺🇸 [WL] Сервер 64"
-      - "🇺🇸 США — Нью-Йорк ⛄ 📶 🧚 52"
-      - "🇭🇺 [WL] Сервер 116"
-      - "🇭🇺 [WL] Сервер 125"
-      - "🇮🇩 [WL] Сервер 101"
-      - "🇮🇩 [WL] Сервер 100"
-      - "🇮🇩 [WL] Сервер 104"
-      - "🇮🇩 [WL] Сервер 106"
-      - "🇮🇩 [WL] Сервер 120"
-      - "🇱🇺 Люксембург ⛄ 📶 🧚 64"
+      - "🇺🇸 США — Чикаго ⛄ 📶 ✨ 53"
+      - "🇺🇸 США — Чикаго ⛄ 📶 ✨ 41"
+      - "🇺🇸 США — Чикаго ⛄ 📶 ✨ 54"
+      - "🇺🇸 [WL] Сервер 77"
+      - "🇳🇴 [WL] Сервер 141"
+      - "🇸🇰 [WL] Сервер 63"
+      - "🇭🇺 [WL] Сервер 132"
+      - "🇭🇺 [WL] Сервер 111"
+      - "🇮🇩 -> 🇸🇬 Сингапур ⛄ 📶 ✨ 27"
+      - "🇮🇩 [WL] Сервер 83"
+      - "🇮🇩 -> 🇸🇬 Сингапур ⛄ 📶 ✨ 27 #2"
+      - "🇮🇩 [WL] Сервер 87"
+      - "🇮🇩 [WL] Сервер 90"
+      - "🇮🇩 -> 🇸🇬 Сингапур ⛄ 📶 ✨ 26"
+      - "🇱🇺 [WL] Сервер 123"
       - "Подписка #LSO© Hy2: 0 [#LSO - #LinSpisokObhod]"
 rules:
   - MATCH,PROXY
