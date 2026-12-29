@@ -1,6 +1,95 @@
 # clash/mihomo subscription
-# 2026-12-29 12:00:59 UTC
+# 2026-12-29 12:15:38 UTC
 proxies:
+  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "46.229.214.66"
+    port: 453
+    uuid: "11b79fbe-3350-45c8-8ce1-c9d159fea374"
+    udp: true
+    tls: true
+    servername: "s2.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "5.23.54.145"
+    port: 459
+    uuid: "1c8bb9c8-1d53-46df-985f-9616ed58afbb"
+    udp: true
+    tls: true
+    servername: "s13.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR] #2"
+    type: "vless"
+    server: "5.23.54.145"
+    port: 453
+    uuid: "8e37f4a1-6e10-4343-a3df-f8370910f676"
+    udp: true
+    tls: true
+    servername: "s13.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
+    type: "vless"
+    server: "46.229.214.66"
+    port: 455
+    uuid: "abc7cb99-684e-4e62-87ba-6b8a388a990c"
+    udp: true
+    tls: true
+    servername: "s2.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
+  - name: "🇹🇷 Turkey | [*CIDR]"
+    type: "vless"
+    server: "160.5.218.165"
+    port: 443
+    uuid: "b46c957d-1603-4070-bb5d-d42799792676"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "acc8aaia95.vortenix-data59.cfd"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR] #2"
+    type: "vless"
+    server: "5.23.54.145"
+    port: 455
+    uuid: "c09ff94f-3572-4d46-ac57-4bf2217edb60"
+    udp: true
+    tls: true
+    servername: "s13.24buratino.ru"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "buratino"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "45.12.19.163"
@@ -22,6 +111,12 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇺🇸 United States | 🌐 | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇺🇸 United States | 🌐 | [*CIDR] #2"
+      - "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
+      - "🇹🇷 Turkey | [*CIDR]"
+      - "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR] #2"
       - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
