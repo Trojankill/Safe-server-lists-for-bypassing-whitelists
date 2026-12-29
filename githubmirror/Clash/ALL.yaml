@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-29 22:30:55 UTC
+# 2026-12-29 22:45:39 UTC
 proxies:
   - name: "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇳🇱 Нидерланды"
     type: "vless"
@@ -2541,22 +2541,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "dev.micro.inventory.v1beta2.InventoryService.ReserveStock"
-  - name: "🇷🇺 Россия БС #463 | TCP 192ms"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
   - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
@@ -2565,7 +2549,23 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR] #2"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -23765,8 +23765,8 @@ proxy-groups:
       - "🇷🇺 Россия БС #262 | TCP 83ms"
       - "🇷🇺 Россия БС #118 | TCP 74ms"
       - "🇺🇸 США БС #43 | TCP 142ms"
-      - "🇷🇺 Россия БС #463 | TCP 192ms"
       - "🇳🇴 Norway [*CIDR]"
+      - "🇳🇴 Norway [*CIDR] #2"
       - "🇫🇮 Финляндия БС #22 | TCP 158ms"
       - "🇺🇸 США БС #36 | TCP 136ms"
       - "AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇭🇺 Венгрия"
