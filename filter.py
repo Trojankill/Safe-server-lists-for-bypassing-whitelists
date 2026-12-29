@@ -173,7 +173,7 @@ SOURCES_CONFIG = [
     {"name": "FILTER-9-BASE64", "url": "https://is.wepogp.gay/bypass-hwid-lock-3z5O6BFAaJQzGlamvtSo?payload=LoWcw85kRd%2BHRAuaIWWTGaHlqIHCzpm8J09GWd0zeNMb%2BUDgv4dboD2VwU438QTP4MnqUeC52Cr1%2BwMypBkx2MV3xDg5XkcrmIUvyHTMqwbOxhOon8lDaA9jMhqghUft"},
     {"name": "FILTER-10", "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt"},
     {"name": "FILTER-11", "url": "https://pozor.bond/sub/ry2627uz9cp7"},
-    {"name": "FILTER-12", "url": "https://pozor.bond/sub/utcwry9vug6k"},
+    {"name": "FILTER-12", "url": "https://raw.githubusercontent.com/terik21/HiddifySubs-VlessKeys/main/main"},
     {"name": "FILTER-13", "url": "https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/alive_bs.txt"},
 ]
 
