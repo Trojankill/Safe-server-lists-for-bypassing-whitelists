@@ -1,26 +1,25 @@
 # clash/mihomo subscription
-# 2026-12-30 20:45:50 UTC
+# 2026-12-30 21:01:02 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇵🇱 Poland | [*CIDR] VK"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "185.86.147.85"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+    servername: "smotrim.ru"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
+      short-id: "a72e90b4"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
+      - "🇵🇱 Poland | [*CIDR] VK"
 rules:
   - MATCH,PROXY
