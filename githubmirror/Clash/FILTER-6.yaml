@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-30 17:01:01 UTC
+# 2026-12-30 17:15:42 UTC
 proxies:
   - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
@@ -16,42 +16,44 @@ proxies:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR]"
+  - name: "🇳🇴 Norway | [*CIDR]"
     type: "vless"
-    server: "anycast-download.msemse.ru"
-    port: 9443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "anycast-download.msemse.ru"
+    servername: "dl.google.com"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY"
-      short-id: "089727d3"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] #2"
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
     type: "vless"
-    server: "anycast-download.msemse.ru"
-    port: 9443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    server: "194.87.144.254"
+    port: 20463
+    uuid: "805d681d-4f05-41eb-a0af-7c37a433505b"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "anycast-download.msemse.ru"
+    servername: "skills.0x.no"
     client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY"
-      short-id: "089727d3"
-    network: "tcp"
+      public-key: "aR89MATaMfe7ijGpzVOnxJew3DRWLxt13OXmdQsKsXU"
+      short-id: "ec8fbc6ab71c3221"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "d82ce242de"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] #2"
+      - "🇳🇴 Norway | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR]"
 rules:
   - MATCH,PROXY
