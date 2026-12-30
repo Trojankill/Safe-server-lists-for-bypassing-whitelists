@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-30 06:45:36 UTC
+# 2026-12-30 07:01:05 UTC
 proxies:
   - name: "🇺🇸 United States — #48"
     type: "vless"
@@ -60,21 +60,6 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇫🇮 Finland — #8"
-    type: "vless"
-    server: "78.159.250.209"
-    port: 443
-    uuid: "7fe96d39-d98a-4bd1-9e40-8b37b721e09f"
-    udp: true
-    tls: true
-    servername: "id.vk.com"
-    client-fingerprint: "safari"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
   - name: "🇺🇸 United States — #53"
     type: "vless"
     server: "47.251.108.158"
@@ -90,7 +75,7 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #42"
+  - name: "🇳🇱 The Netherlands — #43"
     type: "vless"
     server: "185.86.145.82"
     port: 4252
@@ -105,7 +90,7 @@ proxies:
       public-key: "i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0"
       short-id: "02827ef87f4a23c0"
     network: "tcp"
-  - name: "🇬🇧 United Kingdom — #14"
+  - name: "🇬🇧 United Kingdom — #13"
     type: "vless"
     server: "82.202.176.140"
     port: 443
@@ -119,7 +104,39 @@ proxies:
     reality-opts:
       public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
     network: "tcp"
-  - name: "🇫🇷 France — #9"
+  - name: "🇫🇮 Finland — #7"
+    type: "vless"
+    server: "79.174.92.10"
+    port: 443
+    uuid: "e328d380-cfa4-4396-bde8-bba370a64bfb"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "data-1.1984vpn.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI"
+      short-id: "4640a2f00a8b7e02"
+    network: "tcp"
+  - name: "🇩🇪 Germany — #1"
+    type: "vless"
+    server: "95.163.181.40"
+    port: 443
+    uuid: "e5d102d6-f92d-49b3-b76d-aea48eaf8bc8"
+    udp: true
+    tls: true
+    servername: "de1.fashion.beer"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/3e4a1050df8abf5b"
+      headers:
+        Host: "de1.fashion.beer"
+  - name: "🇫🇷 France — #8"
     type: "vless"
     server: "82.202.177.155"
     port: 443
@@ -135,7 +152,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇬🇧 United Kingdom — #19"
+  - name: "🇬🇧 United Kingdom — #18"
     type: "vless"
     server: "82.202.183.10"
     port: 443
@@ -152,7 +169,7 @@ proxies:
       path: "/ws/ek7Qp2mZ"
       headers:
         Host: "cdn.werfad.online"
-  - name: "🇫🇷 France — #10"
+  - name: "🇫🇷 France — #9"
     type: "vless"
     server: "82.202.177.156"
     port: 443
@@ -168,7 +185,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇫🇷 France — #11"
+  - name: "🇫🇷 France — #10"
     type: "vless"
     server: "82.202.180.131"
     port: 443
@@ -192,13 +209,14 @@ proxy-groups:
       - "🇺🇸 United States — #52"
       - "🇳🇱 The Netherlands — #37"
       - "🇳🇱 The Netherlands — #36"
-      - "🇫🇮 Finland — #8"
       - "🇺🇸 United States — #53"
-      - "🇳🇱 The Netherlands — #42"
-      - "🇬🇧 United Kingdom — #14"
+      - "🇳🇱 The Netherlands — #43"
+      - "🇬🇧 United Kingdom — #13"
+      - "🇫🇮 Finland — #7"
+      - "🇩🇪 Germany — #1"
+      - "🇫🇷 France — #8"
+      - "🇬🇧 United Kingdom — #18"
       - "🇫🇷 France — #9"
-      - "🇬🇧 United Kingdom — #19"
       - "🇫🇷 France — #10"
-      - "🇫🇷 France — #11"
 rules:
   - MATCH,PROXY
