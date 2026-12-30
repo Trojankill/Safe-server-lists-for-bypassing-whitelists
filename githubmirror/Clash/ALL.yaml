@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-30 01:15:56 UTC
+# 2026-12-30 01:30:58 UTC
 proxies:
   - name: "AetrisVPN White list ┃ ✅ SNI: storage.yandex.net ┃ 🇳🇱 Нидерланды"
     type: "vless"
@@ -2912,23 +2912,7 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "dev.micro.inventory.v1beta2.InventoryService.ReserveStock"
-  - name: "🇳🇴 Norway [*CIDR]"
-    type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    udp: true
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-  - name: "🇳🇴 Norway [*CIDR] #2"
+  - name: "🇳🇴 Norway | [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -2937,6 +2921,22 @@ proxies:
     tls: true
     servername: "dl.google.com"
     client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇳🇴 Norway [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -5386,6 +5386,21 @@ proxies:
       public-key: "AEPyRVLJtp3jfiGx-pSBtFE7qcM7QNYepSTSEDsybWw"
       short-id: "3267035d8d775dbd"
     network: "tcp"
+  - name: "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "89.19.222.242"
+    port: 443
+    uuid: "47ca4852-2813-41f8-bc08-64e768d353a5"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "musicboss.eu"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I"
+      short-id: "197e9c7abe"
+    network: "tcp"
   - name: "Бесплатный VPN tg:VLESSFORU 🇬🇧"
     type: "vless"
     server: "89.19.222.242"
@@ -6625,6 +6640,23 @@ proxies:
       public-key: "Cn44G7bEPYotNuu6vI4dhT2yriv-CY5gFTnqs2EI8wg"
       short-id: "5cb36291fc5fcdaf"
     network: "tcp"
+  - name: "🌐 Anycast-IP | 🇳🇱 🇺🇸 | [*CIDR]"
+    type: "vless"
+    server: "sprout.sport.sowt2.app"
+    port: 443
+    uuid: "61c48d35-1afe-44fd-a837-4a70e496f18c"
+    udp: true
+    tls: true
+    servername: "sprout.sport.sowt2.app"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/d278a5202ad59252716893c94c3f5a37"
+      headers:
+        Host: "sprout.sport.sowt2.app"
   - name: "🇩🇪 Германия БС #1 | TCP 86ms"
     type: "vless"
     server: "78.17.25.91"
@@ -8301,6 +8333,23 @@ proxies:
       public-key: "kB6YhYZbonyvtLdx3jwkzyNH9JrYhvCsdj8gcVVDHU4"
       short-id: "1bf9037908116e5e"
     network: "tcp"
+  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
+    type: "vless"
+    server: "cdn598.birtix-vids.net"
+    port: 52499
+    uuid: "808681bd-5369-4fa0-ac20-da7f07aa03be"
+    udp: true
+    tls: true
+    servername: "reki67.rullerofthework.tattoo"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/r67ws"
+      headers:
+        Host: "reki67.rullerofthework.tattoo"
   - name: "🇳🇱 [VL] Нидерланды #9426 | РосТуннель t.me/rjsxrd"
     type: "vless"
     server: "89.105.203.216"
@@ -9530,7 +9579,7 @@ proxies:
       path: "/mediansk"
       headers:
         Host: "web.max.vapery.ru"
-  - name: "🇷🇺 Russia | [*CIDR] VK"
+  - name: "🇷🇺 Russia | [*CIDR] VK t.me/rjsxrd"
     type: "vless"
     server: "83.166.236.29"
     port: 443
@@ -13175,6 +13224,51 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "com.amazonaws.kinesis.v2013_12_02.KinesisService.PutRecord"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇺🇸 #3"
+    type: "vless"
+    server: "153.70.232.23"
+    port: 443
+    uuid: "d50399b4-6a8b-4487-8fff-3fe4b95147fd"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "212.192.156.15"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "gPY5v62bwFHwEnFbuvCAyCK9Swb45nmgFBcdjueQxVc"
+      short-id: "ee656523d5d21a54"
+    network: "tcp"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇺🇸 t.me/rjsxrd"
+    type: "vless"
+    server: "153.70.232.23"
+    port: 443
+    uuid: "d50399b4-6a8b-4487-8fff-3fe4b95147fd"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "212.192.156.15"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "gPY5v62bwFHwEnFbuvCAyCK9Swb45nmgFBcdjueQxVc"
+      short-id: "ee656523d5d21a54"
+    network: "tcp"
+  - name: "🇦🇹 [WL/CF] Сервер 96"
+    type: "vless"
+    server: "31.177.109.7"
+    port: 443
+    uuid: "d50399b4-6a8b-4487-8fff-3fe4b95147fd"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "api-as.data-media-social.org"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "D-lJlqG_tR0QSqyKj4KZRImMRfZbhp88loaf8jP0mhc"
+      short-id: "fa78607ee1ded1dd"
+    network: "tcp"
   - name: "🇰🇿 Казахстан БС #6 | TCP 126ms"
     type: "vless"
     server: "109.248.247.169"
@@ -14678,7 +14772,7 @@ proxies:
       path: "/origin/190546791/fetch"
       headers:
         Host: "static.content.blog.systemd.stream"
-  - name: "🇫🇮 Finland | [*CIDR]"
+  - name: "🇫🇮 Finland | [*CIDR] t.me/rjsxrd"
     type: "vless"
     server: "153.80.254.18"
     port: 24368
@@ -14687,7 +14781,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "8a8b78t.fi14.velvetoak.icu"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "S16ocvZdDxI8calUGw-O2j1dsW-qhxNXgcYBwJpfrHo"
@@ -25161,8 +25255,8 @@ proxy-groups:
       - "🇷🇺 Россия БС #233 | TCP 78ms"
       - "🇷🇺 Россия БС #221 | TCP 78ms"
       - "🇺🇸 США БС #7 | TCP 105ms"
+      - "🇳🇴 Norway | [*CIDR]"
       - "🇳🇴 Norway [*CIDR]"
-      - "🇳🇴 Norway [*CIDR] #2"
       - "🇫🇮 Финляндия БС #16 | TCP 119ms"
       - "🇺🇸 США БС #54 | TCP 139ms"
       - "🇰🇿 Казахстан БС #11 | TCP 152ms"
@@ -25325,6 +25419,7 @@ proxy-groups:
       - "🇳🇱 Нидерланды БС #87 | TCP 146ms"
       - "🇩🇪 Германия БС #39 | TCP 119ms"
       - "🇫🇮 Финляндия БС #20 | TCP 149ms"
+      - "🇬🇧 United Kingdom | 🌐 | [*CIDR]"
       - "Бесплатный VPN tg:VLESSFORU 🇬🇧"
       - "🇺🇸 США БС #154 | TCP 223ms"
       - "🇵🇱 Польша БС #5 | TCP 110ms"
@@ -25407,6 +25502,7 @@ proxy-groups:
       - "🇷🇺 Россия БС #225 | TCP 78ms"
       - "🇬🇧 Великобритания БС #36 | TCP 138ms"
       - "🇩🇪 Германия БС #16 | TCP 113ms"
+      - "🌐 Anycast-IP | 🇳🇱 🇺🇸 | [*CIDR]"
       - "🇩🇪 Германия БС #1 | TCP 86ms"
       - "🇷🇺 Россия БС #45 | TCP 70ms"
       - "🇷🇺 Россия БС #495 | TCP 140ms"
@@ -25518,6 +25614,7 @@ proxy-groups:
       - "🇷🇺 Россия БС #172 | TCP 76ms"
       - "🇩🇪 Германия БС #31 | TCP 117ms"
       - "🇺🇸 [VL] США #5691 | РосТуннель t.me/rjsxrd"
+      - "🇳🇱 The Netherlands | [*CIDR] VK"
       - "🇳🇱 [VL] Нидерланды #9426 | РосТуннель t.me/rjsxrd"
       - "🇷🇺 Россия БС #269 | TCP 80ms"
       - "🇷🇺 Россия БС #53 | TCP 71ms"
@@ -25599,7 +25696,7 @@ proxy-groups:
       - "🇺🇸 [VL] США #584 | РосТуннель t.me/rjsxrd"
       - "🇩🇪 Германия БС #57 | TCP 125ms"
       - "🇷🇺 Россия БС #128 | TCP 74ms"
-      - "🇷🇺 Russia | [*CIDR] VK"
+      - "🇷🇺 Russia | [*CIDR] VK t.me/rjsxrd"
       - "🇷🇺 Россия #2 | 110ms | 29.8 Mbps"
       - "🇬🇧 Великобритания БС #43 | TCP 149ms"
       - "🇷🇺 Россия БС #169 | TCP 76ms"
@@ -25838,6 +25935,9 @@ proxy-groups:
       - "🌐 XX БС #34 | TCP 110ms"
       - "🇷🇺 Россия БС #366 | TCP 94ms"
       - "🇳🇱 Нидерланды БС #72 | TCP 132ms"
+      - "Бесплатный VPN tg:VLESSFORU 🇺🇸 #3"
+      - "Бесплатный VPN tg:VLESSFORU 🇺🇸 t.me/rjsxrd"
+      - "🇦🇹 [WL/CF] Сервер 96"
       - "🇰🇿 Казахстан БС #6 | TCP 126ms"
       - "🇷🇺 Россия БС #264 | TCP 80ms"
       - "🇪🇪 Эстония БС #2 | TCP 108ms"
@@ -25937,7 +26037,7 @@ proxy-groups:
       - "🇺🇸 США БС #333 | TCP 276ms"
       - "🇷🇺 Россия БС #102 | TCP 73ms"
       - "🇷🇺 Россия БС #118 | TCP 74ms"
-      - "🇫🇮 Finland | [*CIDR]"
+      - "🇫🇮 Finland | [*CIDR] t.me/rjsxrd"
       - "🇫🇮 Финляндия #9 | 177ms | 26.5 Mbps"
       - "🇸🇪 Швеция #8 | 148ms | 30.2 Mbps"
       - "🇺🇸 США БС #95 | TCP 197ms"
