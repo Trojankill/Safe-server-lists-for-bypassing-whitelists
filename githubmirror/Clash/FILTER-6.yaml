@@ -1,22 +1,21 @@
 # clash/mihomo subscription
-# 2026-12-30 11:31:11 UTC
+# 2026-12-30 11:45:42 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇮🇹 Italy | [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "104.171.133.240"
+    port: 443
+    uuid: "1c14050b-97f4-405d-84d5-30cac6adafa3"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+    servername: "altast.ru"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+      public-key: "oH8c9it_hgU6S8MVI1iRxYL9YftK0XnKzhBL-xO86Qw"
+      short-id: "72801c538d1d8d"
+    network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "89.223.6.151"
@@ -34,9 +33,9 @@ proxies:
       path: "/nolags"
       headers:
         Host: "bellachao.nolags.pw"
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
     type: "vless"
-    server: "196.240.125.202"
+    server: "gol.vmagnum.win"
     port: 8443
     uuid: "7bfb92ce-640a-409b-b635-ac3ba2b33126"
     udp: true
@@ -45,51 +44,15 @@ proxies:
     servername: "api-v2.wezen.stream"
     alpn:
       - "h2"
-    client-fingerprint: "firefox"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "tcp"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "31.207.77.90"
-    port: 8443
-    uuid: "cc762291-9400-426b-893d-c946555e8686"
-    udp: true
-    tls: true
-    servername: "sub2.veylr.org"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "veylr.org"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
-    type: "vless"
-    server: "45.146.165.107"
-    port: 443
-    uuid: "cc762291-9400-426b-893d-c946555e8686"
-    udp: true
-    tls: true
-    servername: "sub.veylr.org"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/updates"
-      headers:
-        Host: "veylr.org"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
+      - "🇮🇹 Italy | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
+      - "🇳🇱 The Netherlands | [*CIDR]"
 rules:
   - MATCH,PROXY
