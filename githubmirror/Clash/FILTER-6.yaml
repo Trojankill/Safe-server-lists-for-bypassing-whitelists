@@ -1,58 +1,25 @@
 # clash/mihomo subscription
-# 2026-12-30 12:45:38 UTC
+# 2026-12-30 13:01:04 UTC
 proxies:
-  - name: "🇮🇹 Italy | [*CIDR]"
+  - name: "🇳🇱 The Netherlands | 🌐 [*CIDR] VK"
     type: "vless"
-    server: "104.171.133.240"
-    port: 443
-    uuid: "1c14050b-97f4-405d-84d5-30cac6adafa3"
+    server: "node-250-bb3.whitenw.net"
+    port: 4443
+    uuid: "01859903-3904-4787-8390-31b47dc2d7b9"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "altast.ru"
-    client-fingerprint: "android"
+    servername: "yandex.ru"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
-      public-key: "oH8c9it_hgU6S8MVI1iRxYL9YftK0XnKzhBL-xO86Qw"
-      short-id: "72801c538d1d8d"
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "vless"
-    server: "89.223.6.151"
-    port: 8443
-    uuid: "2fda6823-0858-41ea-8e0f-379ba64c81a5"
-    udp: true
-    tls: true
-    servername: "bellachao.nolags.pw"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/nolags"
-      headers:
-        Host: "bellachao.nolags.pw"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
-    type: "vless"
-    server: "gol.vmagnum.win"
-    port: 8443
-    uuid: "7bfb92ce-640a-409b-b635-ac3ba2b33126"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "api-v2.wezen.stream"
-    alpn:
-      - "h2"
-    client-fingerprint: "android"
-    skip-cert-verify: false
+      public-key: "i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0"
+      short-id: "02827ef87f4a23c0"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇮🇹 Italy | [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇳🇱 The Netherlands | 🌐 [*CIDR] VK"
 rules:
   - MATCH,PROXY
