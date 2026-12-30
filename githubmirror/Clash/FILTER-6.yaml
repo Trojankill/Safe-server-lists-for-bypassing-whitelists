@@ -1,25 +1,73 @@
 # clash/mihomo subscription
-# 2026-12-30 14:15:40 UTC
+# 2026-12-30 14:30:53 UTC
 proxies:
-  - name: "🇳🇱 The Netherlands | 🌐 [*CIDR] VK"
+  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
-    server: "node-250-bb3.whitenw.net"
-    port: 4443
-    uuid: "01859903-3904-4787-8390-31b47dc2d7b9"
+    server: "185.86.147.85"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "yandex.ru"
-    client-fingerprint: "qq"
+    servername: "smotrim.ru"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
-      public-key: "i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0"
-      short-id: "02827ef87f4a23c0"
+      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
+      short-id: "a72e90b4"
+    network: "tcp"
+  - name: "🇳🇴 Norway [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "safari"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇪🇸 Spain | [*CIDR]"
+    type: "vless"
+    server: "188.225.62.37"
+    port: 443
+    uuid: "f1cdc512-1061-4f94-86f7-cac1870f5b9b"
+    udp: true
+    tls: true
+    servername: "xcterm.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "xcterm.de"
+  - name: "🇳🇱 The Netherlands [*CIDR]"
+    type: "vless"
+    server: "195.80.51.219"
+    port: 443
+    uuid: "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6"
+    udp: true
+    tls: true
+    servername: "195.80.51.219"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
+      short-id: "db04ce8bdb8900f1"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇱 The Netherlands | 🌐 [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
+      - "🇳🇴 Norway [*CIDR]"
+      - "🇪🇸 Spain | [*CIDR]"
+      - "🇳🇱 The Netherlands [*CIDR]"
 rules:
   - MATCH,PROXY
