@@ -1,22 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-30 10:01:00 UTC
+# 2026-12-30 10:15:41 UTC
 proxies:
-  - name: "🇺🇸 United States [*CIDR]"
-    type: "vless"
-    server: "72.56.245.229"
-    port: 443
-    uuid: "22f49446-e983-4e3d-b1b9-684dd4b2907c"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "shot.beryzaryad.ru"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "PDuq6NlDigkL4FRDNK8S3fd_BUkbDR1uC434F6zGGRk"
-      short-id: "ae749a470dff38fe"
-    network: "tcp"
-  - name: "🇳🇴 Norway | [*CIDR]"
+  - name: "🇳🇴 Norway [*CIDR]"
     type: "vless"
     server: "176.108.243.97"
     port: 9881
@@ -24,7 +9,7 @@ proxies:
     udp: true
     tls: true
     servername: "dl.google.com"
-    client-fingerprint: "android"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
@@ -49,60 +34,62 @@ proxies:
       path: "/nolags"
       headers:
         Host: "bellachao.nolags.pw"
-  - name: "🇸🇪 Sweden | [*CIDR] VK"
+  - name: "🇳🇱 The Netherlands [*CIDR] #2"
     type: "vless"
-    server: "rfsdfds.whitenw.net"
-    port: 49344
-    uuid: "7c1d6961-f191-4822-b040-cfda3561ab15"
+    server: "196.240.125.202"
+    port: 8443
+    uuid: "7bfb92ce-640a-409b-b635-ac3ba2b33126"
     udp: true
     tls: true
-    servername: "img.fastconvertor.top"
+    flow: "xtls-rprx-vision"
+    servername: "api-v2.wezen.stream"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+    type: "vless"
+    server: "31.207.77.90"
+    port: 8443
+    uuid: "cc762291-9400-426b-893d-c946555e8686"
+    udp: true
+    tls: true
+    servername: "sub2.veylr.org"
     alpn:
       - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "tcp"
-  - name: "🇬🇧 United Kingdom | 🌐 [*CIDR]"
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/events"
+      headers:
+        Host: "veylr.org"
+  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
     type: "vless"
-    server: "212.92.101.37"
+    server: "45.146.165.107"
     port: 443
-    uuid: "a844204b-1151-49e4-961b-eb95efc2eb03"
+    uuid: "cc762291-9400-426b-893d-c946555e8686"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "total.stream-book.com"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
-      short-id: "0d44312db16a14db"
-    network: "tcp"
-  - name: "🇬🇧 United Kingdom | 🌐 [*CIDR] #2"
-    type: "vless"
-    server: "82.202.183.10"
-    port: 443
-    uuid: "e680b3db-0157-46b3-a85e-de7a8c58f781"
-    udp: true
-    tls: true
-    servername: "cdn.werfad.online"
+    servername: "sub.veylr.org"
     alpn:
       - "http/1.1"
-    client-fingerprint: "firefox"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
-      path: "/ws/ek7Qp2mZ"
+      path: "/api/v2/updates"
       headers:
-        Host: "cdn.werfad.online"
+        Host: "veylr.org"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States [*CIDR]"
-      - "🇳🇴 Norway | [*CIDR]"
+      - "🇳🇴 Norway [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇸🇪 Sweden | [*CIDR] VK"
-      - "🇬🇧 United Kingdom | 🌐 [*CIDR]"
-      - "🇬🇧 United Kingdom | 🌐 [*CIDR] #2"
+      - "🇳🇱 The Netherlands [*CIDR] #2"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #2"
 rules:
   - MATCH,PROXY
