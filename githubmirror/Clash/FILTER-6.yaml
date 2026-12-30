@@ -1,22 +1,36 @@
 # clash/mihomo subscription
-# 2026-12-30 07:01:05 UTC
+# 2026-12-30 07:15:39 UTC
 proxies:
-  - name: "🇳🇴 Norway [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
-    server: "176.108.243.97"
-    port: 9881
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    server: "138.16.249.50"
+    port: 443
+    uuid: "22f49446-e983-4e3d-b1b9-684dd4b2907c"
     udp: true
     tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+    servername: "clip.buzz-client.ru"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
+      public-key: "3J4Ahv49OwSDK4ptEc4MstzykfunO_XCCzqSXD7PaiI"
+      short-id: "e1fb85587e099d6b"
+    network: "tcp"
+  - name: "🇺🇸 United States [*CIDR]"
+    type: "vless"
+    server: "72.56.245.229"
+    port: 443
+    uuid: "22f49446-e983-4e3d-b1b9-684dd4b2907c"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "shot.beryzaryad.ru"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "PDuq6NlDigkL4FRDNK8S3fd_BUkbDR1uC434F6zGGRk"
+      short-id: "ae749a470dff38fe"
+    network: "tcp"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "89.223.6.151"
@@ -27,31 +41,45 @@ proxies:
     servername: "bellachao.nolags.pw"
     alpn:
       - "http/1.1"
-    client-fingerprint: "edge"
+    client-fingerprint: "android"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/nolags"
       headers:
         Host: "bellachao.nolags.pw"
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇫🇮 | [*CIDR]"
     type: "vless"
-    server: "31.207.77.90"
-    port: 8443
-    uuid: "cc762291-9400-426b-893d-c946555e8686"
+    server: "176.108.246.235"
+    port: 2443
+    uuid: "56eefeb6-cbb2-4f38-8074-635a9d921d8b"
     udp: true
     tls: true
-    servername: "sub2.veylr.org"
-    alpn:
-      - "http/1.1"
+    servername: "ru-cdn.cdn-ozon.icu"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
+      short-id: "ab90218fde328913"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-service"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇫🇮 | [*CIDR] #2"
+    type: "vless"
+    server: "176.108.246.235"
+    port: 443
+    uuid: "56eefeb6-cbb2-4f38-8074-635a9d921d8b"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "ru-cdn.cdn-ozon.icu"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "veylr.org"
-  - name: "🇩🇪 Germany | [*CIDR]"
+    reality-opts:
+      public-key: "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs"
+      short-id: "ad0cb77acd87a7ca"
+    network: "tcp"
+  - name: "🇩🇪 Germany [*CIDR] #2"
     type: "vless"
     server: "45.146.165.107"
     port: 443
@@ -61,28 +89,30 @@ proxies:
     servername: "sub.veylr.org"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
       path: "/api/v2/updates"
       headers:
         Host: "veylr.org"
-  - name: "🇵🇱 Poland | [*CIDR] VK"
+  - name: "🇩🇪 Germany | [*CIDR] VK"
     type: "vless"
-    server: "cdn603.birtix-vids.net"
-    port: 21654
-    uuid: "d8525e17-45cd-43ca-9f3f-186c613f078a"
+    server: "95.163.181.40"
+    port: 443
+    uuid: "e5d102d6-f92d-49b3-b76d-aea48eaf8bc8"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cdn.malibrus.ru"
-    client-fingerprint: "android"
+    servername: "de1.fashion.beer"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "Os7KvGEROI4M-6DEMAlnmd_oHaoLFlDzpuBmmHock2A"
-      short-id: "ffc2987c03ff2cc7"
-    network: "tcp"
+    network: "ws"
+    ws-opts:
+      path: "/3e4a1050df8abf5b"
+      headers:
+        Host: "de1.fashion.beer"
   - name: "🇬🇧 United Kingdom | 🌐 [*CIDR]"
     type: "vless"
     server: "82.202.183.10"
@@ -93,7 +123,7 @@ proxies:
     servername: "cdn.werfad.online"
     alpn:
       - "http/1.1"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -104,11 +134,13 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇴 Norway [*CIDR]"
+      - "🇩🇪 Germany [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🇵🇱 Poland | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇩🇪 🇫🇮 | [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 🇫🇮 | [*CIDR] #2"
+      - "🇩🇪 Germany [*CIDR] #2"
+      - "🇩🇪 Germany | [*CIDR] VK"
       - "🇬🇧 United Kingdom | 🌐 [*CIDR]"
 rules:
   - MATCH,PROXY
