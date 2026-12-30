@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-30 10:45:38 UTC
+# 2026-12-30 11:01:02 UTC
 proxies:
-  - name: "🇺🇸 United States — #11"
+  - name: "🇺🇸 United States — #16"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,21 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #15"
+  - name: "🇪🇸 Spain — #7"
+    type: "vless"
+    server: "46.243.233.48"
+    port: 443
+    uuid: "180cd345-0b25-4fb4-9d51-a7b9f65a9b03"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "sq8.vingrod.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "4Wb2F1Ac28Vk5rr_iwh9rH8PNgpQKBvObwK32OMPnEA"
+    network: "tcp"
+  - name: "🇺🇸 United States — #20"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -30,7 +44,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #6"
+  - name: "🇳🇱 The Netherlands — #11"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +59,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #5"
+  - name: "🇳🇱 The Netherlands — #10"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -60,7 +74,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇺🇸 United States — #16"
+  - name: "🇺🇸 United States — #21"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -75,7 +89,7 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
-  - name: "🇫🇷 France — #4"
+  - name: "🇫🇷 France — #9"
     type: "vless"
     server: "82.202.177.155"
     port: 443
@@ -95,11 +109,12 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #11"
-      - "🇺🇸 United States — #15"
-      - "🇳🇱 The Netherlands — #6"
-      - "🇳🇱 The Netherlands — #5"
       - "🇺🇸 United States — #16"
-      - "🇫🇷 France — #4"
+      - "🇪🇸 Spain — #7"
+      - "🇺🇸 United States — #20"
+      - "🇳🇱 The Netherlands — #11"
+      - "🇳🇱 The Netherlands — #10"
+      - "🇺🇸 United States — #21"
+      - "🇫🇷 France — #9"
 rules:
   - MATCH,PROXY
