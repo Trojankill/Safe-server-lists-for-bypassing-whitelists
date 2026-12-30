@@ -1,21 +1,6 @@
 # clash/mihomo subscription
-# 2026-12-30 08:30:52 UTC
+# 2026-12-30 08:45:44 UTC
 proxies:
-  - name: "🇩🇪 Germany [*CIDR]"
-    type: "vless"
-    server: "138.16.249.50"
-    port: 443
-    uuid: "22f49446-e983-4e3d-b1b9-684dd4b2907c"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "clip.buzz-client.ru"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "3J4Ahv49OwSDK4ptEc4MstzykfunO_XCCzqSXD7PaiI"
-      short-id: "e1fb85587e099d6b"
-    network: "tcp"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "72.56.245.229"
@@ -31,6 +16,22 @@ proxies:
       public-key: "PDuq6NlDigkL4FRDNK8S3fd_BUkbDR1uC434F6zGGRk"
       short-id: "ae749a470dff38fe"
     network: "tcp"
+  - name: "🇳🇴 Norway | [*CIDR]"
+    type: "vless"
+    server: "176.108.243.97"
+    port: 9881
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "89.223.6.151"
@@ -48,72 +49,35 @@ proxies:
       path: "/nolags"
       headers:
         Host: "bellachao.nolags.pw"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇫🇮 | [*CIDR]"
+  - name: "🇸🇪 Sweden | [*CIDR] VK"
     type: "vless"
-    server: "176.108.246.235"
-    port: 2443
-    uuid: "56eefeb6-cbb2-4f38-8074-635a9d921d8b"
+    server: "rfsdfds.whitenw.net"
+    port: 49344
+    uuid: "7c1d6961-f191-4822-b040-cfda3561ab15"
     udp: true
     tls: true
-    servername: "ru-cdn.cdn-ozon.icu"
+    servername: "img.fastconvertor.top"
+    alpn:
+      - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
-      short-id: "ab90218fde328913"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc-service"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇫🇮 | [*CIDR] #2"
+    network: "tcp"
+  - name: "🇬🇧 United Kingdom | 🌐 [*CIDR]"
     type: "vless"
-    server: "176.108.246.235"
+    server: "212.92.101.37"
     port: 443
-    uuid: "56eefeb6-cbb2-4f38-8074-635a9d921d8b"
+    uuid: "a844204b-1151-49e4-961b-eb95efc2eb03"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "ru-cdn.cdn-ozon.icu"
-    client-fingerprint: "chrome"
+    servername: "total.stream-book.com"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
-      public-key: "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs"
-      short-id: "ad0cb77acd87a7ca"
+      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
+      short-id: "0d44312db16a14db"
     network: "tcp"
-  - name: "🇩🇪 Germany [*CIDR] #2"
-    type: "vless"
-    server: "45.146.165.107"
-    port: 443
-    uuid: "cc762291-9400-426b-893d-c946555e8686"
-    udp: true
-    tls: true
-    servername: "sub.veylr.org"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "safari"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/api/v2/updates"
-      headers:
-        Host: "veylr.org"
-  - name: "🇩🇪 Germany | [*CIDR] VK"
-    type: "vless"
-    server: "95.163.181.40"
-    port: 443
-    uuid: "e5d102d6-f92d-49b3-b76d-aea48eaf8bc8"
-    udp: true
-    tls: true
-    servername: "de1.fashion.beer"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/3e4a1050df8abf5b"
-      headers:
-        Host: "de1.fashion.beer"
-  - name: "🇬🇧 United Kingdom | 🌐 [*CIDR]"
+  - name: "🇬🇧 United Kingdom | 🌐 [*CIDR] #2"
     type: "vless"
     server: "82.202.183.10"
     port: 443
@@ -123,7 +87,7 @@ proxies:
     servername: "cdn.werfad.online"
     alpn:
       - "http/1.1"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -134,13 +98,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇩🇪 Germany [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
+      - "🇳🇴 Norway | [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🌐 Anycast-IP | 🇩🇪 🇫🇮 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇩🇪 🇫🇮 | [*CIDR] #2"
-      - "🇩🇪 Germany [*CIDR] #2"
-      - "🇩🇪 Germany | [*CIDR] VK"
+      - "🇸🇪 Sweden | [*CIDR] VK"
       - "🇬🇧 United Kingdom | 🌐 [*CIDR]"
+      - "🇬🇧 United Kingdom | 🌐 [*CIDR] #2"
 rules:
   - MATCH,PROXY
