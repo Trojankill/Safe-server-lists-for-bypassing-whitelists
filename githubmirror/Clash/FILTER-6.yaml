@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-31 01:00:59 UTC
+# 2026-12-31 01:15:52 UTC
 proxies:
   - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
@@ -10,46 +10,47 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🇸🇪 Sweden | 🌐 | [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "212.60.23.82"
+    server: "jjqtnnm.asldhdasc.co.uk"
     port: 443
-    uuid: "8bcde260-3c5e-4321-9393-6538f299cb0e"
+    uuid: "3fba5b81-980f-4f0c-b047-40c5c812396a"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "212.60.23.82"
-    client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "hqFk8l_iXDlFtLmkXf8YwBDMl_2Ih1sJTfa0t8fqzWw"
-      short-id: "61c81e35195e67c1"
-    network: "tcp"
-  - name: "🇷🇺 Russia | [*CIDR]"
-    type: "vless"
-    server: "188.68.220.111"
-    port: 443
-    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
-    udp: true
-    tls: true
-    servername: "ru1.node.aleque.net"
+    servername: "kq5571e305.b-cdn.net"
     alpn:
-      - "h2"
       - "http/1.1"
     client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
-      path: "/rw"
+      path: "/50995cb4618e"
       headers:
-        Host: "ru1.node.aleque.net"
-  - name: "🇺🇸 United States | [*CIDR]"
+        Host: "kq5571e305.b-cdn.net"
+  - name: "🇳🇱 The Netherlands | [*CIDR]"
+    type: "vless"
+    server: "ncdxnvf.asldhdasc.co.uk"
+    port: 443
+    uuid: "3fba5b81-980f-4f0c-b047-40c5c812396a"
+    udp: true
+    tls: true
+    servername: "kq4a5ccf10.b-cdn.net"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/f93c3aee26e1"
+      headers:
+        Host: "kq4a5ccf10.b-cdn.net"
+  - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "37.233.80.106"
     port: 443
@@ -72,8 +73,8 @@ proxy-groups:
     type: select
     proxies:
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
-      - "🇸🇪 Sweden | 🌐 | [*CIDR]"
-      - "🇷🇺 Russia | [*CIDR]"
-      - "🇺🇸 United States | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
+      - "🇳🇱 The Netherlands | [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
 rules:
   - MATCH,PROXY
