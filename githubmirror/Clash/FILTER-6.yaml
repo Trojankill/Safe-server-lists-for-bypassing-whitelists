@@ -1,25 +1,41 @@
 # clash/mihomo subscription
-# 2026-12-31 13:45:32 UTC
+# 2026-12-31 14:01:04 UTC
 proxies:
-  - name: "🇵🇱 Poland | 🌐 | [*CIDR]"
+  - name: "🇵🇱 Poland | [*CIDR] VK"
     type: "vless"
-    server: "103.71.20.99"
-    port: 443
-    uuid: "a4256f93-bffe-43e0-81ee-58139264e67f"
+    server: "185.86.147.85"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "ru1.amanservice.online"
-    client-fingerprint: "chrome"
+    servername: "smotrim.ru"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
-      public-key: "JFQU5zIlnsFdnl5aKqugm0rFy0ddM89GLrOh9VQ4Dhc"
-      short-id: "d1d23c4137d41d81"
+      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
+      short-id: "a72e90b4"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
+    type: "vless"
+    server: "fsdfgdfgr3.whitenw.net"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "smotrim.ru"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
+      short-id: "a72e90b4"
     network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇵🇱 Poland | 🌐 | [*CIDR]"
+      - "🇵🇱 Poland | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
 rules:
   - MATCH,PROXY
