@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-30 23:45:55 UTC
+# 2026-12-31 00:01:03 UTC
 proxies:
   - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
@@ -10,112 +10,70 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "android"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+  - name: "🇸🇪 Sweden | 🌐 | [*CIDR]"
     type: "vless"
-    server: "46.229.214.66"
-    port: 453
-    uuid: "11b79fbe-3350-45c8-8ce1-c9d159fea374"
+    server: "212.60.23.82"
+    port: 443
+    uuid: "8bcde260-3c5e-4321-9393-6538f299cb0e"
     udp: true
     tls: true
-    servername: "s2.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    servername: "212.60.23.82"
+    client-fingerprint: "edge"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🌐 Anycast-IP | 🇳🇱 [*CIDR]"
+    reality-opts:
+      public-key: "hqFk8l_iXDlFtLmkXf8YwBDMl_2Ih1sJTfa0t8fqzWw"
+      short-id: "61c81e35195e67c1"
+    network: "tcp"
+  - name: "🇷🇺 Russia | [*CIDR]"
     type: "vless"
-    server: "5.23.54.145"
-    port: 459
-    uuid: "1c8bb9c8-1d53-46df-985f-9616ed58afbb"
+    server: "188.68.220.111"
+    port: 443
+    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
     udp: true
     tls: true
-    servername: "s13.24buratino.ru"
+    servername: "ru1.node.aleque.net"
     alpn:
       - "h2"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🇺🇸 United States | 🌐 | [*CIDR] #2"
-    type: "vless"
-    server: "5.23.54.145"
-    port: 453
-    uuid: "8e37f4a1-6e10-4343-a3df-f8370910f676"
-    udp: true
-    tls: true
-    servername: "s13.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
-    type: "vless"
-    server: "46.229.214.66"
-    port: 455
-    uuid: "abc7cb99-684e-4e62-87ba-6b8a388a990c"
-    udp: true
-    tls: true
-    servername: "s2.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]"
-    type: "vless"
-    server: "5.23.54.145"
-    port: 455
-    uuid: "c09ff94f-3572-4d46-ac57-4bf2217edb60"
-    udp: true
-    tls: true
-    servername: "s13.24buratino.ru"
-    alpn:
-      - "h2"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
-  - name: "🇳🇱 The Netherlands [*CIDR]"
-    type: "vless"
-    server: "83.147.246.101"
-    port: 459
-    uuid: "e18b43e0-a21e-429d-9ad1-2f03a45c7bcc"
-    udp: true
-    tls: true
-    servername: "s3.24buratino.ru"
-    alpn:
-      - "h2"
+      - "http/1.1"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "buratino"
+    network: "ws"
+    ws-opts:
+      path: "/rw"
+      headers:
+        Host: "ru1.node.aleque.net"
+  - name: "🇺🇸 United States | [*CIDR]"
+    type: "vless"
+    server: "37.233.80.106"
+    port: 443
+    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+    udp: true
+    tls: true
+    servername: "us.node.aleque-cdn.net"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/entry/aleque/us"
+      headers:
+        Host: "us.node.aleque-cdn.net"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
-      - "🇺🇸 United States | 🌐 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇳🇱 [*CIDR]"
-      - "🇺🇸 United States | 🌐 | [*CIDR] #2"
-      - "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]"
-      - "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR]"
+      - "🇸🇪 Sweden | 🌐 | [*CIDR]"
+      - "🇷🇺 Russia | [*CIDR]"
+      - "🇺🇸 United States | [*CIDR]"
 rules:
   - MATCH,PROXY
