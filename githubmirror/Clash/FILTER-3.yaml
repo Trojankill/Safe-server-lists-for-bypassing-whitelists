@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-31 14:45:37 UTC
+# 2026-12-31 15:01:03 UTC
 proxies:
-  - name: "🇺🇸 United States — #8"
+  - name: "🇺🇸 United States — #9"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #12"
+  - name: "🇺🇸 United States — #13"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -60,7 +60,22 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇺🇸 United States — #13"
+  - name: "🇩🇪 Germany — #1"
+    type: "vless"
+    server: "31.177.111.143"
+    port: 8460
+    uuid: "8ab59fdd-12fb-4765-86c9-14b7276c2cfd"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "elm-lane.packgauss.com"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "kSIilwzhpjVBaAGcUlK9OAK34YWM_optPyYIq3F1Tx8"
+      short-id: "e7641e405610e79d"
+    network: "tcp"
+  - name: "🇺🇸 United States — #14"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -79,10 +94,11 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #8"
-      - "🇺🇸 United States — #12"
+      - "🇺🇸 United States — #9"
+      - "🇺🇸 United States — #13"
       - "🇳🇱 The Netherlands — #3"
       - "🇳🇱 The Netherlands — #2"
-      - "🇺🇸 United States — #13"
+      - "🇩🇪 Germany — #1"
+      - "🇺🇸 United States — #14"
 rules:
   - MATCH,PROXY
