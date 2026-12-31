@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-31 22:30:48 UTC
+# 2026-12-31 22:45:36 UTC
 proxies:
   - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
@@ -10,11 +10,55 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "android"
+    client-fingerprint: "firefox"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK"
+    type: "vless"
+    server: "fsdfgdfgr3.whitenw.net"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "smotrim.ru"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
+      short-id: "a72e90b4"
+    network: "tcp"
+  - name: "🇺🇸 United States | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "213.171.28.64"
+    port: 8443
+    uuid: "34940132-308c-0122-8542-8d19e663ab9f"
+    udp: true
+    tls: true
+    servername: "x5club.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU"
+      short-id: "187eea0acfb7f778"
+    network: "tcp"
+  - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR] VK"
+    type: "vless"
+    server: "sub-edge-11-1g.xrent.cloud"
+    port: 10451
+    uuid: "9dfb0711-9a1b-47c7-af00-1b8260e79886"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk"
+      short-id: "5d83969d9d73dcbe"
     network: "tcp"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
@@ -34,7 +78,22 @@ proxies:
       path: "/entry/aleque/ro"
       headers:
         Host: "ro.node.aleque-cdn.net"
-  - name: "🇪🇪 Estonia | 🌐 | [*CIDR]"
+  - name: "🇵🇱 Poland | 🌐 | [*CIDR]"
+    type: "vless"
+    server: "31.129.104.59"
+    port: 443
+    uuid: "ce14d2ec-fc18-4a8e-a541-c28e6a16a73d"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "create.xmove-play.top"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "0phLeyqBMIpK2Z9I4DaU-twxiDy5mb3EOYz9jK46XSo"
+      short-id: "ef067d94ef1a104b"
+    network: "tcp"
+  - name: "🇪🇪 Estonia | 🌐 [*CIDR]"
     type: "vless"
     server: "37.233.80.178"
     port: 3443
@@ -57,7 +116,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "admin.o3t.ru"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "IsDi4aJ4kZQYpT7DxBGP1gluEyaFgPUz-6uGqLOZowc"
@@ -78,6 +137,14 @@ proxies:
     network: "tcp"
   - name: "🇵🇱 Poland [*CIDR]"
     type: "hysteria2"
+    server: "109.107.189.78"
+    port: 443
+    password: "cba11bd8-5b5f-436b-a006-3df053b31a83"
+    udp: true
+    sni: "arena-pl.lalibobi.online"
+    skip-cert-verify: false
+  - name: "🇵🇱 Poland [*CIDR] #2"
+    type: "hysteria2"
     server: "arena-pl.lalibobi.online"
     port: 443
     password: "cba11bd8-5b5f-436b-a006-3df053b31a83"
@@ -89,10 +156,15 @@ proxy-groups:
     type: select
     proxies:
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK"
+      - "🇺🇸 United States | 🌐 | [*CIDR]"
+      - "🇳🇱 The Netherlands | 🌐 | [*CIDR] VK"
       - "🇺🇸 United States [*CIDR]"
-      - "🇪🇪 Estonia | 🌐 | [*CIDR]"
+      - "🇵🇱 Poland | 🌐 | [*CIDR]"
+      - "🇪🇪 Estonia | 🌐 [*CIDR]"
       - "🌐 Anycast-IP | 🇪🇸 🇵🇱 | [*CIDR] VK"
       - "🇳🇱 The Netherlands | [*CIDR] VK"
       - "🇵🇱 Poland [*CIDR]"
+      - "🇵🇱 Poland [*CIDR] #2"
 rules:
   - MATCH,PROXY
