@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-31 18:00:59 UTC
+# 2026-12-31 18:15:43 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
+  - name: "🇵🇱 Poland | [*CIDR] VK"
     type: "vless"
     server: "185.86.147.85"
     port: 9443
@@ -16,36 +16,6 @@ proxies:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🇵🇱 Poland | [*CIDR] VK"
-    type: "vless"
-    server: "fsdfgdfgr3.whitenw.net"
-    port: 9443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "smotrim.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
-      short-id: "a72e90b4"
-    network: "tcp"
-  - name: "🇦🇺 Australia | 🌐 [*CIDR]"
-    type: "vless"
-    server: "176.124.212.248"
-    port: 443
-    uuid: "3fd8ec9c-c8a6-406f-a891-01f7c719ec4f"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "my.selectel.ru"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "JUOFeYew-KyBeoZesAYSLl0a351gKa08x6eHRi0JCms"
-      short-id: "ac4d33451cb31e0d"
-    network: "tcp"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "81.163.26.47"
@@ -57,7 +27,7 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-    client-fingerprint: "qq"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -68,9 +38,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
       - "🇵🇱 Poland | [*CIDR] VK"
-      - "🇦🇺 Australia | 🌐 [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
 rules:
   - MATCH,PROXY
