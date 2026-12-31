@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2026-12-31 22:45:36 UTC
+# 2026-12-31 23:01:01 UTC
 proxies:
-  - name: "🇺🇸 United States — #8"
+  - name: "🇺🇸 United States — #11"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #12"
+  - name: "🇺🇸 United States — #15"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -30,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #3"
+  - name: "🇳🇱 The Netherlands — #6"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #2"
+  - name: "🇳🇱 The Netherlands — #5"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -60,7 +60,37 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇺🇸 United States — #13"
+  - name: "🇩🇪 Germany — #1"
+    type: "vless"
+    server: "178.248.232.105"
+    port: 55443
+    uuid: "6be6333c-476d-4eca-bc1b-50f17d80b7c6"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "rutube.ru"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo"
+      short-id: "228c1a2e913d1f05"
+    network: "tcp"
+  - name: "🇩🇪 Germany — #2"
+    type: "vless"
+    server: "178.248.232.105"
+    port: 55443
+    uuid: "89f55644-6d2c-4e65-8cab-ff72f2d78746"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "rutube.ru"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo"
+      short-id: "228c1a2e913d1f05"
+    network: "tcp"
+  - name: "🇺🇸 United States — #16"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -75,14 +105,32 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
     network: "tcp"
+  - name: "🇫🇮 Finland — #4"
+    type: "vless"
+    server: "79.174.92.10"
+    port: 443
+    uuid: "e328d380-cfa4-4396-bde8-bba370a64bfb"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "data-1.1984vpn.ru"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI"
+      short-id: "4640a2f00a8b7e02"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #8"
-      - "🇺🇸 United States — #12"
-      - "🇳🇱 The Netherlands — #3"
-      - "🇳🇱 The Netherlands — #2"
-      - "🇺🇸 United States — #13"
+      - "🇺🇸 United States — #11"
+      - "🇺🇸 United States — #15"
+      - "🇳🇱 The Netherlands — #6"
+      - "🇳🇱 The Netherlands — #5"
+      - "🇩🇪 Germany — #1"
+      - "🇩🇪 Germany — #2"
+      - "🇺🇸 United States — #16"
+      - "🇫🇮 Finland — #4"
 rules:
   - MATCH,PROXY
