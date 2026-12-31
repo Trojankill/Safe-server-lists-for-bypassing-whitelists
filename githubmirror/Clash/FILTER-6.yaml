@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2026-12-31 02:31:09 UTC
+# 2026-12-31 02:45:36 UTC
 proxies:
   - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
@@ -16,40 +16,6 @@ proxies:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🇩🇪 Germany | [*CIDR]"
-    type: "vless"
-    server: "jjqtnnm.asldhdasc.co.uk"
-    port: 443
-    uuid: "3fba5b81-980f-4f0c-b047-40c5c812396a"
-    udp: true
-    tls: true
-    servername: "kq5571e305.b-cdn.net"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/50995cb4618e"
-      headers:
-        Host: "kq5571e305.b-cdn.net"
-  - name: "🇳🇱 The Netherlands | [*CIDR]"
-    type: "vless"
-    server: "ncdxnvf.asldhdasc.co.uk"
-    port: 443
-    uuid: "3fba5b81-980f-4f0c-b047-40c5c812396a"
-    udp: true
-    tls: true
-    servername: "kq4a5ccf10.b-cdn.net"
-    alpn:
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/f93c3aee26e1"
-      headers:
-        Host: "kq4a5ccf10.b-cdn.net"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "37.233.80.106"
@@ -73,8 +39,6 @@ proxy-groups:
     type: select
     proxies:
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
-      - "🇩🇪 Germany | [*CIDR]"
-      - "🇳🇱 The Netherlands | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
 rules:
   - MATCH,PROXY
