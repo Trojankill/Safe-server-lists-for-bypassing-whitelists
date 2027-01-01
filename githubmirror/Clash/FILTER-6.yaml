@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2027-01-01 15:30:50 UTC
+# 2027-01-01 15:45:53 UTC
 proxies:
   - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
@@ -10,7 +10,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
@@ -25,7 +25,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "firefox"
+    client-fingerprint: "edge"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
@@ -40,28 +40,30 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "cur-hetz1.lunarcheck.com"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4"
       short-id: "abcd1234"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+  - name: "🇷🇺 Russia [*CIDR]"
     type: "vless"
-    server: "81.163.22.118"
+    server: "188.68.220.111"
     port: 443
-    uuid: "aad8f18e-9ec8-42a7-8b9b-738b22ac9e18"
+    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
     udp: true
     tls: true
-    servername: "get.videostreamer.ru"
-    client-fingerprint: "chrome"
+    servername: "ru1.node.aleque.net"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "android"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So"
-      short-id: "cce3fa8e19a5df"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: ""
+    network: "ws"
+    ws-opts:
+      path: "/rw"
+      headers:
+        Host: "ru1.node.aleque.net"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "37.233.80.106"
@@ -80,6 +82,22 @@ proxies:
       path: "/entry/aleque/us"
       headers:
         Host: "us.node.aleque-cdn.net"
+  - name: "🇵🇱 Poland [*CIDR]"
+    type: "hysteria2"
+    server: "109.107.189.78"
+    port: 443
+    password: "cba11bd8-5b5f-436b-a006-3df053b31a83"
+    udp: true
+    sni: "arena-pl.lalibobi.online"
+    skip-cert-verify: false
+  - name: "🇵🇱 Poland [*CIDR] #2"
+    type: "hysteria2"
+    server: "arena-pl.lalibobi.online"
+    port: 443
+    password: "cba11bd8-5b5f-436b-a006-3df053b31a83"
+    udp: true
+    sni: "arena-pl.lalibobi.online"
+    skip-cert-verify: false
 proxy-groups:
   - name: PROXY
     type: select
@@ -87,7 +105,9 @@ proxy-groups:
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
       - "🇵🇱 Poland | [*CIDR] VK"
       - "🇫🇮 Finland | [*CIDR] VK"
-      - "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+      - "🇷🇺 Russia [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
+      - "🇵🇱 Poland [*CIDR]"
+      - "🇵🇱 Poland [*CIDR] #2"
 rules:
   - MATCH,PROXY
