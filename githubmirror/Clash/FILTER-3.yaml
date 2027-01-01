@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2027-01-01 07:45:34 UTC
+# 2027-01-01 08:00:54 UTC
 proxies:
   - name: "🇺🇸 United States — #12"
     type: "vless"
@@ -15,6 +15,21 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
+  - name: "🇪🇪 Estonia — #2"
+    type: "vless"
+    server: "188.225.62.37"
+    port: 443
+    uuid: "2c7a965b-87a4-448f-af92-170ce3fcbd4c"
+    udp: true
+    tls: true
+    servername: "xcterm.com"
+    alpn:
+      - "h2"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "xcterm.se"
   - name: "🇺🇸 United States — #16"
     type: "vless"
     server: "15.204.97.219"
@@ -30,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #4"
+  - name: "🇳🇱 The Netherlands — #5"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +60,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #3"
+  - name: "🇳🇱 The Netherlands — #4"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -65,21 +80,6 @@ proxies:
     server: "178.248.232.105"
     port: 55443
     uuid: "6be6333c-476d-4eca-bc1b-50f17d80b7c6"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "rutube.ru"
-    client-fingerprint: "qq"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo"
-      short-id: "228c1a2e913d1f05"
-    network: "tcp"
-  - name: "🇩🇪 Germany — #2"
-    type: "vless"
-    server: "178.248.232.105"
-    port: 55443
-    uuid: "89f55644-6d2c-4e65-8cab-ff72f2d78746"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
@@ -126,11 +126,11 @@ proxy-groups:
     type: select
     proxies:
       - "🇺🇸 United States — #12"
+      - "🇪🇪 Estonia — #2"
       - "🇺🇸 United States — #16"
+      - "🇳🇱 The Netherlands — #5"
       - "🇳🇱 The Netherlands — #4"
-      - "🇳🇱 The Netherlands — #3"
       - "🇩🇪 Germany — #1"
-      - "🇩🇪 Germany — #2"
       - "🇺🇸 United States — #17"
       - "🇳🇱 The Netherlands — #10"
 rules:
