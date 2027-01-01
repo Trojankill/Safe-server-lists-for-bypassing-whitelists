@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2027-01-01 05:30:44 UTC
+# 2027-01-01 05:45:35 UTC
 proxies:
   - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK"
     type: "vless"
@@ -46,22 +46,6 @@ proxies:
       public-key: "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4"
       short-id: "abcd1234"
     network: "tcp"
-  - name: "🇷🇺 Russia [*CIDR]"
-    type: "vless"
-    server: "yt4.zazazuza.ru"
-    port: 8443
-    uuid: "54219158-57ba-002a-bfb2-2186d2025912"
-    udp: true
-    tls: true
-    servername: "strm.yandex.net"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI"
-      short-id: "fbe2d169f20b"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
   - name: "🇳🇱 The Netherlands | [*CIDR] VK"
     type: "vless"
     server: "185.86.145.141"
@@ -101,41 +85,11 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "onf.ru"
-    client-fingerprint: "chrome"
+    client-fingerprint: "safari"
     skip-cert-verify: false
     reality-opts:
       public-key: "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI"
       short-id: "4326"
-    network: "tcp"
-  - name: ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-    type: "vless"
-    server: "94.241.140.27"
-    port: 9446
-    uuid: "7f99bae9-82c0-4bfd-beb9-05f3aa703cde"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "moskva.taximaxim.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8"
-      short-id: "09a2b7070922e8e2"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇪🇪 🇳🇱 [*CIDR] VK"
-    type: "vless"
-    server: "185.86.147.151"
-    port: 10451
-    uuid: "a5d7a287-a9ff-415f-ab81-02e1a47b88e5"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "passport.yandex.ru"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk"
-      short-id: "5d83969d9d73dcbe"
     network: "tcp"
   - name: "🇳🇱 The Netherlands | 🌐 | [*CIDR] #2"
     type: "vless"
@@ -153,6 +107,23 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: ""
+  - name: "🇺🇸 United States | [*CIDR]"
+    type: "vless"
+    server: "static.cloud.api.nexusme.cc"
+    port: 443
+    uuid: "b4cdf0ca-e01d-4ab5-9ec9-27d9402be256"
+    udp: true
+    tls: true
+    servername: "static.cloud.api.nexusme.cc"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/ws/notify/817522358"
+      headers:
+        Host: "static.cloud.api.nexusme.cc"
   - name: "🇺🇸 United States [*CIDR]"
     type: "vless"
     server: "81.163.26.47"
@@ -208,13 +179,11 @@ proxy-groups:
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK"
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK #2"
       - "🇫🇮 Finland [*CIDR] VK"
-      - "🇷🇺 Russia [*CIDR]"
       - "🇳🇱 The Netherlands | [*CIDR] VK"
       - "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
       - "🇳🇱 The Netherlands | 🌐 [*CIDR]"
-      - ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
-      - "🌐 Anycast-IP | 🇪🇪 🇳🇱 [*CIDR] VK"
       - "🇳🇱 The Netherlands | 🌐 | [*CIDR] #2"
+      - "🇺🇸 United States | [*CIDR]"
       - "🇺🇸 United States [*CIDR]"
       - "🇳🇱 The Netherlands [*CIDR]"
       - "🇵🇱 Poland [*CIDR]"
