@@ -1,28 +1,41 @@
 # clash/mihomo subscription
-# 2027-01-01 22:30:43 UTC
+# 2027-01-01 22:45:34 UTC
 proxies:
-  - name: "🇷🇺 Russia [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
-    server: "188.68.220.111"
-    port: 443
-    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+    server: "185.86.147.85"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
     udp: true
     tls: true
-    servername: "ru1.node.aleque.net"
-    alpn:
-      - "h2"
-      - "http/1.1"
+    flow: "xtls-rprx-vision"
+    servername: "smotrim.ru"
     client-fingerprint: "android"
     skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/rw"
-      headers:
-        Host: "ru1.node.aleque.net"
+    reality-opts:
+      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
+      short-id: "a72e90b4"
+    network: "tcp"
+  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK #2"
+    type: "vless"
+    server: "fsdfgdfgr3.whitenw.net"
+    port: 9443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "smotrim.ru"
+    client-fingerprint: "android"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
+      short-id: "a72e90b4"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇷🇺 Russia [*CIDR]"
+      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
+      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK #2"
 rules:
   - MATCH,PROXY
