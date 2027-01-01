@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2027-01-01 12:45:32 UTC
+# 2027-01-01 13:00:56 UTC
 proxies:
   - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
@@ -10,13 +10,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "chrome"
+    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK #2"
+  - name: "🇵🇱 Poland | [*CIDR] VK"
     type: "vless"
     server: "fsdfgdfgr3.whitenw.net"
     port: 9443
@@ -62,6 +62,59 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: ""
+  - name: "🇺🇸 United States [*CIDR]"
+    type: "vless"
+    server: "37.233.80.106"
+    port: 443
+    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+    udp: true
+    tls: true
+    servername: "us.node.aleque-cdn.net"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/entry/aleque/us"
+      headers:
+        Host: "us.node.aleque-cdn.net"
+  - name: "🇺🇸 United States [*CIDR] #2"
+    type: "vless"
+    server: "81.163.26.47"
+    port: 443
+    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+    udp: true
+    tls: true
+    servername: "ro.node.aleque-cdn.net"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/entry/aleque/ro"
+      headers:
+        Host: "ro.node.aleque-cdn.net"
+  - name: "🇺🇸 United States [*CIDR] #3"
+    type: "vless"
+    server: "81.163.26.47"
+    port: 443
+    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+    udp: true
+    tls: true
+    servername: "ro.node.aleque-cdn.net"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/entry/aleque/ro"
+      headers:
+        Host: "81.163.26.47"
   - name: "🇳🇱 The Netherlands [*CIDR]"
     type: "vless"
     server: "195.80.51.219"
@@ -71,19 +124,6 @@ proxies:
     tls: true
     servername: "195.80.51.219"
     client-fingerprint: "edge"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
-      short-id: "db04ce8bdb8900f1"
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands [*CIDR] #2"
-    type: "vless"
-    server: "195.80.51.219"
-    port: 443
-    uuid: "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6"
-    udp: true
-    tls: true
-    client-fingerprint: "ios"
     skip-cert-verify: false
     reality-opts:
       public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
@@ -110,11 +150,13 @@ proxy-groups:
     type: select
     proxies:
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK #2"
+      - "🇵🇱 Poland | [*CIDR] VK"
       - "🇫🇮 Finland | [*CIDR] VK"
       - "🇳🇱 The Netherlands | 🌐 | [*CIDR]"
+      - "🇺🇸 United States [*CIDR]"
+      - "🇺🇸 United States [*CIDR] #2"
+      - "🇺🇸 United States [*CIDR] #3"
       - "🇳🇱 The Netherlands [*CIDR]"
-      - "🇳🇱 The Netherlands [*CIDR] #2"
       - "🇵🇱 Poland [*CIDR]"
       - "🇵🇱 Poland [*CIDR] #2"
 rules:
