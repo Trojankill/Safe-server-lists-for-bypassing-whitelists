@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2027-01-01 17:01:12 UTC
+# 2027-01-01 17:15:34 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
+  - name: "🇵🇱 Poland | [*CIDR] VK"
     type: "vless"
     server: "185.86.147.85"
     port: 9443
@@ -10,13 +10,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "chrome"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🇵🇱 Poland | [*CIDR] VK"
+  - name: "🇵🇱 Poland | [*CIDR] VK #2"
     type: "vless"
     server: "fsdfgdfgr3.whitenw.net"
     port: 9443
@@ -25,74 +25,15 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "edge"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🇫🇮 Finland | [*CIDR] VK"
-    type: "vless"
-    server: "85.192.34.9"
-    port: 443
-    uuid: "1a1d0c59-47d3-45d8-8a25-f1d5db926019"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cur-hetz1.lunarcheck.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4"
-      short-id: "abcd1234"
-    network: "tcp"
-  - name: "🇷🇺 Russia [*CIDR]"
-    type: "vless"
-    server: "188.68.220.111"
-    port: 443
-    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
-    udp: true
-    tls: true
-    servername: "ru1.node.aleque.net"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/rw"
-      headers:
-        Host: "ru1.node.aleque.net"
-  - name: "🇺🇸 United States [*CIDR]"
-    type: "vless"
-    server: "37.233.80.106"
-    port: 443
-    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
-    udp: true
-    tls: true
-    servername: "us.node.aleque-cdn.net"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/entry/aleque/us"
-      headers:
-        Host: "us.node.aleque-cdn.net"
   - name: "🇵🇱 Poland [*CIDR]"
     type: "hysteria2"
     server: "109.107.189.78"
-    port: 443
-    password: "cba11bd8-5b5f-436b-a006-3df053b31a83"
-    udp: true
-    sni: "arena-pl.lalibobi.online"
-    skip-cert-verify: false
-  - name: "🇵🇱 Poland [*CIDR] #2"
-    type: "hysteria2"
-    server: "arena-pl.lalibobi.online"
     port: 443
     password: "cba11bd8-5b5f-436b-a006-3df053b31a83"
     udp: true
@@ -102,12 +43,8 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
       - "🇵🇱 Poland | [*CIDR] VK"
-      - "🇫🇮 Finland | [*CIDR] VK"
-      - "🇷🇺 Russia [*CIDR]"
-      - "🇺🇸 United States [*CIDR]"
+      - "🇵🇱 Poland | [*CIDR] VK #2"
       - "🇵🇱 Poland [*CIDR]"
-      - "🇵🇱 Poland [*CIDR] #2"
 rules:
   - MATCH,PROXY
