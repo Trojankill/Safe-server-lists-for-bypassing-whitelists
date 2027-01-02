@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2027-01-02 04:15:33 UTC
+# 2027-01-02 04:30:44 UTC
 proxies:
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
+  - name: "🇵🇱 Poland | [*CIDR] VK"
     type: "vless"
     server: "185.86.147.85"
     port: 9443
@@ -10,13 +10,13 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK #2"
+  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
     type: "vless"
     server: "fsdfgdfgr3.whitenw.net"
     port: 9443
@@ -25,7 +25,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "smotrim.ru"
-    client-fingerprint: "edge"
+    client-fingerprint: "android"
     skip-cert-verify: false
     reality-opts:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
@@ -53,8 +53,8 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇵🇱 Poland | [*CIDR] VK"
       - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK #2"
       - "🇷🇺 Russia [*CIDR]"
 rules:
   - MATCH,PROXY
