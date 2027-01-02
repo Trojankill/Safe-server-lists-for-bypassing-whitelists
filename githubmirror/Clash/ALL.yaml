@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2027-01-02 01:30:46 UTC
+# 2027-01-02 01:45:35 UTC
 proxies:
   - name: "Russia | cdn.dobrotogether.fun | WebSocket | [#LSO - #LinSpisokObhod]"
     type: "vless"
@@ -9844,6 +9844,21 @@ proxies:
     client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "tcp"
+  - name: "🇫🇮 Finland | [*CIDR]"
+    type: "vless"
+    server: "vkru.juk.su"
+    port: 80
+    uuid: "8ebd4fc0-ec85-4785-94cc-ce000378f94a"
+    udp: true
+    tls: true
+    servername: "cdn.juk.su"
+    alpn:
+      - "h2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇷🇺 Россия БС #367 | TCP 91ms"
     type: "vless"
     server: "5.59.204.130"
@@ -28486,6 +28501,7 @@ proxy-groups:
       - "AetrisVPN White list ┃ ✅ SNI: www.microsoft.com ┃ 🇺🇸 США t.me/rjsxrd"
       - "AetrisVPN White list ┃ ✅ SNI: www.microsoft.com ┃ 🇺🇸 США #4"
       - "🇨🇿 [VL] Чехия #525 | РосТуннель t.me/rjsxrd"
+      - "🇫🇮 Finland | [*CIDR]"
       - "🇷🇺 Россия БС #367 | TCP 91ms"
       - "🇷🇺 Россия БС #436 | TCP 121ms"
       - "🇬🇷 Greece | TG: @HardVpn_robot t.me/rjsxrd"
