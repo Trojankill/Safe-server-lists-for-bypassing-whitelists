@@ -1,22 +1,7 @@
 # clash/mihomo subscription
-# 2027-01-02 07:00:54 UTC
+# 2027-01-02 07:15:34 UTC
 proxies:
-  - name: "🇵🇱 Poland | [*CIDR] VK"
-    type: "vless"
-    server: "185.86.147.85"
-    port: 9443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "smotrim.ru"
-    client-fingerprint: "chrome"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
-      short-id: "a72e90b4"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇩🇪 🇷🇺 | [*CIDR]"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
     server: "5.178.85.134"
     port: 443
@@ -25,7 +10,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "crank.kachow.ink"
-    client-fingerprint: "chrome"
+    client-fingerprint: "qq"
     skip-cert-verify: false
     reality-opts:
       public-key: "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ"
@@ -35,7 +20,6 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇵🇱 Poland | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇩🇪 🇷🇺 | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
 rules:
   - MATCH,PROXY
