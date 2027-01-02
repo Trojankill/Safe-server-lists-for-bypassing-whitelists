@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2027-01-02 05:45:33 UTC
+# 2027-01-02 06:00:54 UTC
 proxies:
   - name: "🇵🇱 Poland | [*CIDR] VK"
     type: "vless"
@@ -16,45 +16,26 @@ proxies:
       public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
       short-id: "a72e90b4"
     network: "tcp"
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
+  - name: "🌐 Anycast-IP | 🇩🇪 🇷🇺 | [*CIDR]"
     type: "vless"
-    server: "fsdfgdfgr3.whitenw.net"
-    port: 9443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    server: "5.178.85.134"
+    port: 443
+    uuid: "b219ab9a-60c9-4a9f-8797-d062f4a5ef45"
     udp: true
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "smotrim.ru"
-    client-fingerprint: "android"
+    servername: "crank.kachow.ink"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
-      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
-      short-id: "a72e90b4"
+      public-key: "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ"
+      short-id: "5c12900f3fc5d9ee"
     network: "tcp"
-  - name: "🇷🇺 Russia [*CIDR]"
-    type: "vless"
-    server: "188.68.220.111"
-    port: 443
-    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
-    udp: true
-    tls: true
-    servername: "ru1.node.aleque.net"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    network: "ws"
-    ws-opts:
-      path: "/rw"
-      headers:
-        Host: "ru1.node.aleque.net"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇵🇱 Poland | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
-      - "🇷🇺 Russia [*CIDR]"
+      - "🌐 Anycast-IP | 🇩🇪 🇷🇺 | [*CIDR]"
 rules:
   - MATCH,PROXY
