@@ -1,37 +1,24 @@
 # clash/mihomo subscription
-# 2027-01-02 15:30:47 UTC
+# 2027-01-02 15:45:32 UTC
 proxies:
-  - name: "🇳🇱 The Netherlands | [*CIDR] VK"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
-    server: "185.86.145.174"
-    port: 20004
-    uuid: "02a30ec9-a2d9-427a-b827-7462bbb58d5c"
+    server: "mskmmg.dynv6.net"
+    port: 443
+    uuid: "31bb50c4-06cf-43f0-a599-71cc3e76dc10"
     udp: true
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ligastavok.ru"
-    client-fingerprint: "android"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
-    network: "tcp"
-  - name: "🇳🇱 The Netherlands | [*CIDR] VK #2"
-    type: "vless"
-    server: "185.86.145.174"
-    port: 20004
-    uuid: "a80edb3e-f93d-44f5-913a-fd49fcf80e18"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "ligastavok.ru"
+    servername: "mskmmg.dynv6.net"
+    alpn:
+      - "http/1.1"
     client-fingerprint: "chrome"
     skip-cert-verify: false
-    reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
-    network: "tcp"
-  - name: "🇩🇪 Germany [*CIDR]"
+    network: "ws"
+    ws-opts:
+      path: "/ws-msk-de"
+      headers:
+        Host: "mskmmg.dynv6.net"
+  - name: "🇩🇪 Germany | [*CIDR] #2"
     type: "vless"
     server: "5.178.85.134"
     port: 443
@@ -40,18 +27,35 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "crank.kachow.ink"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     reality-opts:
       public-key: "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ"
       short-id: "5c12900f3fc5d9ee"
     network: "tcp"
+  - name: "🇧🇬 Bulgaria [*CIDR]"
+    type: "vless"
+    server: "46.173.214.160"
+    port: 443
+    uuid: "e3af693e-ab86-4376-80a3-c73c50182ef5"
+    udp: true
+    tls: true
+    servername: "happ.baza52.pro"
+    alpn:
+      - "http/1.1"
+    client-fingerprint: "edge"
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/vpn/gift48/socket/1"
+      headers:
+        Host: "happ.baza52.pro"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇳🇱 The Netherlands | [*CIDR] VK"
-      - "🇳🇱 The Netherlands | [*CIDR] VK #2"
-      - "🇩🇪 Germany [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR]"
+      - "🇩🇪 Germany | [*CIDR] #2"
+      - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
