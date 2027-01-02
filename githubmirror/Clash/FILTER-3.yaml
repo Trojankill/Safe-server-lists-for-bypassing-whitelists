@@ -1,5 +1,5 @@
 # clash/mihomo subscription
-# 2027-01-01 23:45:38 UTC
+# 2027-01-02 00:00:57 UTC
 proxies:
   - name: "🇺🇸 United States — #9"
     type: "vless"
@@ -75,6 +75,21 @@ proxies:
       public-key: "F3ZzIq_TPiL-4PZVYqp8KaEvz8lwaryC63HMNLdbZXI"
       short-id: "15affa0af66dfc79"
     network: "tcp"
+  - name: "🇺🇸 United States — #14"
+    type: "vless"
+    server: "47.251.108.158"
+    port: 443
+    uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "qq"
+    skip-cert-verify: false
+    reality-opts:
+      public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
+      short-id: "896f52ba2cfca903"
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
@@ -84,5 +99,6 @@ proxy-groups:
       - "🇳🇱 The Netherlands — #3"
       - "🇳🇱 The Netherlands — #2"
       - "🇳🇱 The Netherlands — #8"
+      - "🇺🇸 United States — #14"
 rules:
   - MATCH,PROXY
