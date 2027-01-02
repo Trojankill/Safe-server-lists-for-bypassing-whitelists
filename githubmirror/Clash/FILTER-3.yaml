@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2027-01-02 15:45:32 UTC
+# 2027-01-02 16:00:56 UTC
 proxies:
-  - name: "🇺🇸 United States — #14"
+  - name: "🇺🇸 United States — #16"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #18"
+  - name: "🇺🇸 United States — #20"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -30,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #8"
+  - name: "🇳🇱 The Netherlands — #9"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #7"
+  - name: "🇳🇱 The Netherlands — #8"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -60,7 +60,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇺🇸 United States — #19"
+  - name: "🇺🇸 United States — #21"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -90,15 +90,31 @@ proxies:
       public-key: "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ"
       short-id: "5c12900f3fc5d9ee"
     network: "tcp"
+  - name: "🇳🇱 The Netherlands — #14"
+    type: "vless"
+    server: "46.8.210.76"
+    port: 14443
+    uuid: "dcff7fd3-2689-4f21-96a9-98479cf2b1e3"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "gate.quota-ai.net"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #14"
-      - "🇺🇸 United States — #18"
+      - "🇺🇸 United States — #16"
+      - "🇺🇸 United States — #20"
+      - "🇳🇱 The Netherlands — #9"
       - "🇳🇱 The Netherlands — #8"
-      - "🇳🇱 The Netherlands — #7"
-      - "🇺🇸 United States — #19"
+      - "🇺🇸 United States — #21"
       - "🇩🇪 Germany — #1"
+      - "🇳🇱 The Netherlands — #14"
 rules:
   - MATCH,PROXY
