@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2027-01-02 16:45:33 UTC
+# 2027-01-02 17:01:08 UTC
 proxies:
-  - name: "🇩🇪 Germany | [*CIDR]"
+  - name: "🇩🇪 Germany [*CIDR]"
     type: "vless"
     server: "mskmmg.dynv6.net"
     port: 443
@@ -18,7 +18,7 @@ proxies:
       path: "/ws-msk-de"
       headers:
         Host: "mskmmg.dynv6.net"
-  - name: "🇩🇪 Germany | [*CIDR] #2"
+  - name: "🇩🇪 Germany | [*CIDR]"
     type: "vless"
     server: "5.178.85.134"
     port: 443
@@ -43,7 +43,7 @@ proxies:
     servername: "happ.baza52.pro"
     alpn:
       - "http/1.1"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
@@ -54,8 +54,8 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
+      - "🇩🇪 Germany [*CIDR]"
       - "🇩🇪 Germany | [*CIDR]"
-      - "🇩🇪 Germany | [*CIDR] #2"
       - "🇧🇬 Bulgaria [*CIDR]"
 rules:
   - MATCH,PROXY
