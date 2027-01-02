@@ -1,7 +1,7 @@
 # clash/mihomo subscription
-# 2027-01-02 10:45:33 UTC
+# 2027-01-02 11:00:55 UTC
 proxies:
-  - name: "🇺🇸 United States — #18"
+  - name: "🇺🇸 United States — #19"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -15,7 +15,7 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
     network: "tcp"
-  - name: "🇺🇸 United States — #22"
+  - name: "🇺🇸 United States — #23"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -30,7 +30,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #10"
+  - name: "🇳🇱 The Netherlands — #8"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -45,7 +45,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #9"
+  - name: "🇳🇱 The Netherlands — #7"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -60,7 +60,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
     network: "tcp"
-  - name: "🇳🇱 The Netherlands — #15"
+  - name: "🇳🇱 The Netherlands — #14"
     type: "vless"
     server: "185.86.145.141"
     port: 31312
@@ -75,7 +75,7 @@ proxies:
       public-key: "F3ZzIq_TPiL-4PZVYqp8KaEvz8lwaryC63HMNLdbZXI"
       short-id: "15affa0af66dfc79"
     network: "tcp"
-  - name: "🇺🇸 United States — #23"
+  - name: "🇺🇸 United States — #24"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -107,21 +107,6 @@ proxies:
       path: "/2deee175bc8715b3ws"
       headers:
         Host: "sigmacaspi.com"
-  - name: "🇩🇪 Germany — #7"
-    type: "vless"
-    server: "194.55.239.226"
-    port: 443
-    uuid: "b219ab9a-60c9-4a9f-8797-d062f4a5ef45"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "valve.kachow.ink"
-    client-fingerprint: "firefox"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "wl48cP9KpZxoAqUAePYqVmjNHO2gOzW_QCm3okkiLks"
-      short-id: "87ac946b53bb52f5"
-    network: "tcp"
   - name: "🇩🇪 Germany — #1"
     type: "vless"
     server: "5.178.85.134"
@@ -137,18 +122,33 @@ proxies:
       public-key: "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ"
       short-id: "5c12900f3fc5d9ee"
     network: "tcp"
+  - name: "🇳🇱 The Netherlands — #15"
+    type: "vless"
+    server: "46.8.210.76"
+    port: 14443
+    uuid: "dcff7fd3-2689-4f21-96a9-98479cf2b1e3"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "gate.quota-ai.net"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    client-fingerprint: "firefox"
+    skip-cert-verify: false
+    network: "tcp"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - "🇺🇸 United States — #18"
-      - "🇺🇸 United States — #22"
-      - "🇳🇱 The Netherlands — #10"
-      - "🇳🇱 The Netherlands — #9"
-      - "🇳🇱 The Netherlands — #15"
+      - "🇺🇸 United States — #19"
       - "🇺🇸 United States — #23"
+      - "🇳🇱 The Netherlands — #8"
+      - "🇳🇱 The Netherlands — #7"
+      - "🇳🇱 The Netherlands — #14"
+      - "🇺🇸 United States — #24"
       - "🇳🇱 The Netherlands — #16"
-      - "🇩🇪 Germany — #7"
       - "🇩🇪 Germany — #1"
+      - "🇳🇱 The Netherlands — #15"
 rules:
   - MATCH,PROXY
