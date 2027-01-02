@@ -1,24 +1,9 @@
 # clash/mihomo subscription
-# 2027-01-02 11:15:34 UTC
+# 2027-01-02 11:30:45 UTC
 proxies:
   - name: "🇵🇱 Poland | [*CIDR] VK"
     type: "vless"
     server: "185.86.147.85"
-    port: 9443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    udp: true
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "smotrim.ru"
-    client-fingerprint: "ios"
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
-      short-id: "a72e90b4"
-    network: "tcp"
-  - name: "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
-    type: "vless"
-    server: "fsdfgdfgr3.whitenw.net"
     port: 9443
     uuid: "06285b43-b428-4512-9e49-715154406d4a"
     udp: true
@@ -46,31 +31,29 @@ proxies:
       public-key: "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ"
       short-id: "5c12900f3fc5d9ee"
     network: "tcp"
-  - name: "🇷🇺 Russia [*CIDR]"
+  - name: "🌐 Anycast-IP | 🇧🇬 🇬🇧 | [*CIDR]"
     type: "vless"
-    server: "188.68.220.111"
+    server: "46.173.214.160"
     port: 443
-    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+    uuid: "e3af693e-ab86-4376-80a3-c73c50182ef5"
     udp: true
     tls: true
-    servername: "ru1.node.aleque.net"
+    servername: "happ.baza52.pro"
     alpn:
-      - "h2"
       - "http/1.1"
     client-fingerprint: "android"
     skip-cert-verify: false
     network: "ws"
     ws-opts:
-      path: "/rw"
+      path: "/vpn/gift48/socket/1"
       headers:
-        Host: "ru1.node.aleque.net"
+        Host: "happ.baza52.pro"
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - "🇵🇱 Poland | [*CIDR] VK"
-      - "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
       - "🇩🇪 Germany | [*CIDR]"
-      - "🇷🇺 Russia [*CIDR]"
+      - "🌐 Anycast-IP | 🇧🇬 🇬🇧 | [*CIDR]"
 rules:
   - MATCH,PROXY
